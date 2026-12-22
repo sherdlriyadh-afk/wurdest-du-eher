@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.6,
+ "hold": 1.25,
+ "rounds": [
+  {
+   "a": {
+    "label": "الرياض",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_riyadh.webp"
+   },
+   "b": {
+    "label": "جدة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_jeddah.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.251,
+   "or": 4.32
+  },
+  {
+   "a": {
+    "label": "سمبوسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_samosa.webp"
+   },
+   "b": {
+    "label": "فلافل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_falafel.png"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.847,
+   "or": 1.36
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "يخلص بنزينك في نص الطريق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_nogas.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "رنج روفر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_rangerover.webp"
+   },
+   "b": {
+    "label": "جي كلاس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_gclass.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v4.mp3",
+   "start": 0.0,
+   "end": 3.004,
+   "or": 1.36
+  },
+  {
+   "a": {
+    "label": "صيفك في أبها",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_abha.webp"
+   },
+   "b": {
+    "label": "صيفك في إسطنبول",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_istanbul.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.926,
+   "or": 1.64
+  },
+  {
+   "a": {
+    "label": "تكتب أول كلمة تجي في بالك في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تاكل أحرّ فلفل في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_chili.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v6.mp3",
+   "start": 0.0,
+   "end": 6.426,
+   "or": 3.32
+  },
+  {
+   "a": {
+    "label": "ليلة في بيت مهجور",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1b.png"
+   },
+   "b": {
+    "label": "ليلة في محطة وقود مهجورة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h3a.png"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v7.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 2.52
+  },
+  {
+   "a": {
+    "label": "تلبس اللي يختاره ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_outfit_a.webp"
+   },
+   "b": {
+    "label": "أنت تختار لبسه",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_outfit_b.webp"
+   },
+   "pct": [
+    35,
+    65
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr14/assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.922,
+   "or": 5.12
+  }
+ ]
+}

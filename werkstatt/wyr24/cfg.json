@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.5,
+ "hold": 1.35,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "صيف كامل بدون مكيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_hot.webp"
+   },
+   "b": {
+    "label": "ما تاكل رز شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_kabsa.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr24/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.754,
+   "or": 2.36
+  },
+  {
+   "a": {
+    "label": "يطيح جوالك في الماء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_phonewater.webp"
+   },
+   "b": {
+    "label": "تنسى رمز جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_passcode.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr24/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.866,
+   "or": 1.92
+  },
+  {
+   "a": {
+    "label": "تضيع مفاتيح سيارتك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_keys.webp"
+   },
+   "b": {
+    "label": "يخلص بنزينك في نص الطريق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_nogas.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr24/assets/v3.mp3",
+   "start": 0.0,
+   "end": 5.068,
+   "or": 2.8
+  },
+  {
+   "a": {
+    "label": "تحلق شعر ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_clip_a.webp"
+   },
+   "b": {
+    "label": "هو يحلق شعرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_clip_b.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr24/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.642,
+   "or": 3.88
+  },
+  {
+   "a": {
+    "label": "سنة بدون جوال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_nophone.webp"
+   },
+   "b": {
+    "label": "سنة بدون أصحاب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_nofriends.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr24/assets/v6.mp3",
+   "start": 0.0,
+   "end": 4.049,
+   "or": 1.96
+  }
+ ]
+}

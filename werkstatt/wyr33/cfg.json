@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.2,
+ "hold": 1.1,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى بدون شنب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_mustache.webp"
+   },
+   "b": {
+    "label": "أذونك صارت كبيرة زي الفيل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_hearall.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr33/assets/v1b.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.6
+  },
+  {
+   "a": {
+    "label": "تحضن المدير وتقول له يا خالي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_hugboss.webp"
+   },
+   "b": {
+    "label": "تطيح قدام كل المدرسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_schoolfall.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr33/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.407,
+   "or": 3.16
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "ما يكون معك حظ 3 سنين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_badluck.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr33/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.284,
+   "or": 1.6
+  },
+  {
+   "a": {
+    "label": "تحط صورة ثالث شخص يطلع لك عند المشاركة خلفية جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr15_wallpaper_a.webp"
+   },
+   "b": {
+    "label": "هو يحط صورتك خلفية جواله",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr15_wallpaper_b.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr33/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 4.52
+  },
+  {
+   "a": {
+    "label": "أبوك يختار لبسك سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_dadoutfit.webp"
+   },
+   "b": {
+    "label": "أصحابك يشوفون سجل البحث حقك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_searchhist.webp"
+   },
+   "pct": [
+    42,
+    58
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr33/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.251,
+   "or": 2.56
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.1,
+ "hold": 1.1,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أبوك يقرأ كل محادثاتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_dadchats.webp"
+   },
+   "b": {
+    "label": "أصحابك يشوفون سجل البحث حقك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_searchhist.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr28/assets/v1c.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 2.84
+  },
+  {
+   "a": {
+    "label": "تتكلم بصوت بطة طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_duckvoice.webp"
+   },
+   "b": {
+    "label": "تمشي زي البطريق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_penguin.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr28/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.206,
+   "or": 2.64
+  },
+  {
+   "a": {
+    "label": "برجر بحجم سيارة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_bigburger.webp"
+   },
+   "b": {
+    "label": "100 برجر صغير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_miniburger.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr28/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.206,
+   "or": 2.04
+  },
+  {
+   "a": {
+    "label": "تتصل على ثالث شخص يطلع لك عند المشاركة وتقول له أحبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_call.webp"
+   },
+   "b": {
+    "label": "تحط صورته خلفية جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr15_wallpaper_a.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr28/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.393,
+   "or": 5.2
+  },
+  {
+   "a": {
+    "label": "تقول كل اللي في بالك بصوت عالي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_thinkaloud.webp"
+   },
+   "b": {
+    "label": "تسمع كل اللي يقولونه عنك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_hearall.webp"
+   },
+   "pct": [
+    33,
+    67
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr28/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.989,
+   "or": 2.72
+  }
+ ]
+}

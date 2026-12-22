@@ -1,0 +1,128 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.1,
+ "hold": 0.92,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أقوى إنسان في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_strong.webp"
+   },
+   "b": {
+    "label": "أذكى إنسان في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_smart.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr19/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.441,
+   "or": 2.12
+  },
+  {
+   "a": {
+    "label": "ما تحتاج تنام أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_night.webp"
+   },
+   "b": {
+    "label": "ما تحتاج تاكل أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_nofood.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr19/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.284,
+   "or": 2.04
+  },
+  {
+   "a": {
+    "label": "تتكلم كل اللغات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_languages.webp"
+   },
+   "b": {
+    "label": "تتكلم مع الحيوانات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_animals.webp"
+   },
+   "pct": [
+    62,
+    38
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr19/assets/v3b.mp3",
+   "start": 0.0,
+   "end": 4.127,
+   "or": 2.08
+  },
+  {
+   "a": {
+    "label": "توقف الوقت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_stoptime.webp"
+   },
+   "b": {
+    "label": "ترجع الوقت 10 ثواني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e4b.png"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr19/assets/v4.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.6
+  },
+  {
+   "a": {
+    "label": "10 ملايين دولار",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_money.webp"
+   },
+   "b": {
+    "label": "ترجع أصغر 10 سنين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_younger.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr19/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.284,
+   "or": 2.08
+  },
+  {
+   "a": {
+    "label": "تصير مشهور",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_famous.webp"
+   },
+   "b": {
+    "label": "غني ومحد يعرفك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_rich.webp"
+   },
+   "pct": [
+    31,
+    69
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr19/assets/v6.mp3",
+   "start": 0.0,
+   "end": 4.049,
+   "or": 1.52
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.2,
+ "hold": 1.15,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تروح الدوام بسيارة أطفال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm35_toycar.webp"
+   },
+   "b": {
+    "label": "بسيارة وردية كلها ورود",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm36_pinkcar.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr41/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 2.08
+  },
+  {
+   "a": {
+    "label": "شاورما بدون ثوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm31_shawarmanogarlic.webp"
+   },
+   "b": {
+    "label": "بيتزا بالأناناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm32_pineapple.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr41/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.127,
+   "or": 1.92
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "بطنك يطلع أصوات في كل اجتماع",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm38_stomach.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr41/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "تدفع الحساب عن ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm39_paybill.webp"
+   },
+   "b": {
+    "label": "هو يدفع عنك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm40_nowallet.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr41/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.407,
+   "or": 3.72
+  },
+  {
+   "a": {
+    "label": "تصير ملياردير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_billionaire.webp"
+   },
+   "b": {
+    "label": "ما تمرض أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_strong.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr41/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 2.68
+  }
+ ]
+}

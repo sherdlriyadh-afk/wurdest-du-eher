@@ -1,0 +1,200 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.95,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تقرأ أفكار الناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_mind.webp"
+   },
+   "b": {
+    "label": "تشوف المستقبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2b.png"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v1.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.8
+  },
+  {
+   "a": {
+    "label": "تنسخ نفسك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_clone.webp"
+   },
+   "b": {
+    "label": "تتحول لأي شخص",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_shapeshift.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.553,
+   "or": 1.52
+  },
+  {
+   "a": {
+    "label": "تطير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_fly.webp"
+   },
+   "b": {
+    "label": "تتنفس تحت الماء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_underwater.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.082,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "تاكل أي شي وما تسمن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_bigburger.webp"
+   },
+   "b": {
+    "label": "تنام ساعة وتصحى نشيط",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_sunrise.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v4.mp3",
+   "start": 0.0,
+   "end": 4.754,
+   "or": 2.32
+  },
+  {
+   "a": {
+    "label": "تشوف من ورا الجدران",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_xray.webp"
+   },
+   "b": {
+    "label": "تسمع أي صوت من بعيد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_hearing.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.284,
+   "or": 1.92
+  },
+  {
+   "a": {
+    "label": "تتحكم بالنار",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_fire.webp"
+   },
+   "b": {
+    "label": "تتحكم بالثلج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_ice.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v6.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "تنتقل لأي مكان بلحظة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_teleport.webp"
+   },
+   "b": {
+    "label": "تركض بسرعة البرق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_speed.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v7.mp3",
+   "start": 0.0,
+   "end": 4.598,
+   "or": 2.64
+  },
+  {
+   "a": {
+    "label": "تشفي أي مرض بلمسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_heal.webp"
+   },
+   "b": {
+    "label": "تعيش 200 سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_old200.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v8.mp3",
+   "start": 0.0,
+   "end": 4.362,
+   "or": 2.6
+  },
+  {
+   "a": {
+    "label": "محظوظ في كل شي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_lucky.webp"
+   },
+   "b": {
+    "label": "تصير ملياردير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_billionaire.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v9.mp3",
+   "start": 0.0,
+   "end": 3.866,
+   "or": 2.4
+  },
+  {
+   "a": {
+    "label": "تعرف إذا أحد يكذب عليك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_liedetect.webp"
+   },
+   "b": {
+    "label": "تكذب ومحد يكشفك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_lie.webp"
+   },
+   "pct": [
+    69,
+    31
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr20/assets/v10.mp3",
+   "start": 0.0,
+   "end": 4.519,
+   "or": 2.36
+  }
+ ]
+}

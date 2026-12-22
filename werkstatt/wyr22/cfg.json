@@ -1,0 +1,200 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.1,
+ "hold": 0.9,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_beach.webp"
+   },
+   "b": {
+    "label": "الجبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_mountain.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v1c.mp3",
+   "start": 0.0,
+   "end": 2.116,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "دبي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_dubai.webp"
+   },
+   "b": {
+    "label": "سويسرا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_switzerland.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.08
+  },
+  {
+   "a": {
+    "label": "تسلا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_tesla.webp"
+   },
+   "b": {
+    "label": "لاندكروزر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_landcruiser.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v3.mp3",
+   "start": 0.0,
+   "end": 2.691,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "كشتة في البر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_kashta.webp"
+   },
+   "b": {
+    "label": "فندق 5 نجوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_hotel.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v4.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.68
+  },
+  {
+   "a": {
+    "label": "يخلص شحن جوالك كل يوم الظهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_battery.webp"
+   },
+   "b": {
+    "label": "ينقطع النت أسبوع",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_nointernet.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.598,
+   "or": 2.84
+  },
+  {
+   "a": {
+    "label": "صيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_summer.webp"
+   },
+   "b": {
+    "label": "شتاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_winter.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v6.mp3",
+   "start": 0.0,
+   "end": 2.116,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "تعلق في الزحمة ساعتين كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_traffic.webp"
+   },
+   "b": {
+    "label": "تصحى كل يوم الساعة 4 الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_alarm.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v7.mp3",
+   "start": 0.0,
+   "end": 5.407,
+   "or": 2.88
+  },
+  {
+   "a": {
+    "label": "قصر لحالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_palace.webp"
+   },
+   "b": {
+    "label": "شقة صغيرة مع أصحابك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_apartment.webp"
+   },
+   "pct": [
+    34,
+    66
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v8.mp3",
+   "start": 0.0,
+   "end": 3.788,
+   "or": 1.56
+  },
+  {
+   "a": {
+    "label": "تحلق شعرك صفر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_bald.webp"
+   },
+   "b": {
+    "label": "ما تشرب شاي ولا قهوة شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_nocoffee.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v9.mp3",
+   "start": 0.0,
+   "end": 5.251,
+   "or": 1.8
+  },
+  {
+   "a": {
+    "label": "تعرف متى تموت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e1a.png"
+   },
+   "b": {
+    "label": "تعرف كيف تموت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e1b.png"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr22/assets/v11.mp3",
+   "start": 0.0,
+   "end": 4.127,
+   "or": 2
+  }
+ ]
+}

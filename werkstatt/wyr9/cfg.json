@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.8,
+ "hold": 1.5,
+ "rounds": [
+  {
+   "a": {
+    "label": "تقرأ أفكار الناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_mind.webp"
+   },
+   "b": {
+    "label": "تصير مخفي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_invisible.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.79,
+   "or": 4.64
+  },
+  {
+   "a": {
+    "label": "تشيز كيك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_cheesecake.webp"
+   },
+   "b": {
+    "label": "تيراميسو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_tiramisu.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.08,
+   "or": 1.56
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تصحى كل يوم الساعة ٤ الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_alarm.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.04,
+   "or": 1.4
+  },
+  {
+   "a": {
+    "label": "تسلا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_tesla.webp"
+   },
+   "b": {
+    "label": "موستنق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_mustang.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.69,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "اليابان",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_japan.webp"
+   },
+   "b": {
+    "label": "كوريا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_korea.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.19,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "تكتب أول حرف من اسمك في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تنام بدون مخدة شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_pillow.webp"
+   },
+   "pct": [
+    91,
+    9
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.72,
+   "or": 2.88
+  },
+  {
+   "a": {
+    "label": "قطة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_cat.webp"
+   },
+   "b": {
+    "label": "كلب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_dog.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v7.mp3",
+   "start": 0.0,
+   "end": 1.96,
+   "or": 0.96
+  },
+  {
+   "a": {
+    "label": "تعطي ثالث شخص يطلع لك عند المشاركة ١٠٠٠ ريال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_money.webp"
+   },
+   "b": {
+    "label": "ينشر أي شي من حسابك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_phone.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr9/assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.61,
+   "or": 4.08
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# Geheimnisse
+.env
+.env.*
+*.key
+*.pem
+# Python
+__pycache__/
+*.pyc
+# Zwischenprodukte der Werkstatt
+werkstatt/**/*.png
+werkstatt/**/*.m4a
+werkstatt/**/*.mp4
+werkstatt/**/*.timeline.json
+werkstatt/**/chksheet.jpg
+werkstatt/**/*.log
+werkstatt/st*.json
+werkstatt/map*.txt

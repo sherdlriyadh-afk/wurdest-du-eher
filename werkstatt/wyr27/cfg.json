@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى كل يوم الساعة 4 الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_alarm.webp"
+   },
+   "b": {
+    "label": "يخلص شحن جوالك كل يوم الظهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_battery.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr27/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.486,
+   "or": 2.76
+  },
+  {
+   "a": {
+    "label": "تشرب كاسة ماء مالح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_saltwater.webp"
+   },
+   "b": {
+    "label": "تاكل أحرّ فلفل في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_chili.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr27/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.068,
+   "or": 2.36
+  },
+  {
+   "a": {
+    "label": "تمشي حافي 10 كيلو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_barefoot.webp"
+   },
+   "b": {
+    "label": "تدوس على قطعة ليقو كل يوم الصبح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_lego.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr27/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.833,
+   "or": 2.08
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة ينشر أي شي من حسابك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_phone.webp"
+   },
+   "b": {
+    "label": "يقرأ آخر رسالة في جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_read_b.webp"
+   },
+   "pct": [
+    29,
+    71
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr27/assets/v4b.mp3",
+   "start": 0.0,
+   "end": 7.706,
+   "or": 5.2
+  },
+  {
+   "a": {
+    "label": "ما يكون معك حظ سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_badluck.webp"
+   },
+   "b": {
+    "label": "تنام بدون مخدة شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_pillow.webp"
+   },
+   "pct": [
+    37,
+    63
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr27/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.329,
+   "or": 2.64
+  }
+ ]
+}

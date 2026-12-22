@@ -1,0 +1,128 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.8,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى بدون حواجب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_eyebrows.webp"
+   },
+   "b": {
+    "label": "خشمك طويل زي بينوكيو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_longnose.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr36/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.564,
+   "or": 3.44
+  },
+  {
+   "a": {
+    "label": "كبسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kabsa.png"
+   },
+   "b": {
+    "label": "مندي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_mandi.png"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr36/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.116,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "يرن جوالك كل ما تنام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_ringing.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr36/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تسكن سنة مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_roommates.webp"
+   },
+   "b": {
+    "label": "تعطيه جوالك يوم كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_phonefriend.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr36/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 3.68
+  },
+  {
+   "a": {
+    "label": "تاكل ليمونة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_lemon.png"
+   },
+   "b": {
+    "label": "تحلق شعرك صفر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_bald.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr36/assets/v6x.mp3",
+   "start": 0.0,
+   "end": 3.866,
+   "or": 2.04
+  },
+  {
+   "a": {
+    "label": "تحضن المدير وتقول له يا خالي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_hugboss.webp"
+   },
+   "b": {
+    "label": "تنادي الأستاذ ماما قدام الفصل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_teachermom.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr36/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.564,
+   "or": 3.04
+  }
+ ]
+}

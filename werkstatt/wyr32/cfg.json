@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.05,
+ "hold": 1.05,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى وخشمك طويل زي بينوكيو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_longnose.webp"
+   },
+   "b": {
+    "label": "حواجبك صارت حاجب واحد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_unibrow.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr32/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.441,
+   "or": 2.4
+  },
+  {
+   "a": {
+    "label": "تنادي الأستاذ ماما قدام الفصل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_teachermom.webp"
+   },
+   "b": {
+    "label": "تنسى اسمك قدام المدير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_forgotname.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr32/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.833,
+   "or": 2.56
+  },
+  {
+   "a": {
+    "label": "تعطس كل ما أحد يناديك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_sneeze.webp"
+   },
+   "b": {
+    "label": "تضحك كل ما تتوتر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_nervouslaugh.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr32/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.206,
+   "or": 2.32
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يحلق شعرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_clip_b.webp"
+   },
+   "b": {
+    "label": "جدك يختار قصة شعرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_grandpacut.webp"
+   },
+   "pct": [
+    34,
+    66
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr32/assets/v4b.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 4.28
+  },
+  {
+   "a": {
+    "label": "يصورونك وأنت نايم وفمك مفتوح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_sleepfilm.webp"
+   },
+   "b": {
+    "label": "نغمة جوالك أغنية أطفال سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_babyring.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr32/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.687,
+   "or": 3.16
+  }
+ ]
+}

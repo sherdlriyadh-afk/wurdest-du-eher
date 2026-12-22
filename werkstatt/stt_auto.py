@@ -1,0 +1,8 @@
+import sys, numpy as np, subprocess
+from faster_whisper import WhisperModel
+raw=subprocess.run(['ffmpeg','-v','error','-i',sys.argv[1],'-ac','1','-ar','16000','-f','s16le','-'],capture_output=True).stdout
+a=np.frombuffer(raw,dtype=np.int16).astype(np.float32)/32768
+m=WhisperModel('small',device='cpu',compute_type='int8')
+segs,info=m.transcribe(a,beam_size=5)
+print('lang',info.language)
+for s in segs: print(f'{s.start:5.1f}-{s.end:5.1f} {s.text}')

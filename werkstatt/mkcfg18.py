@@ -1,0 +1,129 @@
+import json, sys, os
+S='/home/user/wurdest-du-eher/werkstatt'
+BK='/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/'
+vid,rd,hold=sys.argv[1],float(sys.argv[2]),float(sys.argv[3])
+A=f'{S}/{vid}/assets/'
+SPEC={
+'wyr23':[(1,'تصحى وكل الناس ناسينك','wyr12_forgot_a.webp','أنت تنسى كل الناس','wyr12_forgot_b.webp',[44,56]),
+ (2,'يوم في الفضاء','wyr12_space.webp','يوم في أعماق البحر','wyr12_deepsea.webp',[61,39]),
+ (3,'لامبورغيني وردي','wyr12_pinklambo.webp','كامري من ذهب','wyr12_goldcamry.webp',[45,55]),
+ (4,'تعلق في مصعد مع ثالث شخص يطلع لك عند المشاركة','wyr12_lift_a.webp','تعلق لحالك 3 ساعات','wyr12_lift_b.webp',[39,61]),
+ (5,'تعطس كل ما أحد يناديك','wyr12_sneeze.webp','تنام ليلة جنب واحد يشخر','wyr12_snore.webp',[53,47]),
+ (6,'تعرف كل أسرار أهلك','wyr11_secrets_a.webp','أهلك يعرفون كل أسرارك','wyr11_secrets_b.webp',[71,29])],
+'wyr24':[(1,'صيف كامل بدون مكيف','wyr7_hot.webp','ما تاكل رز شهر كامل','wyr8_kabsa.webp',[38,62]),
+ (2,'يطيح جوالك في الماء','wyr7_phonewater.webp','تنسى رمز جوالك','wyr6_passcode.webp',[49,51]),
+ (3,'تضيع مفاتيح سيارتك كل يوم','wyr13_keys.webp','يخلص بنزينك في نص الطريق','wyr14_nogas.webp',[55,45]),
+ (4,'تحلق شعر ثالث شخص يطلع لك عند المشاركة','wyr8_clip_a.webp','هو يحلق شعرك','wyr8_clip_b.webp',[64,36]),
+ (6,'سنة بدون جوال','wyr16_nophone.webp','سنة بدون أصحاب','wyr16_nofriends.webp',[46,54])],
+'wyr25':[('1b','الرياض','wyr14_riyadh.webp','جدة','wyr14_jeddah.webp',[51,49]),
+ (2,'أذربيجان','wyr11_baku.webp','جورجيا','wyr11_georgia.webp',[48,52]),
+ (3,'موستنق','wyr9_mustang.webp','رانجلر','wyr11_wrangler.webp',[44,56]),
+ (4,'تسافر أسبوع مع ثالث شخص يطلع لك عند المشاركة','wyr6_airport.webp','تنام ليلة لحالك في الصحراء','wyr6_desert_tent.webp',[57,43]),
+ (5,'ماليزيا','wyr7_kl.webp','نيويورك','wyr8_ny.webp',[52,48]),
+ (6,'تشوف الشبح','wyr2_h4a.png','الشبح يشوفك وأنت ما تشوفه','wyr2_h4b.png',[47,53])]}
+
+SPEC['wyr26']=[(1,'يرن جوالك كل ما تنام','wyr17_ringing.webp','تشرب الشاي بدون سكر سنة كاملة','wyr11_tea.webp',[57,43]),
+ (2,'يطيح أكلك على ثوبك','wyr16_stain.webp','تنكسر شاشة جوالك','wyr4_cracked.webp',[61,39]),
+ (3,'تاكل ليمونة كاملة','wyr5_lemon.png','تحلق شعرك صفر','wyr5_bald.webp',[68,32]),
+ (4,'تعطي جوالك يوم كامل لثالث شخص يطلع لك عند المشاركة','wyr4_phonefriend.webp','ينقطع عنك النت أسبوع','wyr5_nointernet.webp',[34,66]),
+ (5,'تنحرم من الكورة سنة كاملة','wyr10_notv.webp','ما تشرب شاي ولا قهوة شهر كامل','wyr7_nocoffee.webp',[48,52])]
+SPEC['wyr27']=[(1,'تصحى كل يوم الساعة 4 الفجر','wyr9_alarm.webp','يخلص شحن جوالك كل يوم الظهر','wyr8_battery.webp',[44,56]),
+ (2,'تشرب كاسة ماء مالح','wyr6_saltwater.webp','تاكل أحرّ فلفل في العالم','wyr3_chili.webp',[53,47]),
+ (3,'تمشي حافي 10 كيلو','wyr4_barefoot.webp','تدوس على قطعة ليقو كل يوم الصبح','wyr10_lego.webp',[41,59]),
+ ('4b','ثالث شخص يطلع لك عند المشاركة ينشر أي شي من حسابك','wyr9_phone.webp','يقرأ آخر رسالة في جوالك','wyr16_read_b.webp',[29,71]),
+ (5,'ما يكون معك حظ سنة كاملة','wyr3_badluck.webp','تنام بدون مخدة شهر كامل','wyr9_pillow.webp',[37,63])]
+
+SPEC['wyr28']=[('1c','أبوك يقرأ كل محادثاتك','dadchats.jpg','أصحابك يشوفون سجل البحث حقك','searchhist.jpg',[41,59]),
+ (2,'تتكلم بصوت بطة طول عمرك','duckvoice.jpg','تمشي زي البطريق','penguin.jpg',[47,53]),
+ (3,'برجر بحجم سيارة','wyr12_bigburger.webp','100 برجر صغير','wyr12_miniburger.webp',[52,48]),
+ (4,'تتصل على ثالث شخص يطلع لك عند المشاركة وتقول له أحبك','wyr5_call.webp','تحط صورته خلفية جوالك','wyr15_wallpaper_a.webp',[36,64]),
+ (5,'تقول كل اللي في بالك بصوت عالي','thinkaloud.jpg','تسمع كل اللي يقولونه عنك','hearall.jpg',[33,67])]
+SPEC['wyr29']=[(1,'تصحى وشنبك محلوق','mustache2.jpg','حواجبك محلوقة','eyebrows.jpg',[58,42]),
+ (2,'كل ما تكذب يحمر وجهك','redface.jpg','كل ما تتوتر تضحك','nervouslaugh.jpg',[44,56]),
+ ('3b','تلبس أسبوع اللي يختاره لك ثالث شخص يطلع لك عند المشاركة','wyr14_outfit_a.webp','أنت تختار لبسه','wyr14_outfit_b.webp',[38,62]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك','wyr10_baby.webp','أنت تختار اسم ولده','wyr10_writing.webp',[27,73]),
+ (5,'تتغدى مع ثالث شخص يطلع لك عند المشاركة','wyr13_lunch_a.webp','هو ياكل غداك','wyr13_lunch_b.webp',[61,39])]
+
+SPEC['wyr30']=[(1,'تصحى وسنونك الأمامية طايحة','teeth.jpg','حواجبك صارت حاجب واحد','unibrow.jpg',[46,54]),
+ (2,'أبوك يختار لبسك سنة كاملة','dadoutfit.jpg','جدك يختار قصة شعرك','grandpacut.jpg',[57,43]),
+ (3,'تنادي الأستاذ ماما قدام الفصل','teachermom.jpg','تطيح قدام كل المدرسة','schoolfall.jpg',[48,52]),
+ (4,'تطبخ عشاء لثالث شخص يطلع لك عند المشاركة','wyr11_cook_a.webp','هو يطبخ لك','wyr11_cook_b.webp',[62,38]),
+ (5,'يصورونك وأنت نايم وفمك مفتوح','sleepfilm.jpg','يسمعون صوتك وأنت تغني في الحمام','showersing.jpg',[39,61])]
+SPEC['wyr31']=[(1,'تصحى وأذونك كبيرة زي الفيل','hearall.jpg','خشمك طويل زي بينوكيو','longnose.jpg',[53,47]),
+ (2,'تنسى اسمك قدام المدير','forgotname.jpg','تحضن المدير وتقول له يا خالي','hugboss.jpg',[64,36]),
+ (3,'تتابعني','follow_fixed.png','ما يكون معك حظ 3 سنين','wyr3_badluck.webp',[96,4]),
+ (4,'تسكن سنة مع ثالث شخص يطلع لك عند المشاركة','wyr7_roommates.webp','تتضارب معه','wyr3_fight.webp',[41,59]),
+ (5,'نغمة جوالك أغنية أطفال سنة كاملة','babyring.jpg','صورتك في البروفايل صورة جدك','grandpapic.jpg',[45,55])]
+
+SPEC['wyr32']=[(1,'تصحى وخشمك طويل زي بينوكيو','wyr31_longnose.webp','حواجبك صارت حاجب واحد','wyr30_unibrow.webp',[52,48]),
+ (2,'تنادي الأستاذ ماما قدام الفصل','wyr30_teachermom.webp','تنسى اسمك قدام المدير','wyr31_forgotname.webp',[45,55]),
+ (3,'تعطس كل ما أحد يناديك','wyr12_sneeze.webp','تضحك كل ما تتوتر','wyr29_nervouslaugh.webp',[58,42]),
+ ('4b','ثالث شخص يطلع لك عند المشاركة يحلق شعرك','wyr8_clip_b.webp','جدك يختار قصة شعرك','wyr30_grandpacut.webp',[34,66]),
+ (5,'يصورونك وأنت نايم وفمك مفتوح','wyr30_sleepfilm.webp','نغمة جوالك أغنية أطفال سنة كاملة','wyr31_babyring.webp',[56,44])]
+SPEC['wyr33']=[('1b','تصحى بدون شنب','wyr29_mustache.webp','أذونك صارت كبيرة زي الفيل','wyr28_hearall.webp',[61,39]),
+ (2,'تحضن المدير وتقول له يا خالي','wyr31_hugboss.webp','تطيح قدام كل المدرسة','wyr30_schoolfall.webp',[47,53]),
+ (3,'تتابعني','follow_fixed.png','ما يكون معك حظ 3 سنين','wyr3_badluck.webp',[96,4]),
+ (4,'تحط صورة ثالث شخص يطلع لك عند المشاركة خلفية جوالك','wyr15_wallpaper_a.webp','هو يحط صورتك خلفية جواله','wyr15_wallpaper_b.webp',[38,62]),
+ (5,'أبوك يختار لبسك سنة كاملة','wyr30_dadoutfit.webp','أصحابك يشوفون سجل البحث حقك','wyr28_searchhist.webp',[42,58])]
+
+SPEC['wyr34']=[(1,'تتكلم بصوت بطة طول عمرك','wyr28_duckvoice.webp','تمشي زي البطريق','wyr28_penguin.webp',[48,52]),
+ (2,'كنتاكي','wyr7_chicken.webp','ماكدونالدز','wyr7_mcd.webp',[53,47]),
+ (3,'تتابعني','follow_fixed.png','أبوك يقرأ كل محادثاتك','wyr28_dadchats.webp',[95,5]),
+ (4,'تتصل على ثالث شخص يطلع لك عند المشاركة وتقول له أحبك','wyr5_call.webp','تتضارب معه','wyr3_fight.webp',[39,61]),
+ ('6x','يطيح أكلك على ثوبك','wyr16_stain.webp','تنكسر شاشة جوالك','wyr4_cracked.webp',[59,41]),
+ (5,'تعطس كل ما أحد يناديك','wyr12_sneeze.webp','تقول كل اللي في بالك بصوت عالي','wyr28_thinkaloud.webp',[57,43])]
+SPEC['wyr35']=[(1,'البحر','wyr5_beach.webp','الجبل','wyr5_mountain.webp',[51,49]),
+ (2,'كل ما تكذب يحمر وجهك','wyr29_redface.webp','تنادي الأستاذ ماما قدام الفصل','wyr30_teachermom.webp',[55,45]),
+ (3,'تتابعني','follow_fixed.png','تدوس على قطعة ليقو كل يوم الصبح','wyr10_lego.webp',[96,4]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك','wyr10_baby.webp','يختار لبسك أسبوع كامل','wyr14_outfit_a.webp',[33,67]),
+ (5,'أصحابك يسمعونك وأنت تغني في الحمام','wyr30_showersing.webp','يشوفون سجل البحث حقك','wyr28_searchhist.webp',[44,56])]
+
+SPEC['wyr36']=[(1,'تصحى بدون حواجب','wyr29_eyebrows.webp','خشمك طويل زي بينوكيو','wyr31_longnose.webp',[54,46]),
+ (2,'كبسة','wyr_kabsa.png','مندي','wyr_mandi.png',[49,51]),
+ (3,'تتابعني','follow_fixed.png','يرن جوالك كل ما تنام','wyr17_ringing.webp',[95,5]),
+ (4,'تسكن سنة مع ثالث شخص يطلع لك عند المشاركة','wyr7_roommates.webp','تعطيه جوالك يوم كامل','wyr4_phonefriend.webp',[46,54]),
+ ('6x','تاكل ليمونة كاملة','wyr5_lemon.png','تحلق شعرك صفر','wyr5_bald.webp',[66,34]),
+ (5,'تحضن المدير وتقول له يا خالي','wyr31_hugboss.webp','تنادي الأستاذ ماما قدام الفصل','wyr30_teachermom.webp',[43,57])]
+SPEC['wyr37']=[(1,'آيفون','wyr3_iphone.webp','سامسونج','wyr3_samsung.webp',[52,48]),
+ (2,'جدك يختار قصة شعرك','wyr30_grandpacut.webp','تحلق شعرك صفر','wyr5_bald.webp',[41,59]),
+ (3,'تتابعني','follow_fixed.png','تنام بدون مخدة شهر كامل','wyr9_pillow.webp',[96,4]),
+ (4,'تتغدى مع ثالث شخص يطلع لك عند المشاركة','wyr13_lunch_a.webp','تطبخ له عشاء','wyr11_cook_a.webp',[63,37]),
+ ('6x','تشرب كاسة ماء مالح','wyr6_saltwater.webp','تاكل أحرّ فلفل في العالم','wyr3_chili.webp',[51,49]),
+ (5,'يصورونك وأنت نايم وفمك مفتوح','wyr30_sleepfilm.webp','يشوفون سجل البحث حقك','wyr28_searchhist.webp',[48,52])]
+
+SPEC['wyr38']=[(1,'ترسل فويس بالغلط في قروب العايلة','familyvoice.jpg','تنام في الفصل وتشخر','classsnore.jpg',[57,43]),
+ (2,'قطوة تتكلم','talkcat.jpg','كلب يحل واجباتك','homeworkdog.jpg',[38,62]),
+ (3,'تتابعني','follow_fixed.png','شحن جوالك دايم 1%','wyr8_battery.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يسوق فيك سنة','crazydriver.jpg','أنت تصير سواقه سنة','chauffeur.jpg',[44,56]),
+ (5,'سنة كاملة تاكل بس تمر','dates.jpg','سنة كاملة تاكل بس خبز','bread.jpg',[61,39])]
+
+SPEC['wyr39']=[(1,'أسد في بيتك','gm17_lion.webp','تمساح في مسبحك','gm18_crocodile.webp',[46,54]),
+ (2,'تفطر فول كل يوم','gm19_foul.webp','تتعشى بيض كل يوم','gm20_eggs.webp',[52,48]),
+ (3,'تتابعني','follow_fixed.png','سماعاتك تضيع كل يوم','gm05_earbuds.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يختار سيارتك','gm11_grandpacar.webp','يختار وظيفتك','gm12_chickencostume.webp',[63,37]),
+ (5,'تروح الدوام على جمل','gm03_camel.webp','تروح المدرسة على حصان','gm04_horse.webp',[44,56])]
+SPEC['wyr40']=[(1,'تضحك بصوت عالي في عرس','gm01_wedlaugh.webp','تطيح بوجهك في صحن الكبسة','gm02_kabsafall.webp',[58,42]),
+ (2,'كبسة بدون لحم','gm09_kabsanomeat.webp','برجر بدون صوص','gm10_burgernosauce.webp',[47,53]),
+ (3,'تتابعني','follow_fixed.png','النت يعلق عليك في كل قيم','gm06_gamelag.webp',[96,4]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يرقص قدام كل المدرسة','gm13_schooldance.webp','يغني في الإذاعة','gm14_micvoice.webp',[55,45]),
+ (5,'تروح الدوام بالشبشب','gm15_flipflops.webp','تروح وثوبك مقلوب','gm16_thobeinside.webp',[61,39])]
+SPEC['wyr41']=[(1,'تروح الدوام بسيارة أطفال','gm35_toycar.webp','بسيارة وردية كلها ورود','gm36_pinkcar.webp',[53,47]),
+ (2,'شاورما بدون ثوم','gm31_shawarmanogarlic.webp','بيتزا بالأناناس','gm32_pineapple.webp',[56,44]),
+ (3,'تتابعني','follow_fixed.png','بطنك يطلع أصوات في كل اجتماع','gm38_stomach.webp',[94,6]),
+ (4,'تدفع الحساب عن ثالث شخص يطلع لك عند المشاركة','gm39_paybill.webp','هو يدفع عنك','gm40_nowallet.webp',[38,62]),
+ (5,'تصير ملياردير','wyr17_billionaire.webp','ما تمرض أبد','wyr19_strong.webp',[48,52])]
+SPEC['wyr42']=[(1,'تسجل هدف في مرماك','gm27_owngoal.webp','تطيح وأنت تحتفل بالهدف','gm28_goalfall.webp',[41,59]),
+ (2,'الأستاذ يقرأ رسالتك قدام الفصل','gm26_noteread.webp','امتحان رياضيات مفاجئ','gm25_mathexam.webp',[45,55]),
+ (3,'تتابعني','follow_fixed.png','تجلس في كل طيارة بين اثنين يشخرون','gm24_planesnore.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يصير مديرك','gm30_bossps.webp','أنت تصير مديره','gm29_meetingsleep.webp',[36,64]),
+ (5,'غني بس لحالك طول عمرك','wyr12_palace.webp','فقير مع أصحابك','wyr12_apartment.webp',[49,51])]
+KD=BK.replace('bilderbank/','koeder/')
+def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
+T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
+cfg={k:v for k,v in base.items() if k!='rounds'}; cfg.update(reveal_delay=rd, hold=hold, digits='en'); cfg['rounds']=[]
+for k,a,ia,b,ib,p in SPEC[vid]:
+    t=T[f'v{k}']; assert os.path.exists(P(ia)) and os.path.exists(P(ib)),(ia,ib)
+    cfg['rounds'].append(dict(a=dict(label=a,img=P(ia)),b=dict(label=b,img=P(ib)),pct=p,voice=A+f'v{k}.mp3',start=0.0,end=t['dur'],**{'or':t['orr']}))
+json.dump(cfg,open(f'{S}/{vid}/cfg.json','w'),ensure_ascii=False,indent=1)
+D=[r['end'] for r in cfg['rounds']]
+print(vid,len(D),round(sum(max(d+rd,3.6)+hold+0.4 for d in D)+0.2,2))

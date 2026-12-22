@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.25,
+ "hold": 1.15,
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى وكل الناس ناسينك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_forgot_a.webp"
+   },
+   "b": {
+    "label": "أنت تنسى كل الناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_forgot_b.webp"
+   },
+   "pct": [
+    42,
+    58
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.079,
+   "or": 4.88
+  },
+  {
+   "a": {
+    "label": "برجر بحجم سيارة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_bigburger.webp"
+   },
+   "b": {
+    "label": "١٠٠ برجر صغير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_miniburger.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.049,
+   "or": 2.04
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تعطس كل ما أحد يناديك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_sneeze.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.709,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "لامبورغيني وردي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_pinklambo.webp"
+   },
+   "b": {
+    "label": "كامري من ذهب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_goldcamry.webp"
+   },
+   "pct": [
+    37,
+    63
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v4.mp3",
+   "start": 0.0,
+   "end": 4.206,
+   "or": 2.08
+  },
+  {
+   "a": {
+    "label": "يوم في الفضاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_space.webp"
+   },
+   "b": {
+    "label": "يوم في أعماق البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_deepsea.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.284,
+   "or": 1.92
+  },
+  {
+   "a": {
+    "label": "تكتب آخر إيموجي استخدمته في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تنام ليلة جنب واحد يشخر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_snore.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 3.08
+  },
+  {
+   "a": {
+    "label": "قصر لحالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_palace.webp"
+   },
+   "b": {
+    "label": "شقة صغيرة مع أصحابك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_apartment.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v7.mp3",
+   "start": 0.0,
+   "end": 4.754,
+   "or": 2.12
+  },
+  {
+   "a": {
+    "label": "تعلق في مصعد مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_lift_a.webp"
+   },
+   "b": {
+    "label": "تعلق لحالك ٣ ساعات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_lift_b.webp"
+   },
+   "pct": [
+    72,
+    28
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr12/assets/v8.mp3",
+   "start": 0.0,
+   "end": 7.393,
+   "or": 4.76
+  }
+ ]
+}

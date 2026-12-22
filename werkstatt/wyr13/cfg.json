@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.75,
+ "hold": 1.4,
+ "rounds": [
+  {
+   "a": {
+    "label": "كبسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kabsa.png"
+   },
+   "b": {
+    "label": "مندي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_mandi.png"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v1.mp3",
+   "start": 0.0,
+   "end": 3.709,
+   "or": 2.72
+  },
+  {
+   "a": {
+    "label": "كنافة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kunafa.png"
+   },
+   "b": {
+    "label": "تشيز كيك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_cheesecake.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.004,
+   "or": 1.36
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تضيع مفاتيح سيارتك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_keys.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.866,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "تاهو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_tahoe.webp"
+   },
+   "b": {
+    "label": "لاندكروزر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_landcruiser.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.586,
+   "or": 1.0
+  },
+  {
+   "a": {
+    "label": "تنام ليلة في مقبرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1a.png"
+   },
+   "b": {
+    "label": "يطرق بابك أحد الساعة ٣ الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h2b.png"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 2.36
+  },
+  {
+   "a": {
+    "label": "تكتب اسم أكلتك المفضلة في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تشرب كاسة ماء مالح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_saltwater.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.564,
+   "or": 3.24
+  },
+  {
+   "a": {
+    "label": "باريس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_paris.webp"
+   },
+   "b": {
+    "label": "لندن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_london.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تتغدى أسبوع مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_lunch_a.webp"
+   },
+   "b": {
+    "label": "هو ياكل غداك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_lunch_b.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr13/assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 4.68
+  }
+ ]
+}

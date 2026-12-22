@@ -1,0 +1,128 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.8,
+ "hold": 0.8,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "آيفون",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_iphone.webp"
+   },
+   "b": {
+    "label": "سامسونج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_samsung.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr37/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.407,
+   "or": 0.96
+  },
+  {
+   "a": {
+    "label": "جدك يختار قصة شعرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_grandpacut.webp"
+   },
+   "b": {
+    "label": "تحلق شعرك صفر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_bald.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr37/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.866,
+   "or": 2.32
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تنام بدون مخدة شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_pillow.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr37/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.788,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تتغدى مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_lunch_a.webp"
+   },
+   "b": {
+    "label": "تطبخ له عشاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_cook_a.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr37/assets/v4.mp3",
+   "start": 0.0,
+   "end": 4.989,
+   "or": 3.44
+  },
+  {
+   "a": {
+    "label": "تشرب كاسة ماء مالح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_saltwater.webp"
+   },
+   "b": {
+    "label": "تاكل أحرّ فلفل في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_chili.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr37/assets/v6x.mp3",
+   "start": 0.0,
+   "end": 5.068,
+   "or": 2.36
+  },
+  {
+   "a": {
+    "label": "يصورونك وأنت نايم وفمك مفتوح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_sleepfilm.webp"
+   },
+   "b": {
+    "label": "يشوفون سجل البحث حقك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_searchhist.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr37/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.251,
+   "or": 3.16
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.4,
+ "hold": 1.3,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_beach.webp"
+   },
+   "b": {
+    "label": "الجبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_mountain.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr35/assets/v1.mp3",
+   "start": 0.0,
+   "end": 2.926,
+   "or": 0.96
+  },
+  {
+   "a": {
+    "label": "كل ما تكذب يحمر وجهك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_redface.webp"
+   },
+   "b": {
+    "label": "تنادي الأستاذ ماما قدام الفصل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_teachermom.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr35/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.754,
+   "or": 2.4
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تدوس على قطعة ليقو كل يوم الصبح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_lego.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr35/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.788,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_baby.webp"
+   },
+   "b": {
+    "label": "يختار لبسك أسبوع كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_outfit_a.webp"
+   },
+   "pct": [
+    33,
+    67
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr35/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.549,
+   "or": 4.76
+  },
+  {
+   "a": {
+    "label": "أصحابك يسمعونك وأنت تغني في الحمام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_showersing.webp"
+   },
+   "b": {
+    "label": "يشوفون سجل البحث حقك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_searchhist.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr35/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 3.08
+  }
+ ]
+}

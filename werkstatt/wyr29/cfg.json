@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.05,
+ "hold": 1.0,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى وشنبك محلوق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_mustache.webp"
+   },
+   "b": {
+    "label": "حواجبك محلوقة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_eyebrows.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr29/assets/v1.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.88
+  },
+  {
+   "a": {
+    "label": "كل ما تكذب يحمر وجهك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_redface.webp"
+   },
+   "b": {
+    "label": "كل ما تتوتر تضحك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr29_nervouslaugh.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr29/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 2.6
+  },
+  {
+   "a": {
+    "label": "تلبس أسبوع اللي يختاره لك ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_outfit_a.webp"
+   },
+   "b": {
+    "label": "أنت تختار لبسه",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_outfit_b.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr29/assets/v3b.mp3",
+   "start": 0.0,
+   "end": 6.922,
+   "or": 5.04
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_baby.webp"
+   },
+   "b": {
+    "label": "أنت تختار اسم ولده",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_writing.webp"
+   },
+   "pct": [
+    27,
+    73
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr29/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 4.68
+  },
+  {
+   "a": {
+    "label": "تتغدى مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_lunch_a.webp"
+   },
+   "b": {
+    "label": "هو ياكل غداك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr13_lunch_b.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr29/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 3.4
+  }
+ ]
+}

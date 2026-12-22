@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.9,
+ "hold": 1.5,
+ "rounds": [
+  {
+   "a": {
+    "label": "شوكولاتة",
+    "img": "assets/chocolate.webp"
+   },
+   "b": {
+    "label": "آيس كريم",
+    "img": "assets/icecream.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "assets/v1.mp3",
+   "start": 0.08,
+   "end": 4.0,
+   "or": 2.8
+  },
+  {
+   "a": {
+    "label": "نايكي",
+    "img": "assets/sneaker1.webp"
+   },
+   "b": {
+    "label": "أديداس",
+    "img": "assets/sneaker2.webp"
+   },
+   "pct": [
+    62,
+    38
+   ],
+   "voice": "assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.4,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "assets/follow_fixed.png"
+   },
+   "b": {
+    "label": "تنسى رمز جوالك وما تقدر تفتحه",
+    "img": "assets/passcode.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.48,
+   "or": 1.32
+  },
+  {
+   "a": {
+    "label": "باترول",
+    "img": "assets/patrol.webp"
+   },
+   "b": {
+    "label": "لاندكروزر",
+    "img": "assets/landcruiser.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "المالديف",
+    "img": "assets/maldives.webp"
+   },
+   "b": {
+    "label": "سويسرا",
+    "img": "assets/switzerland.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.88,
+   "or": 1.4
+  },
+  {
+   "a": {
+    "label": "تكتب اسم أكثر شخص يضحّكك في التعليقات",
+    "img": "assets/friends_laugh.png"
+   },
+   "b": {
+    "label": "تشرب كاسة ماء مالح",
+    "img": "assets/saltwater.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.84,
+   "or": 3.56
+  },
+  {
+   "a": {
+    "label": "ريال مدريد",
+    "img": "assets/jersey_white.webp"
+   },
+   "b": {
+    "label": "برشلونة",
+    "img": "assets/jersey_stripes.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.48
+  },
+  {
+   "a": {
+    "label": "تسافر أسبوع مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "assets/airport.webp"
+   },
+   "b": {
+    "label": "تنام ليلة لحالك في الصحراء",
+    "img": "assets/desert_tent.webp"
+   },
+   "pct": [
+    78,
+    22
+   ],
+   "voice": "assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.96,
+   "or": 4.64
+  }
+ ]
+}

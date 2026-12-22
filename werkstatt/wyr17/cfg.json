@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.5,
+ "hold": 1.25,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تنتقل لأي مكان بلحظة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_teleport.webp"
+   },
+   "b": {
+    "label": "تصير ملياردير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_billionaire.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr17/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.519,
+   "or": 3.0
+  },
+  {
+   "a": {
+    "label": "تطير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_fly.webp"
+   },
+   "b": {
+    "label": "تصير مخفي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_invisible.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr17/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.586,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "يرن جوالك كل ما تنام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_ringing.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr17/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "تكتب القوة الخارقة اللي تبيها في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تنام بدون مخدة شهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_pillow.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr17/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 3.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يقرأ أفكارك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_mindread_a.webp"
+   },
+   "b": {
+    "label": "أنت تقرأ أفكاره",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_mind.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr17/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 5.4
+  }
+ ]
+}

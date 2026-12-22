@@ -1,0 +1,236 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.9,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "بيتزا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_pizza.webp"
+   },
+   "b": {
+    "label": "شاورما",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_shawarma.png"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v1.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "كنتاكي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_chicken.webp"
+   },
+   "b": {
+    "label": "بروستد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_broasted.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.508,
+   "or": 1.36
+  },
+  {
+   "a": {
+    "label": "آيفون مكسور",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_cracked.webp"
+   },
+   "b": {
+    "label": "سامسونج جديد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_samsung.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v3b.mp3",
+   "start": 0.0,
+   "end": 3.553,
+   "or": 1.6
+  },
+  {
+   "a": {
+    "label": "بيبسي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_cola_blue.webp"
+   },
+   "b": {
+    "label": "كوكاكولا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_cola_red.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.429,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "سوشي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_sushi.webp"
+   },
+   "b": {
+    "label": "مطبق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_mutabbaq.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.691,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "بلايستيشن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_console_white.webp"
+   },
+   "b": {
+    "label": "آيفون جديد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_iphone.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v6.mp3",
+   "start": 0.0,
+   "end": 3.318,
+   "or": 1.56
+  },
+  {
+   "a": {
+    "label": "شاي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_tea.webp"
+   },
+   "b": {
+    "label": "قهوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_coffee.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.038,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "لامبورغيني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_lambo.webp"
+   },
+   "b": {
+    "label": "رولز رويس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_rolls.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v8.mp3",
+   "start": 0.0,
+   "end": 3.004,
+   "or": 1.4
+  },
+  {
+   "a": {
+    "label": "شوكولاتة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_chocolate.webp"
+   },
+   "b": {
+    "label": "آيس كريم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_icecream.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v9.mp3",
+   "start": 0.0,
+   "end": 2.926,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "نايكي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_sneaker1.webp"
+   },
+   "b": {
+    "label": "أديداس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_sneaker2.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v10.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.08
+  },
+  {
+   "a": {
+    "label": "بي إم دبليو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_bmw.webp"
+   },
+   "b": {
+    "label": "مرسيدس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_mercedes.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v11.mp3",
+   "start": 0.0,
+   "end": 3.004,
+   "or": 1.48
+  },
+  {
+   "a": {
+    "label": "الهلال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_blue.webp"
+   },
+   "b": {
+    "label": "النصر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_yellow.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr21/assets/v12.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.32
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.25,
+ "hold": 1.1,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "سنة بدون جوال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_nophone.webp"
+   },
+   "b": {
+    "label": "سنة بدون أصحاب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_nofriends.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr16/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.642,
+   "or": 3.84
+  },
+  {
+   "a": {
+    "label": "باترول",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_patrol.webp"
+   },
+   "b": {
+    "label": "يوكن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_yukon.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr16/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "يطيح أكلك على ثوبك كل مرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_stain.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr16/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.206,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "تكتب اسم أول جوال كان عندك في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تدوس على ليقو كل يوم الصبح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_lego.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr16/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.113,
+   "or": 3.36
+  },
+  {
+   "a": {
+    "label": "تقرأ آخر رسالة في جوال ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_read_a.webp"
+   },
+   "b": {
+    "label": "هو يقرأ آخر رسالة في جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_read_b.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr16/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.84,
+   "or": 4.96
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.6,
+ "hold": 1.45,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أسد في بيتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm17_lion.webp"
+   },
+   "b": {
+    "label": "تمساح في مسبحك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm18_crocodile.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr39/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.833,
+   "or": 3.04
+  },
+  {
+   "a": {
+    "label": "تفطر فول كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm19_foul.webp"
+   },
+   "b": {
+    "label": "تتعشى بيض كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm20_eggs.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr39/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.127,
+   "or": 2
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "سماعاتك تضيع كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm05_earbuds.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr39/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.318,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يختار سيارتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm11_grandpacar.webp"
+   },
+   "b": {
+    "label": "يختار وظيفتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm12_chickencostume.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr39/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.034,
+   "or": 4.6
+  },
+  {
+   "a": {
+    "label": "تروح الدوام على جمل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm03_camel.webp"
+   },
+   "b": {
+    "label": "تروح المدرسة على حصان",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm04_horse.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr39/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.206,
+   "or": 1.96
+  }
+ ]
+}

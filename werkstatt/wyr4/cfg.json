@@ -1,0 +1,109 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.6,
+ "hold": 1.3,
+ "rounds": [
+  {
+   "a": {
+    "label": "قهوة",
+    "img": "assets/coffee.webp"
+   },
+   "b": {
+    "label": "شاي",
+    "img": "assets/tea.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "assets/g1.mp3",
+   "start": 0.08,
+   "end": 3.2,
+   "or": 2.24
+  },
+  {
+   "a": {
+    "label": "لامبورغيني",
+    "img": "assets/lambo.webp"
+   },
+   "b": {
+    "label": "فيراري",
+    "img": "assets/ferrari.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "assets/g2.mp3",
+   "start": 0.0,
+   "end": 2.48,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "assets/follow_fixed.png"
+   },
+   "b": {
+    "label": "تنكسر شاشة جوالك بكرة",
+    "img": "assets/cracked.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "assets/g3.mp3",
+   "start": 0.0,
+   "end": 3.52,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "بلايستيشن",
+    "img": "assets/console_white.webp"
+   },
+   "b": {
+    "label": "إكس بوكس",
+    "img": "assets/xbox.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "assets/g4.mp3",
+   "start": 0.0,
+   "end": 3.2,
+   "or": 1.52
+  },
+  {
+   "a": {
+    "label": "تعطي جوالك يوم كامل لثالث شخص يطلع لك عند المشاركة",
+    "img": "assets/phonefriend.webp"
+   },
+   "b": {
+    "label": "تمشي حافي ١٠ كيلو",
+    "img": "assets/barefoot.webp"
+   },
+   "pct": [
+    76,
+    24
+   ],
+   "voice": "assets/g5.mp3",
+   "start": 0.0,
+   "end": 7.2,
+   "or": 4.64
+  }
+ ]
+}

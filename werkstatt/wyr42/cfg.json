@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.15,
+ "hold": 1.05,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تسجل هدف في مرماك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm27_owngoal.webp"
+   },
+   "b": {
+    "label": "تطيح وأنت تحتفل بالهدف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm28_goalfall.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr42/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 2.88
+  },
+  {
+   "a": {
+    "label": "الأستاذ يقرأ رسالتك قدام الفصل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm26_noteread.webp"
+   },
+   "b": {
+    "label": "امتحان رياضيات مفاجئ",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm25_mathexam.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr42/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.486,
+   "or": 2.92
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تجلس في كل طيارة بين اثنين يشخرون",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm24_planesnore.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr42/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يصير مديرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm30_bossps.webp"
+   },
+   "b": {
+    "label": "أنت تصير مديره",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm29_meetingsleep.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr42/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 3.8
+  },
+  {
+   "a": {
+    "label": "غني بس لحالك طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_palace.webp"
+   },
+   "b": {
+    "label": "فقير مع أصحابك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_apartment.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr42/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.564,
+   "or": 2.28
+  }
+ ]
+}

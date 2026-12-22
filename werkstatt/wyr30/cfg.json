@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.2,
+ "hold": 1.15,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى وسنونك الأمامية طايحة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_teeth.webp"
+   },
+   "b": {
+    "label": "حواجبك صارت حاجب واحد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_unibrow.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr30/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.676,
+   "or": 2.48
+  },
+  {
+   "a": {
+    "label": "أبوك يختار لبسك سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_dadoutfit.webp"
+   },
+   "b": {
+    "label": "جدك يختار قصة شعرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_grandpacut.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr30/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 2.64
+  },
+  {
+   "a": {
+    "label": "تنادي الأستاذ ماما قدام الفصل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_teachermom.webp"
+   },
+   "b": {
+    "label": "تطيح قدام كل المدرسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_schoolfall.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr30/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.833,
+   "or": 2.68
+  },
+  {
+   "a": {
+    "label": "تطبخ عشاء لثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_cook_a.webp"
+   },
+   "b": {
+    "label": "هو يطبخ لك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_cook_b.webp"
+   },
+   "pct": [
+    62,
+    38
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr30/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.329,
+   "or": 3.64
+  },
+  {
+   "a": {
+    "label": "يصورونك وأنت نايم وفمك مفتوح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_sleepfilm.webp"
+   },
+   "b": {
+    "label": "يسمعون صوتك وأنت تغني في الحمام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_showersing.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr30/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.034,
+   "or": 3.12
+  }
+ ]
+}

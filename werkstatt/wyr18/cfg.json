@@ -1,0 +1,128 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.25,
+ "hold": 1.1,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "ميسي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_jersey10.webp"
+   },
+   "b": {
+    "label": "رونالدو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_jersey7.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr18/assets/v1.mp3",
+   "start": 0.0,
+   "end": 2.351,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "شاورما دجاج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_shaw_chicken.webp"
+   },
+   "b": {
+    "label": "شاورما لحم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_shaw_meat.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr18/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.72
+  },
+  {
+   "a": {
+    "label": "مليون دولار الحين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_cash.webp"
+   },
+   "b": {
+    "label": "دولار واحد يتضاعف كل يوم لمدة شهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_coins.webp"
+   },
+   "pct": [
+    67,
+    33
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr18/assets/v3.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 1.96
+  },
+  {
+   "a": {
+    "label": "قطة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_cat.webp"
+   },
+   "b": {
+    "label": "كلب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_dog.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr18/assets/v4.mp3",
+   "start": 0.0,
+   "end": 1.959,
+   "or": 0.96
+  },
+  {
+   "a": {
+    "label": "ترجع للماضي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2a.png"
+   },
+   "b": {
+    "label": "تشوف المستقبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2b.png"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr18/assets/v5.mp3",
+   "start": 0.0,
+   "end": 3.082,
+   "or": 1.64
+  },
+  {
+   "a": {
+    "label": "ريال مدريد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_jersey_white.webp"
+   },
+   "b": {
+    "label": "برشلونة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_jersey_stripes.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr18/assets/v6.mp3",
+   "start": 0.0,
+   "end": 2.586,
+   "or": 1.4
+  }
+ ]
+}

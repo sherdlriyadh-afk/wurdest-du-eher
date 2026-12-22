@@ -1,0 +1,1229 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 2.6,
+ "hold": 1.5,
+ "intro": {
+  "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/intro.mp3",
+  "end": 8.2,
+  "cards": [
+   "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_burger.webp",
+   "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_lambo.webp",
+   "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_dubai.webp",
+   "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h4a.png"
+  ]
+ },
+ "outro": {
+  "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/outro.mp3",
+  "end": 7.72,
+  "endscreen": 12.0
+ },
+ "final_card": true,
+ "rounds": [
+  {
+   "a": {
+    "label": "شاورما",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_shawarma.png"
+   },
+   "b": {
+    "label": "فلافل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_falafel.png"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "start": 1.52,
+   "end": 3.47,
+   "or": 2.23,
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr/assets/voice.mp3",
+   "id": "E1"
+  },
+  {
+   "a": {
+    "label": "لامبورغيني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_lambo.webp"
+   },
+   "b": {
+    "label": "فيراري",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_ferrari.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr4/assets/g2.mp3",
+   "start": 0.0,
+   "end": 2.48,
+   "or": 1.28,
+   "id": "K2"
+  },
+  {
+   "a": {
+    "label": "تشترك في القناة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/subscribe.png"
+   },
+   "b": {
+    "label": "ما يكون معك حظ سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_badluck.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/sub1.mp3",
+   "start": 0.0,
+   "end": 4.88,
+   "or": 1.84,
+   "id": "S1"
+  },
+  {
+   "a": {
+    "label": "دبي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_dubai.webp"
+   },
+   "b": {
+    "label": "لندن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_london.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.64,
+   "or": 1.52,
+   "id": "V5"
+  },
+  {
+   "a": {
+    "label": "يتصل بك رقمك أنت",
+    "panel": "own_number",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h2a.png"
+   },
+   "b": {
+    "label": "طرق على بابك الساعة ٣ الفجر",
+    "panel": "door_3am",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h2b.png"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/h2.mp3",
+   "start": 0.03,
+   "end": 6.27,
+   "or": 3.44,
+   "id": "H2"
+  },
+  {
+   "a": {
+    "label": "سوشي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_sushi.webp"
+   },
+   "b": {
+    "label": "مندي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_mandi.png"
+   },
+   "pct": [
+    28,
+    72
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_sushi_mandi.mp3",
+   "start": 0.0,
+   "end": 2.24,
+   "or": 1.32,
+   "id": "N3"
+  },
+  {
+   "a": {
+    "label": "آيفون",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_iphone.webp"
+   },
+   "b": {
+    "label": "سامسونج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_samsung.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr3/assets/g2.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.2,
+   "id": "G2"
+  },
+  {
+   "a": {
+    "label": "كُل ليمونة حامضة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_lemon.png"
+   },
+   "b": {
+    "label": "اعزم ثاني شخص يطلع لك عند المشاركة على عشاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_dinner.png"
+   },
+   "pct": [
+    12,
+    88
+   ],
+   "start": 5.23,
+   "end": 10.58,
+   "or": 6.85,
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr/assets/voice.mp3",
+   "id": "E3"
+  },
+  {
+   "a": {
+    "label": "ريال مدريد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_jersey_white.webp"
+   },
+   "b": {
+    "label": "برشلونة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_jersey_stripes.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.48,
+   "id": "W7"
+  },
+  {
+   "a": {
+    "label": "جي كلاس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_gclass.webp"
+   },
+   "b": {
+    "label": "باترول",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_patrol.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_gclass_patrol.mp3",
+   "start": 0.0,
+   "end": 2.8,
+   "or": 1.4,
+   "id": "N9"
+  },
+  {
+   "a": {
+    "label": "قهوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_coffee.webp"
+   },
+   "b": {
+    "label": "شاي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_tea.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr4/assets/g1.mp3",
+   "start": 1.42,
+   "end": 3.2,
+   "or": 2.24,
+   "id": "K1"
+  },
+  {
+   "a": {
+    "label": "تشوف الشبح",
+    "panel": "see_ghost",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h4a.png"
+   },
+   "b": {
+    "label": "الشبح يشوفك وأنت ما تشوفه",
+    "panel": "ghost_behind",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h4b.png"
+   },
+   "pct": [
+    71,
+    29
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/h4.mp3",
+   "start": 0.08,
+   "end": 4.04,
+   "or": 1.04,
+   "id": "H4"
+  },
+  {
+   "a": {
+    "label": "تكتب اسم أكثر شخص يضحّكك في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_friends_laugh.png"
+   },
+   "b": {
+    "label": "تشرب كاسة ماء مالح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_saltwater.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.84,
+   "or": 3.56,
+   "id": "W6"
+  },
+  {
+   "a": {
+    "label": "تاكل أحرّ فلفل في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_chili.webp"
+   },
+   "b": {
+    "label": "تحلق شعرك صفر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_bald.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_chili_bald.mp3",
+   "start": 0.0,
+   "end": 4.16,
+   "or": 2.56,
+   "id": "N16"
+  },
+  {
+   "a": {
+    "label": "ترجع للماضي وتغيّر غلطة واحدة",
+    "panel": "go_past",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2a.png"
+   },
+   "b": {
+    "label": "تشوف مستقبلك",
+    "panel": "see_future",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2b.png"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/e2.mp3",
+   "start": 0.05,
+   "end": 4.13,
+   "or": 3.02,
+   "id": "M2"
+  },
+  {
+   "a": {
+    "label": "كبسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kabsa.png"
+   },
+   "b": {
+    "label": "مندي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_mandi.png"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "start": 3.47,
+   "end": 5.23,
+   "or": 4.33,
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr/assets/voice.mp3",
+   "id": "E2"
+  },
+  {
+   "a": {
+    "label": "نايكي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_sneaker1.webp"
+   },
+   "b": {
+    "label": "أديداس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_sneaker2.webp"
+   },
+   "pct": [
+    62,
+    38
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.4,
+   "or": 1.04,
+   "id": "W2"
+  },
+  {
+   "a": {
+    "label": "مرسيدس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_mercedes.webp"
+   },
+   "b": {
+    "label": "بي إم دبليو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_bmw.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr3/assets/g1.mp3",
+   "start": 1.57,
+   "end": 4.64,
+   "or": 2.8,
+   "id": "G1"
+  },
+  {
+   "a": {
+    "label": "تنام ليلة في مقبرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1a.png"
+   },
+   "b": {
+    "label": "ليلة في محطة وقود مهجورة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h3a.png"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_cemetery_station.mp3",
+   "start": 0.0,
+   "end": 4.48,
+   "or": 2.24,
+   "id": "N12"
+  },
+  {
+   "a": {
+    "label": "صيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_summer.webp"
+   },
+   "b": {
+    "label": "شتاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_winter.webp"
+   },
+   "pct": [
+    34,
+    66
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.0,
+   "or": 1.04,
+   "id": "V7"
+  },
+  {
+   "a": {
+    "label": "تتضارب مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_fight.webp"
+   },
+   "b": {
+    "label": "تاكل أحرّ فلفل في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_chili.webp"
+   },
+   "pct": [
+    83,
+    17
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr3/assets/g5.mp3",
+   "start": 0.0,
+   "end": 6.72,
+   "or": 3.88,
+   "id": "G5"
+  },
+  {
+   "a": {
+    "label": "تشترك في القناة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/subscribe.png"
+   },
+   "b": {
+    "label": "تنكسر شاشة جوالك بكرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_cracked.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/sub2.mp3",
+   "start": 0.0,
+   "end": 4.0,
+   "or": 1.72,
+   "id": "S2"
+  },
+  {
+   "a": {
+    "label": "آيس كريم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_icecream.webp"
+   },
+   "b": {
+    "label": "كنافة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kunafa.png"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_ice_kunafa.mp3",
+   "start": 0.0,
+   "end": 2.8,
+   "or": 1.48,
+   "id": "N4"
+  },
+  {
+   "a": {
+    "label": "بلايستيشن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_console_white.webp"
+   },
+   "b": {
+    "label": "إكس بوكس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_xbox.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr4/assets/g4.mp3",
+   "start": 0.0,
+   "end": 3.2,
+   "or": 1.52,
+   "id": "K4"
+  },
+  {
+   "a": {
+    "label": "تسافر دبي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_dubai.webp"
+   },
+   "b": {
+    "label": "المالديف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_maldives.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_dubai_maldives.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.48,
+   "id": "N10"
+  },
+  {
+   "a": {
+    "label": "اكتب أكلتك المفضلة في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "لا تأكلها سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_sad.png"
+   },
+   "pct": [
+    91,
+    9
+   ],
+   "start": 12.54,
+   "end": 16.74,
+   "or": 14.87,
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr/assets/voice.mp3",
+   "id": "E5"
+  },
+  {
+   "a": {
+    "label": "فيراري",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_ferrari.webp"
+   },
+   "b": {
+    "label": "مرسيدس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_mercedes.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_ferrari_mercedes.mp3",
+   "start": 0.0,
+   "end": 2.24,
+   "or": 1.04,
+   "id": "N7"
+  },
+  {
+   "a": {
+    "label": "تنام ليلة في مقبرة",
+    "panel": "cemetery",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1a.png"
+   },
+   "b": {
+    "label": "أسبوع في بيت مهجور",
+    "panel": "haunted_house",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1b.png"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/h1.mp3",
+   "start": 2.38,
+   "end": 6.1,
+   "or": 3.82,
+   "id": "H1"
+  },
+  {
+   "a": {
+    "label": "تنسى رمز جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_passcode.webp"
+   },
+   "b": {
+    "label": "تمشي حافي ١٠ كيلو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_barefoot.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_passcode_barefoot.mp3",
+   "start": 0.0,
+   "end": 3.92,
+   "or": 1.84,
+   "id": "N18"
+  },
+  {
+   "a": {
+    "label": "شوكولاتة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_chocolate.webp"
+   },
+   "b": {
+    "label": "آيس كريم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_icecream.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v1.mp3",
+   "start": 1.2,
+   "end": 4.0,
+   "or": 2.8,
+   "id": "W1"
+  },
+  {
+   "a": {
+    "label": "لاندكروزر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_landcruiser.webp"
+   },
+   "b": {
+    "label": "جي كلاس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_gclass.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.8,
+   "or": 1.36,
+   "id": "V4"
+  },
+  {
+   "a": {
+    "label": "تتصل على ثالث شخص يطلع لك عند المشاركة وتقول له أحبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_call.webp"
+   },
+   "b": {
+    "label": "تحلق شعرك صفر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_bald.webp"
+   },
+   "pct": [
+    73,
+    27
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v8.mp3",
+   "start": 0.0,
+   "end": 7.84,
+   "or": 5.68,
+   "id": "V8"
+  },
+  {
+   "a": {
+    "label": "برجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_burger.webp"
+   },
+   "b": {
+    "label": "شاورما",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_shawarma.png"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_burger_shawarma.mp3",
+   "start": 0.0,
+   "end": 2.56,
+   "or": 1.2,
+   "id": "N1"
+  },
+  {
+   "a": {
+    "label": "تعرف متى تموت",
+    "panel": "know_when",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e1a.png"
+   },
+   "b": {
+    "label": "تعرف كيف تموت",
+    "panel": "know_how",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e1b.png"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/e1.mp3",
+   "start": 1.98,
+   "end": 5.01,
+   "or": 3.26,
+   "id": "M1"
+  },
+  {
+   "a": {
+    "label": "إكس بوكس جديد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_xbox.webp"
+   },
+   "b": {
+    "label": "سامسونج جديد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_samsung.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_xbox_samsung.mp3",
+   "start": 0.0,
+   "end": 3.52,
+   "or": 1.72,
+   "id": "N20"
+  },
+  {
+   "a": {
+    "label": "بحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_beach.webp"
+   },
+   "b": {
+    "label": "جبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_mountain.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v1.mp3",
+   "start": 1.51,
+   "end": 3.52,
+   "or": 2.48,
+   "id": "V1"
+  },
+  {
+   "a": {
+    "label": "تاكل ليمونة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_lemon.png"
+   },
+   "b": {
+    "label": "تشرب كاسة ماء مالح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_saltwater.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_lemon_salt.mp3",
+   "start": 0.0,
+   "end": 4.08,
+   "or": 2.0,
+   "id": "N15"
+  },
+  {
+   "a": {
+    "label": "المالديف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_maldives.webp"
+   },
+   "b": {
+    "label": "سويسرا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_switzerland.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.88,
+   "or": 1.4,
+   "id": "W5"
+  },
+  {
+   "a": {
+    "label": "تشوف شبح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h4a.png"
+   },
+   "b": {
+    "label": "يتصل بك رقمك أنت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h2a.png"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_ghost_number.mp3",
+   "start": 0.0,
+   "end": 4.0,
+   "or": 1.6,
+   "id": "N13"
+  },
+  {
+   "a": {
+    "label": "بيتزا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_pizza.webp"
+   },
+   "b": {
+    "label": "كبسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kabsa.png"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_pizza_kabsa.mp3",
+   "start": 0.0,
+   "end": 2.4,
+   "or": 1.44,
+   "id": "N2"
+  },
+  {
+   "a": {
+    "label": "تعطي جوالك يوم كامل لثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_phonefriend.webp"
+   },
+   "b": {
+    "label": "تمشي حافي ١٠ كيلو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_barefoot.webp"
+   },
+   "pct": [
+    76,
+    24
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr4/assets/g5.mp3",
+   "start": 0.0,
+   "end": 7.2,
+   "or": 4.64,
+   "id": "K5"
+  },
+  {
+   "a": {
+    "label": "تشترك في القناة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/subscribe.png"
+   },
+   "b": {
+    "label": "ينقطع عنك النت شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_nointernet.webp"
+   },
+   "pct": [
+    97,
+    3
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/sub3.mp3",
+   "start": 0.0,
+   "end": 4.72,
+   "or": 1.84,
+   "id": "S3"
+  },
+  {
+   "a": {
+    "label": "لامبورغيني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_lambo.webp"
+   },
+   "b": {
+    "label": "بي إم دبليو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_bmw.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_lambo_bmw.mp3",
+   "start": 0.0,
+   "end": 3.12,
+   "or": 1.44,
+   "id": "N8"
+  },
+  {
+   "a": {
+    "label": "سوشي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_sushi.webp"
+   },
+   "b": {
+    "label": "بروستد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_broasted.webp"
+   },
+   "pct": [
+    31,
+    69
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.56,
+   "or": 1.16,
+   "id": "V2"
+  },
+  {
+   "a": {
+    "label": "سنة كاملة بدون جوال",
+    "panel": "no_phone",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e3a.png"
+   },
+   "b": {
+    "label": "تكتب اسم أغلى شخص عندك في التعليقات",
+    "panel": "comment_name",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e3b.png"
+   },
+   "pct": [
+    6,
+    94
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/e3.mp3",
+   "start": 0.1,
+   "end": 5.53,
+   "or": 2.12,
+   "id": "M3"
+  },
+  {
+   "a": {
+    "label": "بلايستيشن جديد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_console_white.webp"
+   },
+   "b": {
+    "label": "آيفون جديد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_iphone.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_ps_iphone.mp3",
+   "start": 0.0,
+   "end": 3.6,
+   "or": 1.8,
+   "id": "N19"
+  },
+  {
+   "a": {
+    "label": "كنافة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kunafa.png"
+   },
+   "b": {
+    "label": "بقلاوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_baklava.png"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "start": 10.58,
+   "end": 12.54,
+   "or": 11.53,
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr/assets/voice.mp3",
+   "id": "E4"
+  },
+  {
+   "a": {
+    "label": "تنام في بيت مهجور",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1b.png"
+   },
+   "b": {
+    "label": "أحد يطرق بابك الساعة ٣ الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h2b.png"
+   },
+   "pct": [
+    42,
+    58
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_house_knock.mp3",
+   "start": 0.0,
+   "end": 4.88,
+   "or": 1.92,
+   "id": "N14"
+  },
+  {
+   "a": {
+    "label": "باترول",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_patrol.webp"
+   },
+   "b": {
+    "label": "لاندكروزر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_landcruiser.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.04,
+   "id": "W4"
+  },
+  {
+   "a": {
+    "label": "شاي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_tea.webp"
+   },
+   "b": {
+    "label": "شوكولاتة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_chocolate.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_tea_choc.mp3",
+   "start": 0.0,
+   "end": 2.4,
+   "or": 1.08,
+   "id": "N22"
+  },
+  {
+   "a": {
+    "label": "تنكسر شاشة جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_cracked.webp"
+   },
+   "b": {
+    "label": "ينقطع عنك النت أسبوع",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_nointernet.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_cracked_nonet.mp3",
+   "start": 0.0,
+   "end": 4.16,
+   "or": 2.0,
+   "id": "N17"
+  },
+  {
+   "a": {
+    "label": "برجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_burger.webp"
+   },
+   "b": {
+    "label": "بيتزا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_pizza.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr3/assets/g4.mp3",
+   "start": 0.0,
+   "end": 2.32,
+   "or": 1.2,
+   "id": "G4"
+  },
+  {
+   "a": {
+    "label": "لندن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_london.webp"
+   },
+   "b": {
+    "label": "سويسرا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_switzerland.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_london_swiss.mp3",
+   "start": 0.0,
+   "end": 2.56,
+   "or": 1.24,
+   "id": "N11"
+  },
+  {
+   "a": {
+    "label": "تكتب اسم أعز صديق عندك في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تاكل ليمونة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_lemon.png"
+   },
+   "pct": [
+    91,
+    9
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr5/assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.12,
+   "or": 3.24,
+   "id": "V6"
+  },
+  {
+   "a": {
+    "label": "فلافل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_falafel.png"
+   },
+   "b": {
+    "label": "بروستد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_broasted.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_falafel_broasted.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.28,
+   "id": "N6"
+  },
+  {
+   "a": {
+    "label": "ليلة كاملة في محطة وقود مهجورة",
+    "panel": "gas_station",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h3a.png"
+   },
+   "b": {
+    "label": "ترسل الفيديو لثاني شخص يطلع لك عند المشاركة",
+    "panel": "share_card",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h3b.png"
+   },
+   "pct": [
+    9,
+    91
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/h3.mp3",
+   "start": 0.08,
+   "end": 7.1499999999999995,
+   "or": 3.12,
+   "id": "H3"
+  },
+  {
+   "a": {
+    "label": "مرسيدس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_mercedes.webp"
+   },
+   "b": {
+    "label": "لاندكروزر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_landcruiser.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_merc_lc.mp3",
+   "start": 0.0,
+   "end": 2.72,
+   "or": 1.2,
+   "id": "N24"
+  },
+  {
+   "a": {
+    "label": "قهوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_coffee.webp"
+   },
+   "b": {
+    "label": "آيس كريم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_icecream.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_coffee_ice.mp3",
+   "start": 0.0,
+   "end": 2.56,
+   "or": 1.08,
+   "id": "N21"
+  },
+  {
+   "a": {
+    "label": "صيف على البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_beach.webp"
+   },
+   "b": {
+    "label": "شتاء جنب الدفاية",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_winter.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_summer_winter.mp3",
+   "start": 0.0,
+   "end": 3.6,
+   "or": 1.64,
+   "id": "N23"
+  },
+  {
+   "a": {
+    "label": "شوكولاتة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_chocolate.webp"
+   },
+   "b": {
+    "label": "بقلاوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_baklava.png"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyrlong/assets/n_choc_baklava.mp3",
+   "start": 0.0,
+   "end": 2.96,
+   "or": 1.52,
+   "id": "N5"
+  },
+  {
+   "a": {
+    "label": "تسافر أسبوع مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_airport.webp"
+   },
+   "b": {
+    "label": "تنام ليلة لحالك في الصحراء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_desert_tent.webp"
+   },
+   "pct": [
+    78,
+    22
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr6/assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.96,
+   "or": 4.64,
+   "id": "W8"
+  },
+  {
+   "a": {
+    "label": "خمس دقائق مع شخص فقدته",
+    "panel": "five_minutes",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e4a.png"
+   },
+   "b": {
+    "label": "عشر سنين زيادة من عمرك",
+    "panel": "ten_years",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e4b.png"
+   },
+   "pct": [
+    82,
+    18
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr2/assets/e4.mp3",
+   "start": 0.17,
+   "end": 5.26,
+   "or": 2.6199999999999997,
+   "id": "M4"
+  }
+ ]
+}

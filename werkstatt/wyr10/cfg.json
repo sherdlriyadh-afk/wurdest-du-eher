@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.6,
+ "hold": 1.35,
+ "rounds": [
+  {
+   "a": {
+    "label": "تعيش ١٠٠ سنة فقير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_poor.webp"
+   },
+   "b": {
+    "label": "تعيش ٤٠ سنة غني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_rich.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v1.mp3",
+   "start": 0.0,
+   "end": 6.11,
+   "or": 4.4
+  },
+  {
+   "a": {
+    "label": "سمبوسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_samosa.webp"
+   },
+   "b": {
+    "label": "مطبق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_mutabbaq.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.08,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تدوس على قطعة ليقو كل يوم الصبح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_lego.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.21,
+   "or": 1.52
+  },
+  {
+   "a": {
+    "label": "تاهو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_tahoe.webp"
+   },
+   "b": {
+    "label": "يوكن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_yukon.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.35,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "أبها",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_abha.webp"
+   },
+   "b": {
+    "label": "العلا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_alula.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.85,
+   "or": 1.44
+  },
+  {
+   "a": {
+    "label": "تكتب اسم فريقك المفضل في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "تنحرم من الكورة سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_notv.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v6b.mp3",
+   "start": 0.0,
+   "end": 5.72,
+   "or": 2.92
+  },
+  {
+   "a": {
+    "label": "كشتة في البر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_kashta.webp"
+   },
+   "b": {
+    "label": "فندق ٥ نجوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_hotel.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v7.mp3",
+   "start": 0.0,
+   "end": 3.79,
+   "or": 1.64
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_baby.webp"
+   },
+   "b": {
+    "label": "أنت تختار اسم ولده",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_writing.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr10/assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.69,
+   "or": 4.68
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.55,
+ "hold": 1.5,
+ "rounds": [
+  {
+   "a": {
+    "label": "مليون ريال الحين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_cash.webp"
+   },
+   "b": {
+    "label": "ريال واحد يتضاعف كل يوم لمدة شهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_coins.webp"
+   },
+   "pct": [
+    62,
+    38
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.63,
+   "or": 4.12
+  },
+  {
+   "a": {
+    "label": "شاورما دجاج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_shaw_chicken.webp"
+   },
+   "b": {
+    "label": "شاورما لحم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_shaw_meat.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v2.mp3",
+   "start": 0.0,
+   "end": 3.36,
+   "or": 1.72
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "يخلص شحن جوالك كل يوم الظهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_battery.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.44,
+   "or": 1.52
+  },
+  {
+   "a": {
+    "label": "رولز رويس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_rolls.webp"
+   },
+   "b": {
+    "label": "بنتلي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_bentley.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.92,
+   "or": 1.56
+  },
+  {
+   "a": {
+    "label": "باريس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_paris.webp"
+   },
+   "b": {
+    "label": "نيويورك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_ny.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.43,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "تكتب عمرك في التعليقات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/comment.png"
+   },
+   "b": {
+    "label": "ما تاكل رز شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_kabsa.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v6.mp3",
+   "start": 0.0,
+   "end": 4.83,
+   "or": 2.08
+  },
+  {
+   "a": {
+    "label": "الهلال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_blue.webp"
+   },
+   "b": {
+    "label": "النصر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_yellow.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.43,
+   "or": 1.4
+  },
+  {
+   "a": {
+    "label": "تحلق شعر ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_clip_a.webp"
+   },
+   "b": {
+    "label": "هو يحلق شعرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_clip_b.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr8/assets/v8.mp3",
+   "start": 0.0,
+   "end": 6.03,
+   "or": 4.16
+  }
+ ]
+}

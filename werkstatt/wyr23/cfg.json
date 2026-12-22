@@ -1,0 +1,128 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.8,
+ "hold": 0.75,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصحى وكل الناس ناسينك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_forgot_a.webp"
+   },
+   "b": {
+    "label": "أنت تنسى كل الناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_forgot_b.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr23/assets/v1.mp3",
+   "start": 0.0,
+   "end": 4.441,
+   "or": 2.36
+  },
+  {
+   "a": {
+    "label": "يوم في الفضاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_space.webp"
+   },
+   "b": {
+    "label": "يوم في أعماق البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_deepsea.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr23/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.362,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "لامبورغيني وردي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_pinklambo.webp"
+   },
+   "b": {
+    "label": "كامري من ذهب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_goldcamry.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr23/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.68
+  },
+  {
+   "a": {
+    "label": "تعلق في مصعد مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_lift_a.webp"
+   },
+   "b": {
+    "label": "تعلق لحالك 3 ساعات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_lift_b.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr23/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 4.12
+  },
+  {
+   "a": {
+    "label": "تعطس كل ما أحد يناديك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_sneeze.webp"
+   },
+   "b": {
+    "label": "تنام ليلة جنب واحد يشخر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_snore.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr23/assets/v5.mp3",
+   "start": 0.0,
+   "end": 4.598,
+   "or": 2.32
+  },
+  {
+   "a": {
+    "label": "تعرف كل أسرار أهلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_secrets_a.webp"
+   },
+   "b": {
+    "label": "أهلك يعرفون كل أسرارك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_secrets_b.webp"
+   },
+   "pct": [
+    71,
+    29
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr23/assets/v6.mp3",
+   "start": 0.0,
+   "end": 4.911,
+   "or": 2.36
+  }
+ ]
+}

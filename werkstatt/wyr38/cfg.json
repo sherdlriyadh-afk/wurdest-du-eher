@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.25,
+ "hold": 1.15,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "ترسل فويس بالغلط في قروب العايلة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_familyvoice.webp"
+   },
+   "b": {
+    "label": "تنام في الفصل وتشخر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_classsnore.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr38/assets/v1.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 4
+  },
+  {
+   "a": {
+    "label": "قطوة تتكلم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_talkcat.webp"
+   },
+   "b": {
+    "label": "كلب يحل واجباتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_homeworkdog.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr38/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.049,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "شحن جوالك دايم 1%",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_battery.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr38/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.788,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يسوق فيك سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_crazydriver.webp"
+   },
+   "b": {
+    "label": "أنت تصير سواقه سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_chauffeur.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr38/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.687,
+   "or": 4.44
+  },
+  {
+   "a": {
+    "label": "سنة كاملة تاكل بس تمر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_dates.webp"
+   },
+   "b": {
+    "label": "سنة كاملة تاكل بس خبز",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_bread.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr38/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.251,
+   "or": 2.52
+  }
+ ]
+}

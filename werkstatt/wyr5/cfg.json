@@ -1,0 +1,163 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.9,
+ "hold": 1.5,
+ "rounds": [
+  {
+   "a": {
+    "label": "بحر",
+    "img": "assets/beach.webp"
+   },
+   "b": {
+    "label": "جبل",
+    "img": "assets/mountain.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "assets/v1.mp3",
+   "start": 0.08,
+   "end": 3.52,
+   "or": 2.48
+  },
+  {
+   "a": {
+    "label": "سوشي",
+    "img": "assets/sushi.webp"
+   },
+   "b": {
+    "label": "بروستد",
+    "img": "assets/broasted.webp"
+   },
+   "pct": [
+    31,
+    69
+   ],
+   "voice": "assets/v2.mp3",
+   "start": 0.0,
+   "end": 2.56,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "assets/follow_fixed.png"
+   },
+   "b": {
+    "label": "ينقطع عنك النت أسبوع كامل",
+    "img": "assets/nointernet.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.08,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "لاندكروزر",
+    "img": "assets/landcruiser.webp"
+   },
+   "b": {
+    "label": "جي كلاس",
+    "img": "assets/gclass.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "assets/v4.mp3",
+   "start": 0.0,
+   "end": 2.8,
+   "or": 1.36
+  },
+  {
+   "a": {
+    "label": "دبي",
+    "img": "assets/dubai.webp"
+   },
+   "b": {
+    "label": "لندن",
+    "img": "assets/london.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "assets/v5.mp3",
+   "start": 0.0,
+   "end": 2.64,
+   "or": 1.52
+  },
+  {
+   "a": {
+    "label": "تكتب اسم أعز صديق عندك في التعليقات",
+    "img": "assets/comment.png"
+   },
+   "b": {
+    "label": "تاكل ليمونة كاملة",
+    "img": "assets/lemon.png"
+   },
+   "pct": [
+    91,
+    9
+   ],
+   "voice": "assets/v6.mp3",
+   "start": 0.0,
+   "end": 5.12,
+   "or": 3.24
+  },
+  {
+   "a": {
+    "label": "صيف",
+    "img": "assets/summer.webp"
+   },
+   "b": {
+    "label": "شتاء",
+    "img": "assets/winter.webp"
+   },
+   "pct": [
+    34,
+    66
+   ],
+   "voice": "assets/v7.mp3",
+   "start": 0.0,
+   "end": 2.0,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "تتصل على ثالث شخص يطلع لك عند المشاركة وتقول له أحبك",
+    "img": "assets/call.webp"
+   },
+   "b": {
+    "label": "تحلق شعرك صفر",
+    "img": "assets/bald.webp"
+   },
+   "pct": [
+    73,
+    27
+   ],
+   "voice": "assets/v8.mp3",
+   "start": 0.0,
+   "end": 7.84,
+   "or": 5.68
+  }
+ ]
+}

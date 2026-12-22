@@ -1,0 +1,247 @@
+# „ماذا تختار؟“ – Format, das funktioniert (NICHT ändern)
+
+Stand: 07.12.2026 – Format bestätigt durch gute Zahlen (TikTok + YouTube Shorts).
+
+## Was gleich bleibt
+- Look: oben Pink (255,20,140), unten Blau (0,84,255), schwarze Linie, schwarzer Kreis mit „أو“, Countdown-Ring
+- Echte Fotos (ElevenLabs, bytedance-seedream-5-lite, 16:9), Karte 960×540, weiße Schrift (Tajawal ExtraBold) mit schwarzer Kontur
+- Ablauf pro Runde: oberes Bild sofort da → Stimme „X… ولّا Y؟“ → unteres Bild bei „ولّا“ → Ticken → Prozente zählen hoch (Gewinner gelb) → raus
+- Stimme: ElevenLabs „Mansour – Saudi“ (voice_id 5HAezIQAaoSgJypcI0NP), eleven_v4, eine Datei pro Runde
+- Runde 1 beginnt mit „[excited] خلّنا نشوف ذوقك…“
+- **Seit 08.12.: Runde 1 = stärkste Frage (Hook).** Keine normale Marken-Frage am Anfang, sondern eine,
+  bei der man sofort nachdenken/mitreden will (Geld-Rätsel, Dilemma, „was würdest DU tun“).
+  Passende Einleitung dazu, z. B. „[excited] خلّنا نشوف قد إيش أنت ذكي…“. Beispiel Gemischt 6:
+  „مليون ريال الحين… ولّا ريال واحد يتضاعف كل يوم لمدة شهر؟“ (Auflösung als angehefteter Kommentar).
+  Benutzt: Million/Riyal verdoppeln (G6) · Gedanken lesen/unsichtbar (G7, Einleitung „لو تقدر تاخذ قوة خارقة وحدة بس…“) ·
+  100 J. arm/40 J. reich (G8, Einleitung „هذا السؤال قسم الناس نصين…“) ·
+  Geheimnisse der Familie (G9, Einleitung „جاوب بصراحة…“: „تعرف كل أسرار أهلك… ولّا أهلك يعرفون كل أسرارك؟“) ·
+  Alle vergessen dich / du vergisst alle (G10, Einleitung „هذا السؤال بيخوفك شوي…“)
+  Ideen für später: ١٠٠ ألف ريال الحين ولّا ١٠ آلاف كل شهر طول عمرك · تعيش ١٠٠ سنة فقير ولّا ٤٠ سنة غني ·
+  تطير ولّا توقف الوقت · تعرف كل اللغات ولّا تتكلم مع الحيوانات
+- **Keine Verneinung direkt nach „ولّا“** („ولّا ما تشوف…“): Das „ما“ verschwimmt in der Stimme und der Sinn dreht sich.
+  Stattdessen positiv formulieren: „ولّا تنحرم من…“, „ولّا تعيش بدون…“
+  (متى تموت/كيف تموت und Vergangenheit/Zukunft sind schon im Langvideo #1)
+- Musik: „upbeat“ (Kick + Pluck), Whoosh/Pop/Tick/Ding
+- Länge: 8 Runden ≈ 61–62 s (reveal_delay 1.9, hold 1.5) – immer über 60 s.
+  Bei langer Hook-Einleitung reveal_delay senken (Gemischt 6: 1.55 → 61,9 s).
+  Bei kurzen Stimmen höher gehen (Gemischt 9: 1.85/1.5 → 61,7 s; mit 1.6/1.35 waren es nur 58,5 s).
+  Vorschau-Frames: Zeiten mit Komma, ohne Leerzeichen (z. B. 2.0,7.5,13.0).
+  Kreative Mini-Szenarien = längere Sätze → Pausen kürzen (Gemischt 10: 1.25/1.15 → 64,0 s).
+  Bilder: bei Freundesgruppen „only men“ in den Prompt (gemischte Gruppen passen nicht zum Saudi-Publikum).
+
+## Köder-Positionen (fest)
+- Runde 3: **Folgen** – „تتابعني… ولّا <kleines Unglück>؟“ (95/5)
+  Bisher: ٣ سنين بدون حظ · تنكسر شاشة جوالك بكرة · ينقطع عنك النت أسبوع · تنسى رمز جوالك · يطيح جوالك في الماء بكرة · يخلص شحن جوالك كل يوم الظهر · تصحى كل يوم الساعة ٤ الفجر · تدوس على قطعة ليقو كل يوم الصبح · تعلق في الزحمة ساعتين كل يوم · تعطس كل ما أحد يناديك باسمك
+- Runde 6: **Kommentar** – „تكتب اسم … في التعليقات… ولّا <Strafe>؟“ (~91/9)
+- Runde 8: **Teilen** – „… مع ثالث شخص يطلع لك لما تضغط مشاركة… ولّا <Strafe>؟“ (~75/25)
+- Streitthemen knapp halten (45–55 %), damit diskutiert wird
+
+## Was sich ändern darf
+- Nur die Themen (Essen, Autos, Fußball, Reisen, Handys, Marken, Jahreszeiten …) und die Köder-Texte
+- Keine Markenlogos generieren lassen (PlayStation wurde blockiert) – neutrale Bilder, Marke nur im Text
+
+## Bisher benutzte Themen (nicht wiederholen)
+Mercedes/BMW, iPhone/Samsung, Burger/Pizza, Kaffee/Tee, Lamborghini/Ferrari, PlayStation/Xbox,
+Meer/Berge, Sushi/Broasted, Land Cruiser/G-Klasse, Dubai/London, Sommer/Winter,
+Schokolade/Eis, Nike/Adidas, Patrol/Land Cruiser, Malediven/Schweiz, Real/Barça,
+Pepsi/Coca-Cola, Porsche/Range Rover, McDonald's/KFC, Türkei/Malaysia, Messi/Ronaldo,
+Million jetzt/1 Riyal verdoppeln, Schawarma Hähnchen/Fleisch, Rolls-Royce/Bentley, Paris/New York, Hilal/Nassr,
+Gedanken lesen/unsichtbar, Cheesecake/Tiramisu, Tesla/Mustang, Japan/Korea, Katze/Hund,
+100 J. arm/40 J. reich, Sambusa/Mutabbaq, Tahoe/Yukon, Abha/AlUla, Kashta/5-Sterne-Hotel,
+Geheimnisse Familie, Reis/Nudeln, Wrangler/Bronco, Georgien/Aserbaidschan, früh aufstehen/lange wach,
+Alle vergessen dich/du vergisst alle, Riesenburger/100 Mini-Burger, pinker Lambo/goldener Camry, Weltall/Tiefsee, Palast allein/Wohnung mit Freunden,
+Kabsa/Mandi, Kunafa/Cheesecake, Tahoe/Land Cruiser, Friedhof/Klopfen um 3, Paris/London, Riad/Dschidda, Sambusa/Falafel,
+Range Rover/G-Klasse, Abha/Istanbul, verlassenes Haus/verlassene Tankstelle, Ronaldo/Benzema, Baklava/Tiramisu, Ferrari/Porsche,
+Japan/Malediven, Geist sieht dich/eigene Nummer ruft an
+Folgen-Köder bisher: Stau 2 Std. · Niesen beim Namen · Autoschlüssel verlieren · Benzin leer · ٣ سنين بدون حظ (G13 = 11.12., nächstes Mal frühestens 13.12.)
+Kommentar-Köder bisher: اسم أعز صديق · اسم أكثر شخص يضحّكك · اسم مدينتك · عمرك · أول حرف من اسمك · اسم فريقك المفضل · اسم مسلسلك المفضل · آخر إيموجي استخدمته · اسم أكلتك المفضلة · أول كلمة تجي في بالك · كم ساعة نمت أمس
+Teilen-Köder bisher: تعطي جوالك يوم · تتصل وتقول أحبك · تسافر أسبوع · تسكن سنة · تحلق شعره · تعطيه ١٠٠٠ ريال ولّا ينشر من حسابك · يختار اسم ولدك ولّا أنت تختار اسم ولده · تطبخ له عشاء ولّا هو يطبخ لك · تعلق معه في مصعد ساعة ولّا لحالك ٣ ساعات · تتغدى معه أسبوع ولّا ياكل غداك · تلبس اللي يختاره ولّا تختار لبسه · تحط صورته خلفية جوالك ولّا يحط صورتك
+
+## Technik (Scratchpad, für die nächste Session)
+- Renderer: werkstatt/wyr/wyr.py · Audio: werkstatt/wyr2/wyr2_audio.py (music: "upbeat")
+- Config-Beispiel: werkstatt/wyr6/cfg.json
+
+## Langvideo (16:9) – seit 07.12.2026
+- Renderer: was_waehlst_du/_werkzeug/tools/langvideo/wyr_long.py (Querformat 1920×1080) · Audio: was_waehlst_du/_werkzeug/tools/langvideo/wyrlong_audio.py · Config-Bau: was_waehlst_du/_werkzeug/tools/langvideo/build_cfg.py
+- Look gleich wie die Shorts. Pink **rechts** = Option A (wird zuerst gelesen, RTL), Blau links = Option B, schwarze Linie in der Mitte, Kreis mit „أو“ und Countdown-Ring
+- Zusätzlich: Zähler „سؤال ١٢ من ٦٢“ oben, gelber Fortschrittsbalken unten (füllt sich von rechts nach links)
+- Intro (~8,6 s): „لو خيروك / ٦٢ سؤال / آخر سؤال أصعب سؤال“. Vor der letzten Frage die Karte „السؤال الأخير“. Outro mit Kommentar- und Abo-Aufruf, dann 12 s Endbildschirm (Video-Rahmen links, Abo-Kreis rechts)
+- Timing: Bedenkzeit 2,6 s, hold 1,5 s, ergibt ~8,3 s pro Runde. 62 Runden ≈ 9 Min. (über 8 Min., damit Mid-Roll-Werbung möglich ist)
+- Köder: 3× „تشترك في القناة… ولّا <Unglück>؟“ (Runden 3, 22, 42) mit dem eigenen roten „اشتراك“-Button (wyrlong/assets/subscribe.png, kein YouTube-Logo). Dazu Kommentar- und Teilen-Runden verteilt. Am Schluss immer die schwerste, emotionale Frage
+- Runde 1 aus den Shorts ohne „خلّنا نشوف ذوقك…“ übernehmen (Start auf das erste Options-Wort kürzen)
+- Langvideo #1 nutzt alle 35 bisherigen Runden plus 24 neue Paarungen aus der Bilder-Bank plus 3 Abo-Köder. **Für #2 brauchen wir neue Themen und neue Bilder**
+
+## Kanal-Stand & Strategie (10.12.2026)
+- 9.032 Abos · 636.843 Aufrufe in 28 Tagen (fast alles seit Anfang Dezember) · zuletzt ca. 70–95k Aufrufe/Tag
+- Top-Shorts: „بحر ولّا جبل؟ لاندكروزر ولّا جي كلاس؟“ 239k (allein ca. 5.500 Abos, Folgen-Köder „٣ سنين بدون حظ“) ·
+  „لو خيروك… ميسي ولّا رونالدو؟“ 96k · Short vom 2.12. 84k
+- Monetarisierung: **Shorts-Weg** (1.000 Abos ✅ + 10 Mio. gültige Shorts-Aufrufe in 90 Tagen).
+  Langvideo-Weg unrealistisch bis 1.02. (0 von 4.000 Std., Langvideo #1 nach 2 Tagen 30 Aufrufe) → Langvideos pausiert.
+  Für 10 Mio. bis 1.02.2027 nötig: ca. 180k Aufrufe/Tag.
+- Ab 11.12.: **3 Shorts pro Tag**. Zuschauer-Peak (GMT+1): täglich 18–20 Uhr, Sa/So schon ab ca. 14 Uhr, morgens schwach.
+  Vorschlag 12 / 16 / 19 Uhr.
+- Titel: die zwei stärksten Streitfragen + Emojis rein (wie die Top-Videos), nicht nur „أغرب الاختيارات“.
+- Folgen-Köder „٣ سنين بدون حظ“ hat nachweislich am meisten Abos gebracht → alle 2–3 Shorts wieder verwenden.
+- Credits sparen: „Remix-Shorts“ = neue Paarungen aus vorhandenen Bildern, nur neue Stimme (ca. 250–300 Credits).
+
+## Freitag 11.12. – 3 Shorts (Gemischt 11–13)
+- 12:00 G11 „كبسة ولّا مندي؟“ · 16:00 G12 „الرياض ولّا جدة؟“ · 19:00 G13 „رونالدو ولّا بنزيما؟“ (mit ٣ سنين بدون حظ)
+- Pro Short ca. 3–4 neue Bilder + Bank-Bilder (jede Paarung neu). Kosten für alle 3: ca. 2.000 Credits (11 Bilder à 105 + 24 Stimmen ≈ 530)
+- Timing: G11 1,75/1,4 → 62,0 s · G12 1,6/1,25 → 62,2 s · G13 1,85/1,5 → 62,3 s
+
+## Ab 12.12.: 40-Sekunden-Format (Gemischt 14)
+- 5 Runden, ca. 40 s: R1 Hook · R2 Streitfrage · R3 Folgen · R4 Kommentar · R5 Teilen. Timing 1,25/1,1
+- **Zahlen in westlichen Ziffern** (54% statt ٪٥٤): in cfg.json `"digits": "en"`; Beschriftungen mit 10 statt ١٠
+  (wyr.py geändert, Sicherung: wyr.py.bak_vor_en)
+- G14-Themen: سنة بدون جوال/سنة بدون أصحاب · باترول/يوكن · Folgen: Essen fällt auf den Thobe ·
+  Kommentar: اسم أول جوال كان عندك (Strafe Lego) · Teilen: تقرأ آخر رسالة في جواله ولّا يقرأ آخر رسالة في جوالك
+- Kosten G14: 5 neue Bilder + 5 Stimmen = ca. 670 Credits
+
+## Ideen-Pool: Superkräfte & Traumfragen (Nutzer-Wunsch 12.12.)
+Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitreden. Pro Short 1–2 davon, gern als Runde 1 oder 2.
+- تقرأ الأفكار / تطير  (Bank: wyr9_mind)
+- تنتقل لأي مكان بلحظة / تصير ملياردير
+- ترجع للماضي / تشوف المستقبل
+- توقف الوقت / ترجع الوقت 10 ثواني
+- تتكلم كل اللغات / تتكلم مع الحيوانات
+- ما تحتاج نوم / ما تحتاج أكل
+- أقوى إنسان في العالم / أذكى إنسان في العالم
+- تصير مشهور / غني ومحد يعرفك
+- سفر مجاني طول عمرك / أكل مجاني طول عمرك
+- بنزين مجاني طول عمرك / نت مجاني طول عمرك
+- ترجع أصغر 10 سنين / تاخذ 10 ملايين  (Bank: wyr8_cash als Geld-Bild möglich)
+- تتعلم أي مهارة بدقيقة / تعرف أي معلومة بثانية
+- سيارة أحلامك / بيت أحلامك
+- ذاكرة ما تنسى شي / تنسى أي شي تبيه
+
+## 13.12.: Gemischt 15 (40 s, Superkräfte)
+- R1 تنتقل لأي مكان بلحظة / تصير ملياردير (44/56) · R2 تطير / تصير مخفي (55/45)
+- R3 Folgen: تتابعني / يرن جوالك كل ما تنام · R4 Kommentar: القوة الخارقة اللي تبيها (Strafe: ohne Kissen schlafen)
+- R5 Teilen: ثالث شخص عند المشاركة يقرأ أفكارك / أنت تقرأ أفكاره (38/62)
+- Timing 1,5/1,25 → 39,9 s (Stimmen kürzer als G14, darum längere Pausen)
+- Kosten: 5 neue Bilder (525) + 5 Stimmen (131) = ca. 656 Credits
+
+## Ab 15.12.: Viral-Format (Gemischt 16) – Follower egal, nur Aufrufe
+- Keine Folgen-/Kommentar-/Teilen-Runden mehr. Nur echte Streitfragen, die die ganze arabische Welt kennt.
+- Runde 1 = größte Streitfrage, Stimme startet bei 0,0 s (Hook). Letzte Runde wieder stark (Loop, Nochmal-Schauen).
+- Prozente fast 50/50 (49/51, 51/49), damit in den Kommentaren gestritten wird.
+- Eine Runde mit „falscher Mehrheit“ (67 % nehmen die Million statt Verdoppeln), damit Leute korrigieren.
+- 6 Runden, kurze Sätze, ca. 36 s → höhere Ansehrate. Timing 1,25/1,1, `"digits": "en"`.
+- G16: ميسي/رونالدو 49/51 · شاورما دجاج/لحم 46/54 · مليون دولار الحين/دولار يتضاعف كل يوم لمدة شهر 67/33 ·
+  قطة/كلب 58/42 · ترجع للماضي/تشوف المستقبل 53/47 · ريال مدريد/برشلونة 51/49
+- Nur Bank-Bilder → nur Stimmen kosten: ca. 91 Credits
+- Angehefteter Kommentar fragt nach der Rechnung (1 Dollar 30 Tage verdoppelt = 536.870.912 $), damit viele antworten.
+
+## 16.12.: Gemischt 17 – Fähigkeiten/Superkräfte im Viral-Format
+- 6 Runden, alle Fähigkeiten/Traumfragen: أقوى/أذكى إنسان في العالم 47/53 · ما تحتاج تنام/تاكل أبد 56/44 ·
+  تتكلم كل اللغات/مع الحيوانات 62/38 · توقف الوقت/ترجع الوقت 10 ثواني 51/49 ·
+  10 ملايين دولار/ترجع أصغر 10 سنين 58/42 · تصير مشهور/غني ومحد يعرفك 31/69
+- Timing 1,1/0,92 → 39,9 s (Sätze länger als bei G16)
+- 9 neue Bilder (wyr19_*), 3 aus der Bank (wyr11_night, wyr2_e4b, wyr10_rich)
+- Whisper hört bei diesem Sprecher öfter ن statt ل („نغات“, „مناين“). Mit medium prüfen. Wenn es bleibt: Satz umstellen (z. B. „كل اللغات“).
+- Rabatt-Bilder: nur noch 3 Stück à ca. 105 Credits, danach ca. 210 pro Bild → mehr Bank-Bilder nutzen
+
+## 17.12.: Gemischt 18/19/20 – wieder 1 Minute (über 60 s), 3 Videos am Tag
+- Länge wieder wie früher: 61,5–62 s, immer über 60 s. Mindestzeit pro Runde im Renderer: 3,6 s bis zur Auflösung.
+  Darum bei sehr kurzen Sätzen (2–3 s) mehr Runden nehmen (12), bei langen Sätzen weniger (10).
+- G18 Superkräfte 2 (10 Runden, Timing 0,95/0,85 → 62,0 s): أفكار الناس/المستقبل 49/51 · تنسخ نفسك/تتحول لأي شخص 57/43 ·
+  تطير/تتنفس تحت الماء 64/36 · تاكل وما تسمن/تنام ساعة 54/46 · ورا الجدران/أي صوت من بعيد 48/52 · النار/الثلج 52/48 ·
+  تنتقل بلحظة/سرعة البرق 45/55 · تشفي بلمسة/200 سنة 66/34 · محظوظ في كل شي/ملياردير 41/59 · تعرف الكذب/تكذب ومحد يكشفك 69/31
+- G19 Essen & Marken (12 Runden, nur Bank, Timing 1,0/0,9 → 61,9 s): بيتزا/شاورما · كنتاكي/بروستد · آيفون مكسور/سامسونج جديد ·
+  بيبسي/كوكاكولا · سوشي/مطبق · بلايستيشن/آيفون جديد · شاي/قهوة · لامبورغيني/رولز رويس · شوكولاتة/آيس كريم · نايكي/أديداس ·
+  بي إم دبليو/مرسيدس · الهلال/النصر
+- G20 Leben & Reisen (10 Runden, nur Bank, Timing 1,1/0,9 → 61,5 s): البحر/الجبل · دبي/سويسرا · تسلا/لاندكروزر · كشتة/فندق ·
+  شحن الظهر/النت أسبوع · صيف/شتاء · زحمة ساعتين/4 الفجر · قصر لحالك/شقة مع أصحابك · تحلق صفر/بدون شاي وقهوة · متى/كيف تموت
+  (Stimme كوريا/نيويورك erzeugt, aber weggelassen, damit es nicht zu hektisch wird)
+- Neue Paarungen aus Bank-Bildern = neue Fragen ohne Bildkosten (z. B. آيفون مكسور/سامسونج جديد, كنتاكي/بروستد).
+- Bilder ohne Rabatt: bytedance-seedream-4 = 148 Credits (billigstes gutes Modell), seedream-5-lite = 207.
+  Jedes neue Bild vor dem Einbau groß ansehen: Ein Bild zeigte statt „Finger kreuzen“ einen Mittelfinger → neu erzeugt.
+  Prompts ohne Handgesten schreiben.
+- Whisper medium hört bei diesem Sprecher ج manchmal als د („دبل“, „دديد“). Nur das Wortstück ausschneiden und mit small + medium prüfen.
+  „جبل“ ohne Artikel blieb auch beim 2. Versuch unklar → „البحر… ولّا الجبل؟“ ist klar. „سامسونج جديد“ war beim 2. Versuch klar.
+- Kosten 17.12.: 14 Bilder (2.072, inkl. 1 Ersatzbild) + 37 Stimmen (563) = ca. 2.635 Credits für 3 Videos
+
+## 18.12.: Gemischt 21/22/23 – 40 s, viral + Teilen-Runde
+- Wunsch: 40 s und eine „Teilen“-Runde. Runde 4 = „… مع ثالث شخص يطلع لك عند المشاركة“ (Mitte, damit die Leute bis dahin schauen).
+- Nur Bank-Bilder, ca. 440 Credits nur für Stimmen.
+- G21 (6 Runden, 0,8/0,75 → 40,4 s): ناسينك/تنسى الناس · الفضاء/أعماق البحر · لامبورغيني وردي/كامري ذهب ·
+  مصعد مع ثالث شخص/لحالك 3 ساعات · تعطس/جنب واحد يشخر · أسرار أهلك/أهلك يعرفون أسرارك
+- G22 (5 Runden, Sätze lang, 1,5/1,35 → 39,8 s): بدون مكيف/بدون رز · جوال في الماء/تنسى الرمز · مفاتيح/بنزين ·
+  تحلق شعر ثالث شخص/هو يحلق شعرك · سنة بدون جوال/بدون أصحاب
+- G23 (6 Runden, 1,4/1,25 → 40,4 s): الرياض/جدة · أذربيجان/جورجيا · موستنق/رانجلر · تسافر مع ثالث شخص/ليلة في الصحراء ·
+  ماليزيا/نيويورك · تشوف الشبح/الشبح يشوفك
+- „[excited] الرياض…“ hörten beide Whisper-Modelle als „رياب“ → ohne Tag neu gesprochen, dann klar.
+  Regel: [excited] direkt vor einem Wort mit Artikel „ال“ kann den Anfang verschlucken.
+- 40 s mit 6 langen Sätzen (≈4,5 s) geht nur mit 0,8/0,75. Bei längeren Sätzen 5 Runden nehmen.
+
+## 19.12.: G22 viral (500k) → Gemischt 24/25 im gleichen Stil
+- Erfolgsrezept G22: Alltags-Qualen („صيف بدون مكيف ولّا شهر بدون رز“), 5 Runden, ca. 40 s, Runde 4 = Teilen-Runde mit „ثالث شخص يطلع لك عند المشاركة“.
+- G24 (1,2/1,15 → 39,9 s): يرن جوالك كل ما تنام/شاي بدون سكر سنة · أكلك على ثوبك/شاشة مكسورة · ليمونة كاملة/حلق صفر ·
+  تعطي جوالك يوم لثالث شخص/النت ينقطع أسبوع · بدون كورة سنة/بدون شاي وقهوة شهر
+- G25 (1,0/0,85 → 39,9 s): 4 الفجر كل يوم/الشحن يخلص الظهر · ماء مالح/أحرّ فلفل · حافي 10 كيلو/قطعة ليقو ·
+  ثالث شخص ينشر من حسابك/يقرأ آخر رسالة · بدون حظ سنة/بدون مخدة شهر
+- „ثالث“ ganz am Satzanfang hörten beide Modelle als „ثانث“ → „تخلي ثالث شخص …“ davor setzen.
+
+## 19.12. (2): Humor-Videos Gemischt 26/27
+- Wunsch: Humor (Leute lachen in den Kommentaren von G22), erste Frage mit anderer Stimme, mehr Teilen.
+- Hook-Stimme: [whispering] war für beide Whisper-Modelle unverständlich → [mischievously] (verschmitzt) klingt anders und bleibt klar.
+  [shouting] am Anfang funktioniert (G27).
+- G26 (1,1/1,1 → 40,0 s): أبوك يقرأ محادثاتك/أصحابك يشوفون سجل البحث · صوت بطة/تمشي زي البطريق · برجر بحجم سيارة/100 برجر ·
+  تتصل على ثالث شخص وتقول أحبك/صورته خلفية جوالك · تقول اللي في بالك بصوت عالي/تسمع اللي يقولونه عنك
+- G27 Teilen-Special (1,05/1,0 → 40,0 s): شنب محلوق/حواجب محلوقة · تكذب يحمر وجهك/تتوتر تضحك ·
+  3 Teilen-Runden: لبس يختاره ثالث شخص · ثالث شخص يختار اسم ولدك · غداء مع ثالث شخص
+- 11 neue Bilder (1 Ersatz: Schnurrbart-Bild zeigte noch Bart) = ca. 1.630 + Stimmen ca. 420
+
+## Ab 20.12.: Regeln vom Nutzer
+- **Runde 1 immer [shouting] + lustig** (Schnurrbart-Video G27 ging viral).
+- **Immer 2 Videos pro Auftrag, A/B-Test:** Video A normal. Video B gleich, aber mit EINER Folgen-Runde
+  („تتابعني… ولّا ما يكون معك حظ 3 سنين؟“, Bild follow_fixed.png + wyr3_badluck, 96/4), in Runde 3.
+  Nie in beiden Videos.
+- G28 (normal, 1,2/1,15 → 40,0 s): سنونك طايحة/حاجب واحد · أبوك يختار لبسك/جدك يختار قصة شعرك · تنادي الأستاذ ماما/تطيح قدام المدرسة ·
+  تطبخ لثالث شخص/هو يطبخ لك · يصورونك نايم/يسمعونك تغني في الحمام
+- G29 (mit Folgen, 1,2/1,15 → 40,0 s): أذون الفيل/خشم بينوكيو · تنسى اسمك قدام المدير/تحضنه يا خالي · تتابعني/3 سنين بدون حظ ·
+  تسكن مع ثالث شخص/تتضارب معه · نغمة أطفال/صورة جدك بروفايل
+- Seedream-4 zeichnet „fehlende Zähne“ nicht (Bild zeigt volle Zähne). Ersatz wurde vom Nutzer abgelehnt → Bild so benutzt.
+- 20.12. (2): G30 normal / G31 mit Folgen-Runde. Nur Bank-Bilder neu kombiniert (keine Bildkosten), ca. 330 Credits Stimmen.
+  Folgen-Stimme aus G29 wiederverwendet. „محلوق“ wurde als „محنوق“ gehört → „تصحى بدون شنب“.
+
+## Ab 21.12.: neue Regeln vom Nutzer (ersetzen den A/B-Test)
+- **Jedes Video hat eine Folgen-Runde** (Runde 3), laut gesprochen ([shouting]), **jedes Mal mit anderer Strafe**:
+  G32 „تتابعني… ولّا أبوك يقرأ كل محادثاتك؟!“ · G33 „تتابعني… ولّا تدوس على قطعة ليقو كل يوم الصبح؟!“
+  Noch frei: يرن جوالك كل ما تنام · تنام بدون مخدة شهر · تضيع مفاتيحك كل يوم · يخلص شحنك كل يوم الظهر · بدون شاي وقهوة شهر …
+- **Runde 1 immer laut ([shouting]) und lustig, aber abwechselnd:** mal lustiges Thema, mal normales Thema (Urlaub, Essen) witzig/laut gesprochen
+  (G33: „[shouting] البحر… ولّا الجبل؟! قول بسرعة!“).
+- Teilen-Runde bleibt (Runde 4). ca. 40 s. Kurze Sätze → 6 Runden statt 5 (G32).
+- 21.12. (2): Hook als lustiges Gespräch: „[laughs] لا تضحك… [shouting] …“ (G34) und
+  „[shouting] آيفون… ولّا سامسونج؟! [laughs] أدري بتتهاوشون في التعليقات!“ (G35, provoziert Kommentare).
+  Folgen-Strafen: G34 يرن جوالك كل ما تنام · G35 تنام بدون مخدة شهر. Kurze Sätze → 6. Runde mit vorhandener Stimme.
+
+## 21.12.: Kritik vom Nutzer – keine Wiederholungen mehr
+- Ich habe zu oft dieselben Ideen genommen (Bart/Schnurrbart, Augenbrauen, Bienokio-Nase, Elefantenohren, Lehrer „Mama“, Chef „Onkel“).
+- Ab jetzt: **jedes Video komplett neue Fragen**, keine Gesichts-/Bart-Themen mehr. Bank-Bilder nur für wirklich neue Fragen,
+  sonst neue Bilder erzeugen (seedream-4, 148 Credits pro Bild).
+- G36 (21.12., nur neue Ideen, 8 neue Bilder): فويس بالغلط في قروب العايلة/تنام في الفصل وتشخر · قطوة تتكلم/كلب يحل واجباتك ·
+  تتابعني/شحن 1% · ثالث شخص يسوق فيك/أنت سواقه · سنة تمر/سنة خبز. Timing 1,25/1,15 → 39,8 s.
+
+## Ab 21.12. (Abend): Regeln vom Nutzer
+- 15.000 Abonnenten erreicht. Ziel jetzt nur: **so viele Aufrufe wie möglich**.
+- **Bilder macht der Nutzer in Gemini** (Prompts aus GEMINI_PROMPTS.md). Aus ElevenLabs **nur noch Stimmen, keine Bilder**.
+  Fehlen Bilder → Nutzer fragen, er holt sie aus Gemini.
+- Gemini-Bilder liegen in der Bank als `gmNN_*.webp` (NN = Prompt-Nummer).
+- Humor bleibt: Anfang laut/lachen/witzig, aber **jedes Mal andere Art** (nicht immer Bart/Nase/Gesicht).
+- **Titel nie gleich anfangen** (YouTube soll nicht denken, es ist derselbe Content). Nicht immer „X ولّا Y؟ … | ماذا تختار؟“.
+  Abwechseln: Frage zuerst, Ausruf zuerst („مستحيل تختار!“), Emoji zuerst, Herausforderung („90% يختارون غلط“), ohne „ماذا تختار“ usw.
+- Gemini-Bilder in der Bank: gm01–06, gm08–22 (21 Stück). Nr. 7 und 23–40 wurden nicht erstellt.
+- 22.12.: G37 (1,6/1,45 → 40,0 s) Einstieg „[gasps] يا ويلك! [shouting] أسد في بيتك… ولّا تمساح في مسبحك؟!“, Strafe: سماعاتك تضيع.
+  G38 (1,4/1,3 → 39,9 s) Einstieg „[laughs] تضحك بصوت عالي في عرس… [shouting] ولّا تطيح بوجهك في صحن الكبسة؟!“, Strafe: النت يعلق.
+  Nur Gemini-Bilder, ca. 264 Credits Stimmen. Noch frei: gm08 (Einkäufe), gm21 (zu spät), gm22 (Katze auf Auto).
+
+## 22.12. (2): Recherche „Wie kommen Aufrufe?“ und G39/G40
+- Quellen sind überwiegend Drittanbieter (vidIQ, Shopify, quso, fliki), keine offiziellen YouTube-Zahlen. Gemeinsamer Nenner:
+  Test an kleiner Gruppe; entscheidend sind Nicht-Wegwischen (erste 1–2 s), Zu-Ende-Schauen, nochmal Schauen, Teilen, Kommentare.
+- YouTube bremst seit 2026 wiederverwerteten Fremdinhalt und schablonenhafte Massenware (Monetarisierungsregel „inauthentic content“).
+  Risiko für uns: gleiche Schablone, gleiche Bilder. Darum neue Fragen, neue Bilder, andere Titel.
+- Umsetzung: Runde 1 kündigt die letzte Frage an („انتظر آخر سؤال“), letzte Runde ist eine echte Diskussionsfrage und endet mit „اكتب جوابك!“.
+- G39 (1,2/1,15 → 40,1 s): سيارة أطفال/سيارة وردية · شاورما بدون ثوم/بيتزا بالأناناس · Strafe بطنك يطلع أصوات · الحساب · ملياردير/ما تمرض أبد
+- G40 (1,15/1,05 → 41,2 s): هدف في مرماك/تطيح وأنت تحتفل · رسالتك/امتحان · Strafe بين اثنين يشخرون · مديرك/مديره · غني لحالك/فقير مع أصحابك
+- ca. 311 Credits Stimmen, keine Bilder. Bank gm23–gm40 ergänzt. Noch frei: gm08, 21, 22, 23, 33, 34, 37. Neue Prompts 41–60 vergeben.
