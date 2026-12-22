@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.95,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "رونالدو",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_jersey7.webp"
+   },
+   "b": {
+    "label": "ميسي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_jersey10.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr43/assets/v1.mp3",
+   "start": 0.0,
+   "end": 6.426,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "كل ما تتكلم تطلع فقاعات من فمك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm33_bubbles.webp"
+   },
+   "b": {
+    "label": "جزمتك تصفّر مع كل خطوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm34_squeakyshoes.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr43/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.348,
+   "or": 3.76
+  },
+  {
+   "a": {
+    "label": "طول عمرك رز",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_rice.webp"
+   },
+   "b": {
+    "label": "طول عمرك مكرونة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_pasta.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr43/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.72
+  },
+  {
+   "a": {
+    "label": "تجيب مقاضي ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm08_groceries.webp"
+   },
+   "b": {
+    "label": "توصله كل يوم في الزحمة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_traffic.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr43/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.329,
+   "or": 3.44
+  },
+  {
+   "a": {
+    "label": "خمس دقايق مع شخص فقدته",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e4a.png"
+   },
+   "b": {
+    "label": "مليون ريال الحين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_cash.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr43/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 3.72
+  }
+ ]
+}

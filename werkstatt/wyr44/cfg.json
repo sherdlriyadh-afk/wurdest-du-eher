@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.85,
+ "hold": 0.75,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تطير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_fly.webp"
+   },
+   "b": {
+    "label": "تصير غني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_rich.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr44/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.628,
+   "or": 2.96
+  },
+  {
+   "a": {
+    "label": "تتأخر على الدوام كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm21_late.webp"
+   },
+   "b": {
+    "label": "قطوة الجيران تنام على سيارتك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm22_catcar.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr44/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 2.6
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تصحى كل يوم 3 الفجر جوعان",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm37_fridge3am.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr44/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.709,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تعطي ثالث شخص يطلع لك عند المشاركة 1000 ريال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_money.webp"
+   },
+   "b": {
+    "label": "تسافر معه بدون شنطة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm23_nobag.webp"
+   },
+   "pct": [
+    35,
+    65
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr44/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 4
+  },
+  {
+   "a": {
+    "label": "ترجع أصغر 10 سنين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_younger.webp"
+   },
+   "b": {
+    "label": "تشوف مستقبلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2b.png"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr44/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 3.24
+  }
+ ]
+}

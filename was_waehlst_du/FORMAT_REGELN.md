@@ -257,5 +257,5 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   مقاضي ثالث شخص/توصله في الزحمة · خمس دقايق مع شخص فقدته/مليون ريال
 - G42 (mit Folgen): تطير/تصير غني, Spruch „لا تتهاوشون! … آخر سؤال بيجننك!“ · تتأخر/قطوة الجيران · Strafe 3 الفجر جوعان ·
   تعطي ثالث شخص 1000/تسافر معه بدون شنطة · أصغر 10 سنين/تشوف مستقبلك
-- Stand 22.12. abends: Stimmen für G41/G42 sind bei ElevenLabs bestellt, hängen aber wegen einer Störung in der Warteschlange
-  (nicht neu bestellen, sonst doppelte Kosten). Szenen stehen in `werkstatt/mkcfg18.py` als wyr43 (G41) und wyr44 (G42).
+- G41 (40,3 s) und G42 (40,9 s) fertig am 22.12. Bei G41 Runde 1 ist der Endlaut von „حظ“ undeutlich; künftig „حظّه خربان“ schreiben.
+- Bank gm41–gm68 vollständig ergänzt (alle noch frei). Originale in 1:1 liegen in `_werkzeug/bilder_original/`.
