@@ -117,6 +117,16 @@ SPEC['wyr42']=[(1,'تسجل هدف في مرماك','gm27_owngoal.webp','تطي�
  (3,'تتابعني','follow_fixed.png','تجلس في كل طيارة بين اثنين يشخرون','gm24_planesnore.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة يصير مديرك','gm30_bossps.webp','أنت تصير مديره','gm29_meetingsleep.webp',[36,64]),
  (5,'غني بس لحالك طول عمرك','wyr12_palace.webp','فقير مع أصحابك','wyr12_apartment.webp',[49,51])]
+SPEC['wyr43']=[(1,'رونالدو','wyr7_jersey7.webp','ميسي','wyr7_jersey10.webp',[51,49]),
+ (2,'كل ما تتكلم تطلع فقاعات من فمك','gm33_bubbles.webp','جزمتك تصفّر مع كل خطوة','gm34_squeakyshoes.webp',[57,43]),
+ (3,'طول عمرك رز','wyr11_rice.webp','طول عمرك مكرونة','wyr11_pasta.webp',[58,42]),
+ (4,'تجيب مقاضي ثالث شخص يطلع لك عند المشاركة','gm08_groceries.webp','توصله كل يوم في الزحمة','wyr11_traffic.webp',[61,39]),
+ (5,'خمس دقايق مع شخص فقدته','wyr2_e4a.png','مليون ريال الحين','wyr8_cash.webp',[54,46])]
+SPEC['wyr44']=[(1,'تطير','wyr17_fly.webp','تصير غني','wyr10_rich.webp',[47,53]),
+ (2,'تتأخر على الدوام كل يوم','gm21_late.webp','قطوة الجيران تنام على سيارتك كل يوم','gm22_catcar.webp',[39,61]),
+ (3,'تتابعني','follow_fixed.png','تصحى كل يوم 3 الفجر جوعان','gm37_fridge3am.webp',[93,7]),
+ (4,'تعطي ثالث شخص يطلع لك عند المشاركة 1000 ريال','wyr9_money.webp','تسافر معه بدون شنطة','gm23_nobag.webp',[35,65]),
+ (5,'ترجع أصغر 10 سنين','wyr19_younger.webp','تشوف مستقبلك','wyr2_e2b.png',[56,44])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

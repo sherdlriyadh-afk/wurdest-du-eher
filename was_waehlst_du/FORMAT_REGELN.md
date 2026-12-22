@@ -245,3 +245,17 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G39 (1,2/1,15 → 40,1 s): سيارة أطفال/سيارة وردية · شاورما بدون ثوم/بيتزا بالأناناس · Strafe بطنك يطلع أصوات · الحساب · ملياردير/ما تمرض أبد
 - G40 (1,15/1,05 → 41,2 s): هدف في مرماك/تطيح وأنت تحتفل · رسالتك/امتحان · Strafe بين اثنين يشخرون · مديرك/مديره · غني لحالك/فقير مع أصحابك
 - ca. 311 Credits Stimmen, keine Bilder. Bank gm23–gm40 ergänzt. Noch frei: gm08, 21, 22, 23, 33, 34, 37. Neue Prompts 41–60 vergeben.
+
+## Ab 22.12. (Abend): neue Vorgaben vom Nutzer
+- Fokus nur auf Aufrufe. **Folgen-Runde nicht mehr in jedem Video**, sondern nur noch manchmal.
+- **Runde 1 ist immer eine echte Diskussionsfrage**, bei der sich die Leute uneinig sind
+  (iPhone/Samsung, Ronaldo/Messi, fliegen/reich sein …). Danach geht es lustig weiter.
+- Am Anfang immer laut werden, lachen oder etwas Lustiges sagen **und** zum Zu-Ende-Schauen auffordern.
+  Der Spruch ist frei wählbar und soll jedes Mal anders sein (z. B. „wer nicht zu Ende schaut, 3 Jahre kein Glück“).
+- Bilder aus der Bank. Fehlt etwas, dem Nutzer Prompts geben.
+- G41 (ohne Folgen): رونالدو/ميسي, Spruch „اللي ما يكمل للآخر، ثلاث سنين بدون حظ!“ · فقاعات/جزمة تصفّر · رز/مكرونة ·
+  مقاضي ثالث شخص/توصله في الزحمة · خمس دقايق مع شخص فقدته/مليون ريال
+- G42 (mit Folgen): تطير/تصير غني, Spruch „لا تتهاوشون! … آخر سؤال بيجننك!“ · تتأخر/قطوة الجيران · Strafe 3 الفجر جوعان ·
+  تعطي ثالث شخص 1000/تسافر معه بدون شنطة · أصغر 10 سنين/تشوف مستقبلك
+- Stand 22.12. abends: Stimmen für G41/G42 sind bei ElevenLabs bestellt, hängen aber wegen einer Störung in der Warteschlange
+  (nicht neu bestellen, sonst doppelte Kosten). Szenen stehen in `werkstatt/mkcfg18.py` als wyr43 (G41) und wyr44 (G42).

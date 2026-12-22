@@ -8,7 +8,7 @@ wyr10_lego.webp	تدوس على قطعة ليقو كل يوم الصبح	12.12. 
 wyr10_mutabbaq.webp	مطبق	17.12. G19
 wyr10_notv.webp	تنحرم من الكورة سنة كاملة	19.12. G24
 wyr10_poor.webp	تعيش ١٠٠ سنة فقير	
-wyr10_rich.webp	تعيش ٤٠ سنة غني	16.12. G17
+wyr10_rich.webp	تعيش ٤٠ سنة غني	16.12. G17; 22.12. G42
 wyr10_samosa.webp	سمبوسة	11.12. G12
 wyr10_tahoe.webp	تاهو	11.12. G11
 wyr10_writing.webp	أنت تختار اسم ولده	19.12. G27
@@ -19,13 +19,13 @@ wyr11_cook_a.webp	تطبخ عشاء لثالث شخص يطلع لك عند ال�
 wyr11_cook_b.webp	هو يطبخ لك	20.12. G28
 wyr11_georgia.webp	جورجيا	18.12. G23
 wyr11_night.webp	تسهر للفجر	16.12. G17
-wyr11_pasta.webp	مكرونة	
-wyr11_rice.webp	رز	
+wyr11_pasta.webp	مكرونة	22.12. G41
+wyr11_rice.webp	رز	22.12. G41
 wyr11_secrets_a.webp	تعرف كل أسرار أهلك	18.12. G21
 wyr11_secrets_b.webp	أهلك يعرفون كل أسرارك	18.12. G21
 wyr11_sunrise.webp	تصحى بدري	17.12. G18
 wyr11_tea.webp	تشرب الشاي بدون سكر سنة كاملة	19.12. G24
-wyr11_traffic.webp	تعلق في الزحمة ساعتين كل يوم	17.12. G20
+wyr11_traffic.webp	تعلق في الزحمة ساعتين كل يوم	17.12. G20; 22.12. G41
 wyr11_wrangler.webp	رانجلر	18.12. G23
 wyr12_apartment.webp	شقة صغيرة مع أصحابك	17.12. G20; 22.12. G40
 wyr12_bigburger.webp	برجر بحجم سيارة	17.12. G18; 19.12. G26
@@ -44,10 +44,10 @@ wyr12_space.webp	يوم في الفضاء	18.12. G21
 wyr2_e1a.png	تعرف متى تموت	17.12. G20
 wyr2_e1b.png	تعرف كيف تموت	17.12. G20
 wyr2_e2a.png	ترجع للماضي وتغيّر غلطة واحدة	15.12. G16
-wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18
+wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18; 22.12. G42
 wyr2_e3a.png	سنة كاملة بدون جوال	
 wyr2_e3b.png	تكتب اسم أغلى شخص عندك في التعليقات	
-wyr2_e4a.png	خمس دقائق مع شخص فقدته	
+wyr2_e4a.png	خمس دقائق مع شخص فقدته	22.12. G41
 wyr2_e4b.png	عشر سنين زيادة من عمرك	16.12. G17
 wyr2_h1a.png	تنام ليلة في مقبرة	11.12. G11
 wyr2_h1b.png	أسبوع في بيت مهجور / تنام في بيت مهجور	11.12. G12
@@ -109,8 +109,8 @@ wyr7_cola_blue.webp	بيبسي	17.12. G19
 wyr7_cola_red.webp	كوكاكولا	17.12. G19
 wyr7_hot.webp	صيف كامل بدون مكيف	18.12. G22
 wyr7_istanbul.webp	تركيا	11.12. G12
-wyr7_jersey10.webp	ميسي	15.12. G16
-wyr7_jersey7.webp	رونالدو	11.12. G13; 15.12. G16
+wyr7_jersey10.webp	ميسي	15.12. G16; 22.12. G41
+wyr7_jersey7.webp	رونالدو	11.12. G13; 15.12. G16; 22.12. G41
 wyr7_kl.webp	ماليزيا	18.12. G23
 wyr7_mcd.webp	ماكدونالدز	21.12. G32
 wyr7_nocoffee.webp	ما تشرب شاي ولا قهوة شهر كامل	17.12. G20; 19.12. G24
@@ -121,7 +121,7 @@ wyr7_roommates.webp	تسكن سنة مع ثالث شخص يطلع لك عند ا
 wyr8_battery.webp	يخلص شحن جوالك كل يوم الظهر	17.12. G20; 19.12. G25; 21.12. G36
 wyr8_bentley.webp	بنتلي	
 wyr8_blue.webp	الهلال	17.12. G19
-wyr8_cash.webp	مليون ريال الحين	15.12. G16
+wyr8_cash.webp	مليون ريال الحين	15.12. G16; 22.12. G41
 wyr8_clip_a.webp	تحلق شعر ثالث شخص يطلع لك عند المشاركة	18.12. G22
 wyr8_clip_b.webp	هو يحلق شعرك	18.12. G22; 20.12. G30
 wyr8_coins.webp	ريال واحد يتضاعف كل يوم لمدة شهر	15.12. G16
@@ -140,7 +140,7 @@ wyr9_invisible.webp	تصير مخفي	13.12. G15
 wyr9_japan.webp	اليابان	11.12. G13
 wyr9_korea.webp	كوريا	
 wyr9_mind.webp	تقرأ أفكار الناس	13.12. G15; 17.12. G18
-wyr9_money.webp	تعطي ثالث شخص يطلع لك عند المشاركة ١٠٠٠ ريال	
+wyr9_money.webp	تعطي ثالث شخص يطلع لك عند المشاركة ١٠٠٠ ريال	22.12. G42
 wyr9_mustang.webp	موستنق	18.12. G23
 wyr9_phone.webp	ينشر أي شي من حسابك	19.12. G25
 wyr9_pillow.webp	تنام بدون مخدة شهر كامل	13.12. G15; 19.12. G25; 21.12. G35
@@ -173,7 +173,7 @@ wyr16_read_a.webp	تقرأ آخر رسالة في جوال ثالث شخص
 wyr16_read_b.webp	هو يقرأ آخر رسالة في جوالك	19.12. G25
 wyr17_teleport.webp	تنتقل لأي مكان بلحظة	17.12. G18
 wyr17_billionaire.webp	تصير ملياردير	17.12. G18; 22.12. G39
-wyr17_fly.webp	تطير	17.12. G18
+wyr17_fly.webp	تطير	17.12. G18; 22.12. G42
 wyr17_ringing.webp	يرن جوالك كل ما تنام	19.12. G24; 21.12. G34
 wyr17_mindread_a.webp	شخص يقرأ أفكارك	
 wyr19_strong.webp	أقوى إنسان في العالم	16.12. G17; 22.12. G39
@@ -183,7 +183,7 @@ wyr19_languages.webp	تتكلم كل اللغات	16.12. G17
 wyr19_animals.webp	تتكلم مع الحيوانات	16.12. G17
 wyr19_stoptime.webp	توقف الوقت	16.12. G17
 wyr19_money.webp	10 ملايين دولار	16.12. G17
-wyr19_younger.webp	ترجع أصغر 10 سنين	16.12. G17
+wyr19_younger.webp	ترجع أصغر 10 سنين	16.12. G17; 22.12. G42
 wyr19_famous.webp	تصير مشهور	16.12. G17
 wyr20_clone.webp	تنسخ نفسك	17.12. G18
 wyr20_shapeshift.webp	تتحول لأي شخص	17.12. G18
@@ -235,7 +235,7 @@ gm03_camel.webp	تروح الدوام على جمل	22.12. G37
 gm04_horse.webp	تروح المدرسة على حصان	22.12. G37
 gm05_earbuds.webp	سماعاتك تضيع كل يوم	22.12. G37
 gm06_gamelag.webp	النت يعلق في كل قيم	22.12. G38
-gm08_groceries.webp	تجيب مقاضي البيت كل يوم	
+gm08_groceries.webp	تجيب مقاضي البيت كل يوم	22.12. G41
 gm09_kabsanomeat.webp	كبسة بدون لحم	22.12. G38
 gm10_burgernosauce.webp	برجر بدون صوص	22.12. G38
 gm11_grandpacar.webp	جدك يختار سيارتك	22.12. G37
@@ -248,9 +248,9 @@ gm17_lion.webp	أسد في البيت	22.12. G37
 gm18_crocodile.webp	تمساح في المسبح	22.12. G37
 gm19_foul.webp	فول كل يوم فطور	22.12. G37
 gm20_eggs.webp	بيض كل يوم عشاء	22.12. G37
-gm21_late.webp	تتأخر على الدوام كل يوم	
-gm22_catcar.webp	قطوة الجيران تنام على سيارتك كل يوم	
-gm23_nobag.webp	تسافر بدون شنطة	
+gm21_late.webp	تتأخر على الدوام كل يوم	22.12. G42
+gm22_catcar.webp	قطوة الجيران تنام على سيارتك كل يوم	22.12. G42
+gm23_nobag.webp	تسافر بدون شنطة	22.12. G42
 gm24_planesnore.webp	تجلس في الطيارة بين اثنين يشخرون	22.12. G40
 gm25_mathexam.webp	امتحان رياضيات مفاجئ	22.12. G40
 gm26_noteread.webp	الأستاذ يقرأ رسالتك قدام الفصل	22.12. G40
@@ -260,11 +260,11 @@ gm29_meetingsleep.webp	تنام في اجتماع مهم	22.12. G40
 gm30_bossps.webp	المدير يشوفك تلعب بلايستيشن في الدوام	22.12. G40
 gm31_shawarmanogarlic.webp	شاورما بدون ثوم	22.12. G39
 gm32_pineapple.webp	بيتزا بالأناناس	22.12. G39
-gm33_bubbles.webp	كل ما تتكلم تطلع فقاعات من فمك	
-gm34_squeakyshoes.webp	جزمتك تصفّر مع كل خطوة	
+gm33_bubbles.webp	كل ما تتكلم تطلع فقاعات من فمك	22.12. G41
+gm34_squeakyshoes.webp	جزمتك تصفّر مع كل خطوة	22.12. G41
 gm35_toycar.webp	تروح الدوام بسيارة أطفال	22.12. G39
 gm36_pinkcar.webp	سيارتك وردية فيها ورود	22.12. G39
-gm37_fridge3am.webp	تصحى كل يوم 3 الفجر جوعان	
+gm37_fridge3am.webp	تصحى كل يوم 3 الفجر جوعان	22.12. G42
 gm38_stomach.webp	بطنك يطلع أصوات في اجتماع هادي	22.12. G39
 gm39_paybill.webp	تدفع الحساب كل مرة مع أصحابك	22.12. G39
 gm40_nowallet.webp	أصحابك ينسون محافظهم دايم	22.12. G39
