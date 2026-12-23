@@ -127,6 +127,16 @@ SPEC['wyr44']=[(1,'تطير','wyr17_fly.webp','تصير غني','wyr10_rich.webp
  (3,'تتابعني','follow_fixed.png','تصحى كل يوم 3 الفجر جوعان','gm37_fridge3am.webp',[93,7]),
  (4,'تعطي ثالث شخص يطلع لك عند المشاركة 1000 ريال','wyr9_money.webp','تسافر معه بدون شنطة','gm23_nobag.webp',[35,65]),
  (5,'ترجع أصغر 10 سنين','wyr19_younger.webp','تشوف مستقبلك','wyr2_e2b.png',[56,44])]
+SPEC['wyr45']=[(1,'ذكي وفقير','gm63_smartpoor.webp','غبي وغني','gm64_dumbrich.webp',[48,52]),
+ (2,'ماعز يدخل بيتك كل يوم','gm58_goathouse.webp','دجاجة تصحّيك كل يوم','gm59_chickenalarm.webp',[37,63]),
+ (3,'تنام 12 ساعة كل يوم','gm56_sleep12h.webp','ما تحتاج تنام أبد','gm57_nosleep.webp',[56,44]),
+ (4,'ثالث شخص يطلع لك عند المشاركة ترسله قبل 100 سنة','gm67_past100.webp','ترسله بعد 100 سنة','gm68_future100.webp',[59,41]),
+ (5,'مشهور والكل يكرهك','gm65_famoushated.webp','محد يعرفك والكل يحبك','gm66_belovednobody.webp',[45,55])]
+SPEC['wyr46']=[(1,'بيت أحلامك','gm62_dreamhouse.webp','سيارة أحلامك','gm61_dreamcar.webp',[54,46]),
+ (2,'ترجع طفل يوم واحد','gm46_kidday.webp','تقابل نفسك بعد 30 سنة','gm47_oldself.webp',[58,42]),
+ (3,'قرية هادية وجارك خروف','gm42_quietvillage.webp','مدينة كبيرة وكلها زحمة','gm43_citytraffic.webp',[57,43]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يفوز بمليون ريال','gm55_winmillion.webp','أنت تاخذ سوبرماركت ببلاش سنة','gm60_freemarket.webp',[38,62]),
+ (5,'وظيفة تحبها براتب قليل','gm44_lovejob.webp','وظيفة تكرهها براتب كبير','gm45_hatejob.webp',[49,51])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

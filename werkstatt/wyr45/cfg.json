@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.85,
+ "hold": 0.75,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "ذكي وفقير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm63_smartpoor.webp"
+   },
+   "b": {
+    "label": "غبي وغني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm64_dumbrich.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr45/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.079,
+   "or": 1.44
+  },
+  {
+   "a": {
+    "label": "ماعز يدخل بيتك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm58_goathouse.webp"
+   },
+   "b": {
+    "label": "دجاجة تصحّيك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm59_chickenalarm.webp"
+   },
+   "pct": [
+    37,
+    63
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr45/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.407,
+   "or": 3.16
+  },
+  {
+   "a": {
+    "label": "تنام 12 ساعة كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm56_sleep12h.webp"
+   },
+   "b": {
+    "label": "ما تحتاج تنام أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm57_nosleep.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr45/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.598,
+   "or": 2.44
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة ترسله قبل 100 سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm67_past100.webp"
+   },
+   "b": {
+    "label": "ترسله بعد 100 سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm68_future100.webp"
+   },
+   "pct": [
+    59,
+    41
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr45/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.426,
+   "or": 4.84
+  },
+  {
+   "a": {
+    "label": "مشهور والكل يكرهك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm65_famoushated.webp"
+   },
+   "b": {
+    "label": "محد يعرفك والكل يحبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm66_belovednobody.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr45/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.549,
+   "or": 3.6
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.7,
+ "hold": 0.6,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "بيت أحلامك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm62_dreamhouse.webp"
+   },
+   "b": {
+    "label": "سيارة أحلامك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm61_dreamcar.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr46/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.811,
+   "or": 1.44
+  },
+  {
+   "a": {
+    "label": "ترجع طفل يوم واحد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm46_kidday.webp"
+   },
+   "b": {
+    "label": "تقابل نفسك بعد 30 سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm47_oldself.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr46/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.486,
+   "or": 2.96
+  },
+  {
+   "a": {
+    "label": "قرية هادية وجارك خروف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm42_quietvillage.webp"
+   },
+   "b": {
+    "label": "مدينة كبيرة وكلها زحمة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm43_citytraffic.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr46/assets/v3.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 2.88
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يفوز بمليون ريال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm55_winmillion.webp"
+   },
+   "b": {
+    "label": "أنت تاخذ سوبرماركت ببلاش سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm60_freemarket.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr46/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 4.32
+  },
+  {
+   "a": {
+    "label": "وظيفة تحبها براتب قليل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm44_lovejob.webp"
+   },
+   "b": {
+    "label": "وظيفة تكرهها براتب كبير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm45_hatejob.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr46/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.471,
+   "or": 3.64
+  }
+ ]
+}

@@ -259,3 +259,10 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   تعطي ثالث شخص 1000/تسافر معه بدون شنطة · أصغر 10 سنين/تشوف مستقبلك
 - G41 (40,3 s) und G42 (40,9 s) fertig am 22.12. Bei G41 Runde 1 ist der Endlaut von „حظ“ undeutlich; künftig „حظّه خربان“ schreiben.
 - Bank gm41–gm68 vollständig ergänzt (alle noch frei). Originale in 1:1 liegen in `_werkzeug/bilder_original/`.
+
+## 23.12.: G43 und G44 (beide ohne Folgen, nur neue Gemini-Bilder, ca. 350 Credits)
+- G43 (0,85/0,75): ذكي وفقير/غبي وغني, Spruch „اللي ما يكمل للآخر، بيلقى ماعز في بيته!“ (Runde 2 löst den Witz ein) · ماعز/دجاجة ·
+  تنام 12 ساعة/ما تنام أبد · ثالث شخص ترسله قبل/بعد 100 سنة · مشهور ومكروه/مجهول ومحبوب
+- G44 (0,7/0,6): بيت/سيارة أحلامك, Spruch „لا تطلع! آخر سؤال بيخرب بينك وبين أصحابك!“ · ترجع طفل/تقابل نفسك بعد 30 سنة ·
+  قرية وجارك خروف/مدينة زحمة · ثالث شخص يفوز بمليون/سوبرماركت لك · وظيفة تحبها/تكرهها
+- Noch frei: gm41, 48, 49, 50, 51, 52, 53, 54. Im nächsten Video darf wieder eine Folgen-Runde rein.
