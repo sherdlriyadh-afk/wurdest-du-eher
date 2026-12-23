@@ -137,6 +137,16 @@ SPEC['wyr46']=[(1,'بيت أحلامك','gm62_dreamhouse.webp','سيارة أح�
  (3,'قرية هادية وجارك خروف','gm42_quietvillage.webp','مدينة كبيرة وكلها زحمة','gm43_citytraffic.webp',[57,43]),
  (4,'ثالث شخص يطلع لك عند المشاركة يفوز بمليون ريال','gm55_winmillion.webp','أنت تاخذ سوبرماركت ببلاش سنة','gm60_freemarket.webp',[38,62]),
  (5,'وظيفة تحبها براتب قليل','gm44_lovejob.webp','وظيفة تكرهها براتب كبير','gm45_hatejob.webp',[49,51])]
+SPEC['wyr47']=[(1,'الهلال','wyr8_blue.webp','النصر','wyr8_yellow.webp',[50,50]),
+ (2,'قطوتك تتكلم وتفضحك','wyr38_talkcat.webp','كلبك يطلع أذكى منك','wyr38_homeworkdog.webp',[42,58]),
+ (3,'تتابعني','follow_fixed.png','شنطتك تضيع في كل سفرة','gm23_nobag.webp',[94,6]),
+ (4,'تضيع في الصحراء مع ثالث شخص يطلع لك عند المشاركة','gm48_onefriend.webp','تضيع لحالك','wyr6_desert_tent.webp',[66,34]),
+ (5,'تتقاعد الحين براتب بسيط','gm51_earlyretire.webp','تشتغل لين 60 وتصير مليونير','wyr10_rich.webp',[47,53])]
+SPEC['wyr48']=[(1,'تفوز بكاس العالم','gm54_worldcup.webp','تصير ملياردير','wyr17_billionaire.webp',[46,54]),
+ (2,'تحضر عرسك بلبس دجاجة','gm12_chickencostume.webp','توصل عرسك على جمل','gm03_camel.webp',[24,76]),
+ (3,'تتابعني','follow_fixed.png','كل إشارة توصلها تصير حمراء','gm43_citytraffic.webp',[92,8]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يداوم بدالك','gm50_fourdays.webp','يدفع حسابك كل مرة','gm39_paybill.webp',[52,48]),
+ (5,'بيت كبير بعيد عن أهلك','gm52_bighousealone.webp','بيت صغير جنب أهلك','gm53_smallhousefamily.webp',[44,56])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

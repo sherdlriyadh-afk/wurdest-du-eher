@@ -266,3 +266,13 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G44 (0,7/0,6): بيت/سيارة أحلامك, Spruch „لا تطلع! آخر سؤال بيخرب بينك وبين أصحابك!“ · ترجع طفل/تقابل نفسك بعد 30 سنة ·
   قرية وجارك خروف/مدينة زحمة · ثالث شخص يفوز بمليون/سوبرماركت لك · وظيفة تحبها/تكرهها
 - Noch frei: gm41, 48, 49, 50, 51, 52, 53, 54. Im nächsten Video darf wieder eine Folgen-Runde rein.
+
+## Ab 23.12. (G45): Folgen-Runde wieder in JEDEM Video
+- Wunsch des Nutzers: Jedes Video hat in Runde 3 „تتابعني… ولّا <Strafe>؟!“, laut gesprochen, jedes Mal mit einer neuen Strafe.
+  Das ersetzt die Regel „nur noch manchmal“. Hauptziel bleiben die Aufrufe (10 Millionen qualifizierte Aufrufe).
+- G45 (1,1/1,0 → 41,5 s): الهلال/النصر, Spruch „هدّوا أعصابكم! اللي ما يكمل للآخر، فريقه يخسر!“ · قطوة تفضحك/كلب أذكى منك ·
+  Strafe: Koffer geht auf jeder Reise verloren · mit ثالث شخص in der Wüste/allein · sofort Rente/bis 60 arbeiten und Millionär
+- G46 (1,0/0,95 → 41,5 s): كاس العالم/ملياردير, Spruch „كمّل للآخر! السؤال الثالث فيه عقاب!“ · Hochzeit im Hühnerkostüm/auf dem Kamel ·
+  Strafe: jede Ampel wird rot · ثالث شخص يداوم بدالك/يدفع حسابك · großes Haus weit weg/kleines Haus bei der Familie
+- „ثالث شخص“ am Satzanfang mit [excited] klang wie „فهذا الشخص“. Besser ohne Tag und mit Komma nach „المشاركة“.
+- Noch frei: nur gm41 und gm49. Neue Gemini-Bilder nötig (Prompts ab 69).

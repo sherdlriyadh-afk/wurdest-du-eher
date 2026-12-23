@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.95,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تفوز بكاس العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm54_worldcup.webp"
+   },
+   "b": {
+    "label": "تصير ملياردير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_billionaire.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr48/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.706,
+   "or": 1.68
+  },
+  {
+   "a": {
+    "label": "تحضر عرسك بلبس دجاجة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm12_chickencostume.webp"
+   },
+   "b": {
+    "label": "توصل عرسك على جمل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm03_camel.webp"
+   },
+   "pct": [
+    24,
+    76
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr48/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 3.12
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "كل إشارة توصلها تصير حمراء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm43_citytraffic.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr48/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يداوم بدالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm50_fourdays.webp"
+   },
+   "b": {
+    "label": "يدفع حسابك كل مرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm39_paybill.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr48/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 3.92
+  },
+  {
+   "a": {
+    "label": "بيت كبير بعيد عن أهلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm52_bighousealone.webp"
+   },
+   "b": {
+    "label": "بيت صغير جنب أهلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm53_smallhousefamily.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr48/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 3.64
+  }
+ ]
+}

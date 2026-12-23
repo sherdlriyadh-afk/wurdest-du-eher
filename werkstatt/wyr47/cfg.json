@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.1,
+ "hold": 1.0,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "الهلال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_blue.webp"
+   },
+   "b": {
+    "label": "النصر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_yellow.webp"
+   },
+   "pct": [
+    50,
+    50
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr47/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "قطوتك تتكلم وتفضحك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_talkcat.webp"
+   },
+   "b": {
+    "label": "كلبك يطلع أذكى منك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_homeworkdog.webp"
+   },
+   "pct": [
+    42,
+    58
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr47/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 3.32
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "شنطتك تضيع في كل سفرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm23_nobag.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr47/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "تضيع في الصحراء مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm48_onefriend.webp"
+   },
+   "b": {
+    "label": "تضيع لحالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_desert_tent.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr47/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.251,
+   "or": 3.88
+  },
+  {
+   "a": {
+    "label": "تتقاعد الحين براتب بسيط",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm51_earlyretire.webp"
+   },
+   "b": {
+    "label": "تشتغل لين 60 وتصير مليونير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_rich.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr47/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.471,
+   "or": 3.52
+  }
+ ]
+}
