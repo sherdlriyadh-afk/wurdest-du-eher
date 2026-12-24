@@ -147,6 +147,16 @@ SPEC['wyr48']=[(1,'تفوز بكاس العالم','gm54_worldcup.webp','تصي�
  (3,'تتابعني','follow_fixed.png','كل إشارة توصلها تصير حمراء','gm43_citytraffic.webp',[92,8]),
  (4,'ثالث شخص يطلع لك عند المشاركة يداوم بدالك','gm50_fourdays.webp','يدفع حسابك كل مرة','gm39_paybill.webp',[52,48]),
  (5,'بيت كبير بعيد عن أهلك','gm52_bighousealone.webp','بيت صغير جنب أهلك','gm53_smallhousefamily.webp',[44,56])]
+SPEC['wyr49']=[(1,'العمر كله كبسة','wyr_kabsa.png','العمر كله برجر','wyr3_burger.webp',[57,43]),
+ (2,'توصل المدرسة على حصان','gm04_horse.webp','توصل بسيارة أطفال','gm35_toycar.webp',[72,28]),
+ (3,'تتابعني','follow_fixed.png','تمشي زي البطريق أسبوع كامل','wyr28_penguin.webp',[93,7]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك','wyr10_baby.webp','يختار سيارتك','gm36_pinkcar.webp',[38,62]),
+ (5,'صديق واحد وفي','gm48_onefriend.webp','ألف صديق مجاملة','gm49_fakefriends.webp',[81,19])]
+SPEC['wyr50']=[(1,'تنتقل لأي مكان بلحظة','wyr17_teleport.webp','توقف الوقت','wyr19_stoptime.webp',[52,48]),
+ (2,'أسد نايم على كنبتك','gm17_lion.webp','ماعز ياكل أثاث بيتك','gm58_goathouse.webp',[45,55]),
+ (3,'تتابعني','follow_fixed.png','يصير صوتك صوت بطة','wyr28_duckvoice.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يشوف سجل بحثك','wyr28_searchhist.webp','يرسل فويس من جوالك في قروب العايلة','wyr38_familyvoice.webp',[41,59]),
+ (5,'تعيش 60 سنة بصحة كاملة','gm41_fullhealth.webp','تعيش 200 سنة وأنت تعبان','wyr20_old200.webp',[78,22])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

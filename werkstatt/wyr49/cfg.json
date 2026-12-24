@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.1,
+ "hold": 1.0,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "العمر كله كبسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr_kabsa.png"
+   },
+   "b": {
+    "label": "العمر كله برجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_burger.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr49/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.359,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "توصل المدرسة على حصان",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm04_horse.webp"
+   },
+   "b": {
+    "label": "توصل بسيارة أطفال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm35_toycar.webp"
+   },
+   "pct": [
+    72,
+    28
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr49/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.833,
+   "or": 3.08
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تمشي زي البطريق أسبوع كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_penguin.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr49/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يختار اسم ولدك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_baby.webp"
+   },
+   "b": {
+    "label": "يختار سيارتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm36_pinkcar.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr49/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 4.28
+  },
+  {
+   "a": {
+    "label": "صديق واحد وفي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm48_onefriend.webp"
+   },
+   "b": {
+    "label": "ألف صديق مجاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm49_fakefriends.webp"
+   },
+   "pct": [
+    81,
+    19
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr49/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 3.12
+  }
+ ]
+}

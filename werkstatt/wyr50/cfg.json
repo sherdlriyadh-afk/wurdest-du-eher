@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تنتقل لأي مكان بلحظة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_teleport.webp"
+   },
+   "b": {
+    "label": "توقف الوقت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_stoptime.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr50/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 2.28
+  },
+  {
+   "a": {
+    "label": "أسد نايم على كنبتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm17_lion.webp"
+   },
+   "b": {
+    "label": "ماعز ياكل أثاث بيتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm58_goathouse.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr50/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 2.96
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "يصير صوتك صوت بطة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_duckvoice.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr50/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.004,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يشوف سجل بحثك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_searchhist.webp"
+   },
+   "b": {
+    "label": "يرسل فويس من جوالك في قروب العايلة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_familyvoice.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr50/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 4.08
+  },
+  {
+   "a": {
+    "label": "تعيش 60 سنة بصحة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm41_fullhealth.webp"
+   },
+   "b": {
+    "label": "تعيش 200 سنة وأنت تعبان",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_old200.webp"
+   },
+   "pct": [
+    78,
+    22
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr50/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.628,
+   "or": 3.88
+  }
+ ]
+}

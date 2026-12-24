@@ -276,3 +276,10 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: jede Ampel wird rot · ثالث شخص يداوم بدالك/يدفع حسابك · großes Haus weit weg/kleines Haus bei der Familie
 - „ثالث شخص“ am Satzanfang mit [excited] klang wie „فهذا الشخص“. Besser ohne Tag und mit Komma nach „المشاركة“.
 - Noch frei: nur gm41 und gm49. Neue Gemini-Bilder nötig (Prompts ab 69).
+
+## 24.12.: G47 und G48 (ältere Bank-Bilder neu kombiniert, weil noch keine neuen Bilder da sind)
+- G47 (1,1/1,0 → 41,6 s): العمر كله كبسة/برجر, Spruch „لا تقول الثنين! اللي ما يكمل للآخر، ينام جوعان!“ · Schule auf Pferd/im Kinderauto ·
+  Strafe: eine Woche wie ein Pinguin laufen · ثالث شخص يختار اسم ولدك/سيارتك · صديق واحد وفي/ألف صديق مجاملة
+- G48 (0,9/0,85): تنتقل بلحظة/توقف الوقت, Spruch „لا تطلع! السؤال الثاني فيه أسد!“ · Löwe auf dem Sofa/Ziege frisst Möbel ·
+  Strafe: Stimme wie eine Ente · ثالث شخص يشوف سجل بحثك/يرسل فويس في قروب العايلة · 60 سنة بصحة/200 سنة وأنت تعبان
+- Kein ungenutztes Gemini-Bild mehr. Prompts 69–80 sind noch offen.
