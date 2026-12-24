@@ -284,3 +284,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Stimme wie eine Ente · ثالث شخص يشوف سجل بحثك/يرسل فويس في قروب العايلة · 60 سنة بصحة/200 سنة وأنت تعبان
 - Kein ungenutztes Gemini-Bild mehr. Prompts 69–80 sind noch offen.
 - 24.12.: Bank um gm69–gm92 ergänzt (alle 24 noch frei). Folgen-Strafen: gm75, 76, 77, 78, 91, 92. Teilen-Runde: gm89/gm90.
+
+## 24.12.: G49 und G50 (nur neue Gemini-Bilder)
+- G49 (0,9/0,85 → 41,3 s): كنز في الصحراء/بترول تحت بيتك, Spruch „اللي ما يكمل للآخر، الكنز يروح لجيرانه!“ · قرد يسوق/جمل في سريرك ·
+  Strafe: Vogel klaut jeden Tag das Mittagessen · mit ثالث شخص eine Nacht im Freizeitpark/Supermarkt · عرس كبير ومديون/عرس بسيط
+- G50 (0,9/0,85 → 41,7 s): أكل أمك/أفخم مطعم, Spruch „انتبه، أمك تسمعك! كمّل للآخر!“ · أستاذك يسكن معك/مديرك يصحيك ·
+  Strafe: Stromausfall in der letzten Spielminute · ein Jahr mit ثالث شخص im Jet/auf der Jacht · عند أبوك/مدير ما يطيقك والراتب دبل
+- „في البر“ wird unklar gesprochen, besser „في الصحراء“.
+- Noch frei: gm77, 78, 79, 80, 91, 92.

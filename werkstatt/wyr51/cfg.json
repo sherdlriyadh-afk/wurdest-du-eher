@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تلقى كنز في الصحراء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm81_treasure.webp"
+   },
+   "b": {
+    "label": "تلقى بترول تحت بيتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm82_oilhouse.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr51/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.706,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "قرد يسوق سيارتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm87_monkeydriver.webp"
+   },
+   "b": {
+    "label": "جمل ينام في سريرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm88_camelbed.webp"
+   },
+   "pct": [
+    37,
+    63
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr51/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.486,
+   "or": 2.88
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "طير يسرق غداك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm76_seagull.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr51/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "تنحبس ليلة في الملاهي مع ثالث شخص يطلع لك عند المشاركة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm89_funpark.webp"
+   },
+   "b": {
+    "label": "تنحبسون في سوبرماركت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm90_marketnight.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr51/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.191,
+   "or": 4.6
+  },
+  {
+   "a": {
+    "label": "عرس كبير وتطلع مديون",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm69_bigwedding.webp"
+   },
+   "b": {
+    "label": "عرس بسيط وفلوسك في جيبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm70_smallwedding.webp"
+   },
+   "pct": [
+    23,
+    77
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr51/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.549,
+   "or": 3.64
+  }
+ ]
+}

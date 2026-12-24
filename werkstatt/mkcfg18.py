@@ -157,6 +157,16 @@ SPEC['wyr50']=[(1,'تنتقل لأي مكان بلحظة','wyr17_teleport.webp',
  (3,'تتابعني','follow_fixed.png','يصير صوتك صوت بطة','wyr28_duckvoice.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة يشوف سجل بحثك','wyr28_searchhist.webp','يرسل فويس من جوالك في قروب العايلة','wyr38_familyvoice.webp',[41,59]),
  (5,'تعيش 60 سنة بصحة كاملة','gm41_fullhealth.webp','تعيش 200 سنة وأنت تعبان','wyr20_old200.webp',[78,22])]
+SPEC['wyr51']=[(1,'تلقى كنز في الصحراء','gm81_treasure.webp','تلقى بترول تحت بيتك','gm82_oilhouse.webp',[41,59]),
+ (2,'قرد يسوق سيارتك','gm87_monkeydriver.webp','جمل ينام في سريرك','gm88_camelbed.webp',[37,63]),
+ (3,'تتابعني','follow_fixed.png','طير يسرق غداك كل يوم','gm76_seagull.webp',[94,6]),
+ (4,'تنحبس ليلة في الملاهي مع ثالث شخص يطلع لك عند المشاركة','gm89_funpark.webp','تنحبسون في سوبرماركت','gm90_marketnight.webp',[54,46]),
+ (5,'عرس كبير وتطلع مديون','gm69_bigwedding.webp','عرس بسيط وفلوسك في جيبك','gm70_smallwedding.webp',[23,77])]
+SPEC['wyr52']=[(1,'أكل أمك كل يوم','gm71_momfood.webp','أفخم مطعم في العالم','gm72_luxuryrestaurant.webp',[74,26]),
+ (2,'أستاذك يسكن معك','gm85_teacherhome.webp','مديرك يصحيك كل يوم','gm86_bosshome.webp',[48,52]),
+ (3,'تتابعني','follow_fixed.png','تنقطع الكهرباء في آخر دقيقة من المباراة','gm75_tvoff.webp',[95,5]),
+ (4,'تعيش سنة مع ثالث شخص يطلع لك عند المشاركة في طيارة خاصة','gm83_livejet.webp','تعيشون في يخت','gm84_liveyacht.webp',[44,56]),
+ (5,'تشتغل عند أبوك','gm73_fatherboss.webp','عند مدير ما يطيقك والراتب دبل','gm74_meanboss.webp',[53,47])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

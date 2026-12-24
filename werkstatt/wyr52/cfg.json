@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أكل أمك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm71_momfood.webp"
+   },
+   "b": {
+    "label": "أفخم مطعم في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm72_luxuryrestaurant.webp"
+   },
+   "pct": [
+    74,
+    26
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr52/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "أستاذك يسكن معك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm85_teacherhome.webp"
+   },
+   "b": {
+    "label": "مديرك يصحيك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm86_bosshome.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr52/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.642,
+   "or": 3.16
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تنقطع الكهرباء في آخر دقيقة من المباراة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm75_tvoff.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr52/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.362,
+   "or": 1.04
+  },
+  {
+   "a": {
+    "label": "تعيش سنة مع ثالث شخص يطلع لك عند المشاركة في طيارة خاصة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm83_livejet.webp"
+   },
+   "b": {
+    "label": "تعيشون في يخت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm84_liveyacht.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr52/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.348,
+   "or": 5.08
+  },
+  {
+   "a": {
+    "label": "تشتغل عند أبوك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm73_fatherboss.webp"
+   },
+   "b": {
+    "label": "عند مدير ما يطيقك والراتب دبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm74_meanboss.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr52/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.079,
+   "or": 2.76
+  }
+ ]
+}
