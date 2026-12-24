@@ -283,3 +283,4 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G48 (0,9/0,85): تنتقل بلحظة/توقف الوقت, Spruch „لا تطلع! السؤال الثاني فيه أسد!“ · Löwe auf dem Sofa/Ziege frisst Möbel ·
   Strafe: Stimme wie eine Ente · ثالث شخص يشوف سجل بحثك/يرسل فويس في قروب العايلة · 60 سنة بصحة/200 سنة وأنت تعبان
 - Kein ungenutztes Gemini-Bild mehr. Prompts 69–80 sind noch offen.
+- 24.12.: Bank um gm69–gm92 ergänzt (alle 24 noch frei). Folgen-Strafen: gm75, 76, 77, 78, 91, 92. Teilen-Runde: gm89/gm90.
