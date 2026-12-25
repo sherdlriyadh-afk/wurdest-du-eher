@@ -200,7 +200,7 @@ wyr20_liedetect.webp	تعرف إذا أحد يكذب عليك	17.12. G18
 wyr20_lie.webp	تكذب ومحد يكشفك	17.12. G18
 wyr28_dadchats.webp	أبوك يقرأ كل محادثاتك	19.12. G26; 21.12. G32
 wyr28_searchhist.webp	أصحابك يشوفون سجل البحث حقك	19.12. G26; 20.12. G31; 21.12. G33; 21.12. G35; 24.12. G48
-wyr28_duckvoice.webp	تتكلم بصوت بطة	19.12. G26; 21.12. G32; 24.12. G48
+wyr28_duckvoice.webp	تتكلم بصوت بطة	19.12. G26; 21.12. G32; 24.12. G48; 25.12. G54
 wyr28_penguin.webp	تمشي زي البطريق	19.12. G26; 21.12. G32; 24.12. G47
 wyr28_thinkaloud.webp	تقول كل اللي في بالك بصوت عالي	19.12. G26; 21.12. G32
 wyr28_hearall.webp	تسمع كل اللي يقولونه عنك	19.12. G26; 20.12. G29; 20.12. G31
@@ -239,7 +239,7 @@ gm08_groceries.webp	تجيب مقاضي البيت كل يوم	22.12. G41
 gm09_kabsanomeat.webp	كبسة بدون لحم	22.12. G38
 gm10_burgernosauce.webp	برجر بدون صوص	22.12. G38
 gm11_grandpacar.webp	جدك يختار سيارتك	22.12. G37
-gm12_chickencostume.webp	عمك يختار وظيفتك	22.12. G37; 23.12. G46
+gm12_chickencostume.webp	عمك يختار وظيفتك	22.12. G37; 23.12. G46; 25.12. G54
 gm13_schooldance.webp	ترقص قدام كل المدرسة	22.12. G38; 25.12. G51
 gm14_micvoice.webp	صوتك يطلع غلط في الإذاعة المدرسية	22.12. G38
 gm15_flipflops.webp	تروح الدوام بالشبشب	22.12. G38
@@ -261,11 +261,11 @@ gm30_bossps.webp	المدير يشوفك تلعب بلايستيشن في الد
 gm31_shawarmanogarlic.webp	شاورما بدون ثوم	22.12. G39
 gm32_pineapple.webp	بيتزا بالأناناس	22.12. G39
 gm33_bubbles.webp	كل ما تتكلم تطلع فقاعات من فمك	22.12. G41
-gm34_squeakyshoes.webp	جزمتك تصفّر مع كل خطوة	22.12. G41
+gm34_squeakyshoes.webp	جزمتك تصفّر مع كل خطوة	22.12. G41; 25.12. G54
 gm35_toycar.webp	تروح الدوام بسيارة أطفال	22.12. G39; 24.12. G47
 gm36_pinkcar.webp	سيارتك وردية فيها ورود	22.12. G39; 24.12. G47
 gm37_fridge3am.webp	تصحى كل يوم 3 الفجر جوعان	22.12. G42
-gm38_stomach.webp	بطنك يطلع أصوات في اجتماع هادي	22.12. G39
+gm38_stomach.webp	بطنك يطلع أصوات في اجتماع هادي	22.12. G39; 25.12. G54
 gm39_paybill.webp	تدفع الحساب كل مرة مع أصحابك	22.12. G39; 23.12. G46
 gm40_nowallet.webp	أصحابك ينسون محافظهم دايم	22.12. G39
 gm49_fakefriends.webp	ألف صديق مجاملة	24.12. G47
@@ -320,19 +320,19 @@ gm89_funpark.webp	تنحبس ليلة في ملاهي مع ثالث شخص	24.12
 gm90_marketnight.webp	تنحبس ليلة في سوبرماركت مع ثالث شخص	24.12. G49
 gm91_coldshower.webp	الدش يطلع ماء بارد كل يوم	25.12. G51
 gm92_icecreamfall.webp	الآيس كريم يطيح منك كل مرة	
-gm93_southpole.webp	تعيش سنة في القطب مع البطاريق	
-gm94_lonelyisland.webp	تعيش سنة في جزيرة لحالك	
-gm95_grandpatiktok.webp	جدك يصير مشهور تيك توك	
-gm96_dadyoutuber.webp	أبوك يصير يوتيوبر	
-gm97_ostrichchase.webp	نعامة تلحقك للدوام كل يوم	
-gm98_monkeykitchen.webp	قرد يسكن في مطبخك	
-gm99_ownclub.webp	تملك نادي كورة	
-gm100_ownrestaurant.webp	تملك سلسلة مطاعم	
-gm101_flyingcar.webp	سيارة تطير	
-gm102_underseahouse.webp	بيت تحت البحر	
-gm103_shawarmafriend.webp	تفتح مطعم شاورما مع ثالث شخص	
-gm104_spacefriend.webp	تطلع الفضاء مع ثالث شخص	
-gm105_chairbreak.webp	الكرسي ينكسر فيك في كل عزيمة	
-gm106_pigeonthobe.webp	الحمام يوسخ ثوبك كل يوم	
+gm93_southpole.webp	تعيش سنة في القطب مع البطاريق	25.12. G54
+gm94_lonelyisland.webp	تعيش سنة في جزيرة لحالك	25.12. G54
+gm95_grandpatiktok.webp	جدك يصير مشهور تيك توك	25.12. G53
+gm96_dadyoutuber.webp	أبوك يصير يوتيوبر	25.12. G53
+gm97_ostrichchase.webp	نعامة تلحقك للدوام كل يوم	25.12. G53
+gm98_monkeykitchen.webp	قرد يسكن في مطبخك	25.12. G53
+gm99_ownclub.webp	تملك نادي كورة	25.12. G53
+gm100_ownrestaurant.webp	تملك سلسلة مطاعم	25.12. G53
+gm101_flyingcar.webp	سيارة تطير	25.12. G54
+gm102_underseahouse.webp	بيت تحت البحر	25.12. G54
+gm103_shawarmafriend.webp	تفتح مطعم شاورما مع ثالث شخص	25.12. G53
+gm104_spacefriend.webp	تطلع الفضاء مع ثالث شخص	25.12. G53
+gm105_chairbreak.webp	الكرسي ينكسر فيك في كل عزيمة	25.12. G54
+gm106_pigeonthobe.webp	الحمام يوسخ ثوبك كل يوم	25.12. G53
 gm107_lostparking.webp	تضيع سيارتك في كل مواقف	
 gm108_raincloud.webp	المطر يطيح عليك لحالك كل يوم	

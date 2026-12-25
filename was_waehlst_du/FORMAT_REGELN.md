@@ -299,3 +299,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G52 (0,9/0,85 → 41,3 s): سفر ببلاش/أكل ببلاش طول عمرك, Spruch „اللي ما يكمل للآخر، يدفع الحساب!“ · 30 دور على الدرج/حافي في عز الصيف ·
   Strafe: jedes Mal den Flug verpassen · ثالث شخص يطبخ لك/يختار لبسك · كل عمرك بدون إنترنت/بدون مكيف
 - Bilder 93–108 sind da und noch frei, dazu gm92. Nächste freie Nummer: 109.
+
+## 25.12.: G53 und G54 (neue Bilder 93–106)
+- G53 (1,05/1,0 → 41,0 s): جدك تيك توك/أبوك يوتيوبر, Spruch „كمل للآخر، قبل ما يصورونك!“ · قرد في مطبخك/نعامة تلحقك ·
+  Strafe: Tauben machen den Thobe schmutzig · ثالث شخص: مطعم شاورما/الفضاء · نادي كورة/سلسلة مطاعم
+- G54 (0,9/0,85 → 41,8 s): سيارة تطير/بيت تحت البحر, Spruch „لا تطلع! آخر سؤال بيجننك!“ · بطنك يطلع أصوات/جزمتك تصفر ·
+  Strafe: Stuhl bricht bei jeder Einladung · ثالث شخص: بدلة دجاجة/صوت بطة · القطب مع البطاريق/جزيرة لحالك
+- „نعامة“ direkt nach [laughs] war unklar: solche Wörter in die zweite Hälfte setzen.
+- Noch frei: gm92, gm107, gm108 (alles Folgen-Strafen). Neue Prompts: 109–120.

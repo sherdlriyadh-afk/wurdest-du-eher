@@ -177,6 +177,16 @@ SPEC['wyr54']=[(1,'سفر ببلاش طول عمرك','wyr6_maldives.webp','أك
  (3,'تتابعني','follow_fixed.png','تفوتك الطيارة في كل سفرة','gm77_missedplane.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة يطبخ لك كل يوم','wyr11_cook_b.webp','يختار لبسك كل يوم','wyr14_outfit_a.webp',[62,38]),
  (5,'كل عمرك بدون إنترنت','wyr5_nointernet.webp','كل عمرك بدون مكيف','wyr7_hot.webp',[49,51])]
+SPEC['wyr55']=[(1,'جدك يصير مشهور تيك توك','gm95_grandpatiktok.webp','أبوك يصير يوتيوبر','gm96_dadyoutuber.webp',[54,46]),
+ (2,'قرد يسكن في مطبخك','gm98_monkeykitchen.webp','نعامة تلحقك للدوام كل يوم','gm97_ostrichchase.webp',[59,41]),
+ (3,'تتابعني','follow_fixed.png','الحمام يوسخ ثوبك كل يوم','gm106_pigeonthobe.webp',[94,6]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تفتح معه مطعم شاورما','gm103_shawarmafriend.webp','تطلع معه الفضاء','gm104_spacefriend.webp',[63,37]),
+ (5,'تملك نادي كورة','gm99_ownclub.webp','تملك سلسلة مطاعم','gm100_ownrestaurant.webp',[48,52])]
+SPEC['wyr56']=[(1,'سيارة تطير','gm101_flyingcar.webp','بيت تحت البحر','gm102_underseahouse.webp',[66,34]),
+ (2,'بطنك يطلع أصوات في الاجتماع','gm38_stomach.webp','جزمتك تصفر مع كل خطوة','gm34_squeakyshoes.webp',[44,56]),
+ (3,'تتابعني','follow_fixed.png','الكرسي ينكسر فيك في كل عزيمة','gm105_chairbreak.webp',[92,8]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يلبس بدلة دجاجة أسبوع','gm12_chickencostume.webp','يتكلم بصوت بطة شهر','wyr28_duckvoice.webp',[57,43]),
+ (5,'سنة في القطب مع البطاريق','gm93_southpole.webp','سنة في جزيرة لحالك','gm94_lonelyisland.webp',[47,53])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.05,
+ "hold": 1.0,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "جدك يصير مشهور تيك توك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm95_grandpatiktok.webp"
+   },
+   "b": {
+    "label": "أبوك يصير يوتيوبر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm96_dadyoutuber.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr55/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 2.16
+  },
+  {
+   "a": {
+    "label": "قرد يسكن في مطبخك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm98_monkeykitchen.webp"
+   },
+   "b": {
+    "label": "نعامة تلحقك للدوام كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm97_ostrichchase.webp"
+   },
+   "pct": [
+    59,
+    41
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr55/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.642,
+   "or": 2.84
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "الحمام يوسخ ثوبك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm106_pigeonthobe.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr55/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تفتح معه مطعم شاورما",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm103_shawarmafriend.webp"
+   },
+   "b": {
+    "label": "تطلع معه الفضاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm104_spacefriend.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr55/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.113,
+   "or": 4.44
+  },
+  {
+   "a": {
+    "label": "تملك نادي كورة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm99_ownclub.webp"
+   },
+   "b": {
+    "label": "تملك سلسلة مطاعم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm100_ownrestaurant.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr55/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.113,
+   "or": 2.8
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "سيارة تطير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm101_flyingcar.webp"
+   },
+   "b": {
+    "label": "بيت تحت البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm102_underseahouse.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr56/assets/v1.mp3",
+   "start": 0.0,
+   "end": 6.766,
+   "or": 1.52
+  },
+  {
+   "a": {
+    "label": "بطنك يطلع أصوات في الاجتماع",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm38_stomach.webp"
+   },
+   "b": {
+    "label": "جزمتك تصفر مع كل خطوة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm34_squeakyshoes.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr56/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.034,
+   "or": 3.28
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "الكرسي ينكسر فيك في كل عزيمة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm105_chairbreak.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr56/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.553,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يلبس بدلة دجاجة أسبوع",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm12_chickencostume.webp"
+   },
+   "b": {
+    "label": "يتكلم بصوت بطة شهر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_duckvoice.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr56/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.471,
+   "or": 4.88
+  },
+  {
+   "a": {
+    "label": "سنة في القطب مع البطاريق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm93_southpole.webp"
+   },
+   "b": {
+    "label": "سنة في جزيرة لحالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm94_lonelyisland.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr56/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 3.8
+  }
+ ]
+}
