@@ -298,4 +298,4 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: jeden Tag kalt duschen · ثالث شخص ياخذ جوالك أسبوع/سيارتك شهر · ترجع للماضي وتصلح غلطة/10 ملايين
 - G52 (0,9/0,85 → 41,3 s): سفر ببلاش/أكل ببلاش طول عمرك, Spruch „اللي ما يكمل للآخر، يدفع الحساب!“ · 30 دور على الدرج/حافي في عز الصيف ·
   Strafe: jedes Mal den Flug verpassen · ثالث شخص يطبخ لك/يختار لبسك · كل عمرك بدون إنترنت/بدون مكيف
-- Noch frei: nur gm92 (Folgen-Strafe Eis). Neue Prompts: 93–108.
+- Bilder 93–108 sind da und noch frei, dazu gm92. Nächste freie Nummer: 109.
