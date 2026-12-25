@@ -16,7 +16,7 @@ wyr10_yukon.webp	يوكن	12.12. G14
 wyr11_baku.webp	أذربيجان	18.12. G23
 wyr11_bronco.webp	برونكو	
 wyr11_cook_a.webp	تطبخ عشاء لثالث شخص يطلع لك عند المشاركة	20.12. G28; 21.12. G35
-wyr11_cook_b.webp	هو يطبخ لك	20.12. G28
+wyr11_cook_b.webp	هو يطبخ لك	20.12. G28; 25.12. G52
 wyr11_georgia.webp	جورجيا	18.12. G23
 wyr11_night.webp	تسهر للفجر	16.12. G17
 wyr11_pasta.webp	مكرونة	22.12. G41
@@ -43,7 +43,7 @@ wyr12_snore.webp	تنام ليلة جنب واحد يشخر	18.12. G21
 wyr12_space.webp	يوم في الفضاء	18.12. G21
 wyr2_e1a.png	تعرف متى تموت	17.12. G20
 wyr2_e1b.png	تعرف كيف تموت	17.12. G20
-wyr2_e2a.png	ترجع للماضي وتغيّر غلطة واحدة	15.12. G16
+wyr2_e2a.png	ترجع للماضي وتغيّر غلطة واحدة	15.12. G16; 25.12. G51
 wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18; 22.12. G42
 wyr2_e3a.png	سنة كاملة بدون جوال	
 wyr2_e3b.png	تكتب اسم أغلى شخص عندك في التعليقات	
@@ -66,13 +66,13 @@ wyr3_iphone.webp	آيفون / آيفون جديد	17.12. G19; 21.12. G35
 wyr3_mercedes.webp	مرسيدس	17.12. G19
 wyr3_pizza.webp	بيتزا	17.12. G19
 wyr3_samsung.webp	سامسونج / سامسونج جديد	17.12. G19; 21.12. G35
-wyr4_barefoot.webp	تمشي حافي ١٠ كيلو	11.12. G13; 19.12. G25
+wyr4_barefoot.webp	تمشي حافي ١٠ كيلو	11.12. G13; 19.12. G25; 25.12. G52
 wyr4_coffee.webp	قهوة	17.12. G19
 wyr4_console_white.webp	بلايستيشن / بلايستيشن جديد	17.12. G19
 wyr4_cracked.webp	تنكسر شاشة جوالك / تنكسر شاشة جوالك بكرة	17.12. G19; 19.12. G24; 21.12. G32
 wyr4_ferrari.webp	فيراري	11.12. G13
 wyr4_lambo.webp	لامبورغيني	17.12. G19
-wyr4_phonefriend.webp	تعطي جوالك يوم كامل لثالث شخص يطلع لك عند المشاركة	19.12. G24; 21.12. G34
+wyr4_phonefriend.webp	تعطي جوالك يوم كامل لثالث شخص يطلع لك عند المشاركة	19.12. G24; 21.12. G34; 25.12. G51
 wyr4_tea.webp	شاي	17.12. G19
 wyr4_xbox.webp	إكس بوكس / إكس بوكس جديد	
 wyr5_bald.webp	تحلق شعرك صفر	17.12. G20; 19.12. G24; 21.12. G34; 21.12. G35
@@ -85,7 +85,7 @@ wyr5_landcruiser.webp	لاندكروزر	11.12. G11
 wyr5_lemon.png	تاكل ليمونة كاملة	19.12. G24; 21.12. G34
 wyr5_london.webp	لندن	11.12. G11
 wyr5_mountain.webp	جبل	17.12. G20; 21.12. G33
-wyr5_nointernet.webp	ينقطع عنك النت أسبوع / ينقطع عنك النت أسبوع كامل / ينقطع عنك النت شهر كامل	17.12. G20; 19.12. G24
+wyr5_nointernet.webp	ينقطع عنك النت أسبوع / ينقطع عنك النت أسبوع كامل / ينقطع عنك النت شهر كامل	17.12. G20; 19.12. G24; 25.12. G52
 wyr5_summer.webp	صيف	17.12. G20
 wyr5_sushi.webp	سوشي	17.12. G19
 wyr5_winter.webp	شتاء / شتاء جنب الدفاية	17.12. G20
@@ -97,7 +97,7 @@ wyr6_icecream.webp	آيس كريم	17.12. G19
 wyr6_jersey_stripes.webp	برشلونة	15.12. G16
 wyr6_jersey_white.webp	ريال مدريد	15.12. G16
 wyr6_landcruiser.webp	لاندكروزر	17.12. G20
-wyr6_maldives.webp	المالديف	11.12. G13
+wyr6_maldives.webp	المالديف	11.12. G13; 25.12. G52
 wyr6_passcode.webp	تنسى رمز جوالك / تنسى رمز جوالك وما تقدر تفتحه	18.12. G22
 wyr6_patrol.webp	باترول	12.12. G14
 wyr6_saltwater.webp	تشرب كاسة ماء مالح	11.12. G11; 19.12. G25; 21.12. G35
@@ -107,7 +107,7 @@ wyr6_switzerland.webp	سويسرا	17.12. G20
 wyr7_chicken.webp	كنتاكي	17.12. G19; 21.12. G32
 wyr7_cola_blue.webp	بيبسي	17.12. G19
 wyr7_cola_red.webp	كوكاكولا	17.12. G19
-wyr7_hot.webp	صيف كامل بدون مكيف	18.12. G22
+wyr7_hot.webp	صيف كامل بدون مكيف	18.12. G22; 25.12. G52
 wyr7_istanbul.webp	تركيا	11.12. G12
 wyr7_jersey10.webp	ميسي	15.12. G16; 22.12. G41
 wyr7_jersey7.webp	رونالدو	11.12. G13; 15.12. G16; 22.12. G41
@@ -161,7 +161,7 @@ wyr13_lunch_b.webp	هو ياكل غداك	19.12. G27
 wyr14_riyadh.webp	الرياض	18.12. G23
 wyr14_jeddah.webp	جدة	18.12. G23
 wyr14_nogas.webp	يخلص بنزينك في نص الطريق	18.12. G22
-wyr14_outfit_a.webp	تلبس اللي يختاره ثالث شخص	19.12. G27; 21.12. G33
+wyr14_outfit_a.webp	تلبس اللي يختاره ثالث شخص	19.12. G27; 21.12. G33; 25.12. G52
 wyr14_outfit_b.webp	أنت تختار لبسه	19.12. G27
 wyr15_jersey9.webp	بنزيما	
 wyr15_wallpaper_a.webp	تحط صورته خلفية جوالك	19.12. G26; 20.12. G31
@@ -182,7 +182,7 @@ wyr19_nofood.webp	ما تحتاج تاكل أبد	16.12. G17
 wyr19_languages.webp	تتكلم كل اللغات	16.12. G17
 wyr19_animals.webp	تتكلم مع الحيوانات	16.12. G17
 wyr19_stoptime.webp	توقف الوقت	16.12. G17; 24.12. G48
-wyr19_money.webp	10 ملايين دولار	16.12. G17
+wyr19_money.webp	10 ملايين دولار	16.12. G17; 25.12. G51
 wyr19_younger.webp	ترجع أصغر 10 سنين	16.12. G17; 22.12. G42
 wyr19_famous.webp	تصير مشهور	16.12. G17
 wyr20_clone.webp	تنسخ نفسك	17.12. G18
@@ -230,7 +230,7 @@ wyr38_chauffeur.webp	أنت تصير سواقه سنة	21.12. G36
 wyr38_dates.webp	سنة تاكل بس تمر	21.12. G36
 wyr38_bread.webp	سنة تاكل بس خبز	21.12. G36
 gm01_wedlaugh.webp	تضحك بصوت عالي في عرس	22.12. G38
-gm02_kabsafall.webp	تطيح بوجهك في صحن الكبسة	22.12. G38
+gm02_kabsafall.webp	تطيح بوجهك في صحن الكبسة	22.12. G38; 25.12. G51
 gm03_camel.webp	تروح الدوام على جمل	22.12. G37; 23.12. G46
 gm04_horse.webp	تروح المدرسة على حصان	22.12. G37; 24.12. G47
 gm05_earbuds.webp	سماعاتك تضيع كل يوم	22.12. G37
@@ -240,7 +240,7 @@ gm09_kabsanomeat.webp	كبسة بدون لحم	22.12. G38
 gm10_burgernosauce.webp	برجر بدون صوص	22.12. G38
 gm11_grandpacar.webp	جدك يختار سيارتك	22.12. G37
 gm12_chickencostume.webp	عمك يختار وظيفتك	22.12. G37; 23.12. G46
-gm13_schooldance.webp	ترقص قدام كل المدرسة	22.12. G38
+gm13_schooldance.webp	ترقص قدام كل المدرسة	22.12. G38; 25.12. G51
 gm14_micvoice.webp	صوتك يطلع غلط في الإذاعة المدرسية	22.12. G38
 gm15_flipflops.webp	تروح الدوام بالشبشب	22.12. G38
 gm16_thobeinside.webp	تروح الدوام وثوبك مقلوب	22.12. G38
@@ -279,8 +279,8 @@ gm56_sleep12h.webp	تنام 12 ساعة كل يوم	23.12. G43
 gm57_nosleep.webp	ما تحتاج تنام أبد	23.12. G43
 gm58_goathouse.webp	ماعز يدخل بيتك كل يوم	23.12. G43; 24.12. G48
 gm59_chickenalarm.webp	دجاجة تصحيك كل يوم	23.12. G43
-gm60_freemarket.webp	سوبرماركت كامل لك ببلاش سنة	23.12. G44
-gm61_dreamcar.webp	سيارة أحلامك	23.12. G44
+gm60_freemarket.webp	سوبرماركت كامل لك ببلاش سنة	23.12. G44; 25.12. G52
+gm61_dreamcar.webp	سيارة أحلامك	23.12. G44; 25.12. G51
 gm62_dreamhouse.webp	بيت أحلامك	23.12. G44
 gm63_smartpoor.webp	ذكي وفقير	23.12. G43
 gm64_dumbrich.webp	غبي وغني	23.12. G43
@@ -304,10 +304,10 @@ gm73_fatherboss.webp	تشتغل عند أبوك	24.12. G50
 gm74_meanboss.webp	تشتغل عند واحد ما يطيقك	24.12. G50
 gm75_tvoff.webp	الكهرباء تقطع في آخر دقيقة من المباراة	24.12. G50
 gm76_seagull.webp	طير يسرق غداك كل يوم	24.12. G49
-gm77_missedplane.webp	الطيارة تفوتك بدقيقة كل سفرة	
-gm78_brokenlift.webp	المصعد خربان وبيتك في الدور 30	
-gm79_robotwork.webp	روبوت يداوم بدالك	
-gm80_robotclean.webp	روبوت ينظف بيتك	
+gm77_missedplane.webp	الطيارة تفوتك بدقيقة كل سفرة	25.12. G52
+gm78_brokenlift.webp	المصعد خربان وبيتك في الدور 30	25.12. G52
+gm79_robotwork.webp	روبوت يداوم بدالك	25.12. G51
+gm80_robotclean.webp	روبوت ينظف بيتك	25.12. G51
 gm81_treasure.webp	تلقى كنز في البر	24.12. G49
 gm82_oilhouse.webp	تلقى بترول تحت بيتك	24.12. G49
 gm83_livejet.webp	تسكن في طيارة خاصة	24.12. G50
@@ -318,5 +318,5 @@ gm87_monkeydriver.webp	قرد يسوق فيك	24.12. G49
 gm88_camelbed.webp	جمل ينام في غرفتك	24.12. G49
 gm89_funpark.webp	تنحبس ليلة في ملاهي مع ثالث شخص	24.12. G49
 gm90_marketnight.webp	تنحبس ليلة في سوبرماركت مع ثالث شخص	24.12. G49
-gm91_coldshower.webp	الدش يطلع ماء بارد كل يوم	
+gm91_coldshower.webp	الدش يطلع ماء بارد كل يوم	25.12. G51
 gm92_icecreamfall.webp	الآيس كريم يطيح منك كل مرة	

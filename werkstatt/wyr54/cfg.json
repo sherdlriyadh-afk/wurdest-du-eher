@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "سفر ببلاش طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_maldives.webp"
+   },
+   "b": {
+    "label": "أكل ببلاش طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm60_freemarket.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr54/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.202,
+   "or": 2.16
+  },
+  {
+   "a": {
+    "label": "تطلع 30 دور على الدرج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm78_brokenlift.webp"
+   },
+   "b": {
+    "label": "تمشي حافي في عز الصيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_barefoot.webp"
+   },
+   "pct": [
+    71,
+    29
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr54/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 3.12
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تفوتك الطيارة في كل سفرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm77_missedplane.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr54/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يطبخ لك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_cook_b.webp"
+   },
+   "b": {
+    "label": "يختار لبسك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_outfit_a.webp"
+   },
+   "pct": [
+    62,
+    38
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr54/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.191,
+   "or": 4.32
+  },
+  {
+   "a": {
+    "label": "كل عمرك بدون إنترنت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_nointernet.webp"
+   },
+   "b": {
+    "label": "كل عمرك بدون مكيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr7_hot.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr54/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.158,
+   "or": 3.64
+  }
+ ]
+}

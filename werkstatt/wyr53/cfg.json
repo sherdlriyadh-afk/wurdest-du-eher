@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "روبوت يداوم بدالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm79_robotwork.webp"
+   },
+   "b": {
+    "label": "روبوت ينظف بيتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm80_robotclean.webp"
+   },
+   "pct": [
+    67,
+    33
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr53/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 1.84
+  },
+  {
+   "a": {
+    "label": "تطيح في الكبسة قدام الضيوف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm02_kabsafall.webp"
+   },
+   "b": {
+    "label": "ترقص قدام كل المدرسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm13_schooldance.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr53/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.329,
+   "or": 3.08
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تتحمم بماء بارد كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm91_coldshower.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr53/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة ياخذ جوالك أسبوع",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr4_phonefriend.webp"
+   },
+   "b": {
+    "label": "سيارتك شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm61_dreamcar.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr53/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 4.4
+  },
+  {
+   "a": {
+    "label": "ترجع للماضي وتصلح غلطة وحدة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2a.png"
+   },
+   "b": {
+    "label": "تاخذ 10 ملايين الحين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_money.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr53/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.628,
+   "or": 4.24
+  }
+ ]
+}

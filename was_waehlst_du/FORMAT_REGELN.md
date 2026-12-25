@@ -292,3 +292,10 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Stromausfall in der letzten Spielminute · ein Jahr mit ثالث شخص im Jet/auf der Jacht · عند أبوك/مدير ما يطيقك والراتب دبل
 - „في البر“ wird unklar gesprochen, besser „في الصحراء“.
 - Noch frei: gm77, 78, 79, 80, 91, 92.
+
+## 25.12.: G51 und G52 (letzte neue Bilder plus ältere, neu kombiniert)
+- G51 (0,9/0,85 → 41,6 s): روبوت يداوم/ينظف, Spruch „لا تطلع! الروبوت يراقبك للآخر!“ · تطيح في الكبسة/ترقص قدام المدرسة ·
+  Strafe: jeden Tag kalt duschen · ثالث شخص ياخذ جوالك أسبوع/سيارتك شهر · ترجع للماضي وتصلح غلطة/10 ملايين
+- G52 (0,9/0,85 → 41,3 s): سفر ببلاش/أكل ببلاش طول عمرك, Spruch „اللي ما يكمل للآخر، يدفع الحساب!“ · 30 دور على الدرج/حافي في عز الصيف ·
+  Strafe: jedes Mal den Flug verpassen · ثالث شخص يطبخ لك/يختار لبسك · كل عمرك بدون إنترنت/بدون مكيف
+- Noch frei: nur gm92 (Folgen-Strafe Eis). Neue Prompts: 93–108.

@@ -167,6 +167,16 @@ SPEC['wyr52']=[(1,'أكل أمك كل يوم','gm71_momfood.webp','أفخم مط
  (3,'تتابعني','follow_fixed.png','تنقطع الكهرباء في آخر دقيقة من المباراة','gm75_tvoff.webp',[95,5]),
  (4,'تعيش سنة مع ثالث شخص يطلع لك عند المشاركة في طيارة خاصة','gm83_livejet.webp','تعيشون في يخت','gm84_liveyacht.webp',[44,56]),
  (5,'تشتغل عند أبوك','gm73_fatherboss.webp','عند مدير ما يطيقك والراتب دبل','gm74_meanboss.webp',[53,47])]
+SPEC['wyr53']=[(1,'روبوت يداوم بدالك','gm79_robotwork.webp','روبوت ينظف بيتك','gm80_robotclean.webp',[67,33]),
+ (2,'تطيح في الكبسة قدام الضيوف','gm02_kabsafall.webp','ترقص قدام كل المدرسة','gm13_schooldance.webp',[46,54]),
+ (3,'تتابعني','follow_fixed.png','تتحمم بماء بارد كل يوم','gm91_coldshower.webp',[93,7]),
+ (4,'ثالث شخص يطلع لك عند المشاركة ياخذ جوالك أسبوع','wyr4_phonefriend.webp','سيارتك شهر كامل','gm61_dreamcar.webp',[43,57]),
+ (5,'ترجع للماضي وتصلح غلطة وحدة','wyr2_e2a.png','تاخذ 10 ملايين الحين','wyr19_money.webp',[39,61])]
+SPEC['wyr54']=[(1,'سفر ببلاش طول عمرك','wyr6_maldives.webp','أكل ببلاش طول عمرك','gm60_freemarket.webp',[58,42]),
+ (2,'تطلع 30 دور على الدرج','gm78_brokenlift.webp','تمشي حافي في عز الصيف','wyr4_barefoot.webp',[71,29]),
+ (3,'تتابعني','follow_fixed.png','تفوتك الطيارة في كل سفرة','gm77_missedplane.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يطبخ لك كل يوم','wyr11_cook_b.webp','يختار لبسك كل يوم','wyr14_outfit_a.webp',[62,38]),
+ (5,'كل عمرك بدون إنترنت','wyr5_nointernet.webp','كل عمرك بدون مكيف','wyr7_hot.webp',[49,51])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
