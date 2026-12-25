@@ -187,6 +187,16 @@ SPEC['wyr56']=[(1,'سيارة تطير','gm101_flyingcar.webp','بيت تحت ا
  (3,'تتابعني','follow_fixed.png','الكرسي ينكسر فيك في كل عزيمة','gm105_chairbreak.webp',[92,8]),
  (4,'ثالث شخص يطلع لك عند المشاركة يلبس بدلة دجاجة أسبوع','gm12_chickencostume.webp','يتكلم بصوت بطة شهر','wyr28_duckvoice.webp',[57,43]),
  (5,'سنة في القطب مع البطاريق','gm93_southpole.webp','سنة في جزيرة لحالك','gm94_lonelyisland.webp',[47,53])]
+SPEC['wyr57']=[(1,'تقرأ أفكار الناس','wyr9_mind.webp','تفهم لغة الحيوانات','wyr19_animals.webp',[57,43]),
+ (2,'يرن جوالك أغنية أطفال قدام المدير','wyr31_babyring.webp','تروح الدوام بالشبشب','gm15_flipflops.webp',[52,48]),
+ (3,'تتابعني','follow_fixed.png','تضيع سيارتك كل يوم','gm107_lostparking.webp',[93,7]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يروح الدوام على جمل','gm03_camel.webp','يروح بسيارة أطفال','gm35_toycar.webp',[45,55]),
+ (5,'خمس دقايق مع شخص فقدته','wyr2_e4a.png','تقابل نفسك بعد 30 سنة','gm47_oldself.webp',[68,32])]
+SPEC['wyr58']=[(1,'أشهر إنسان في العالم','wyr19_famous.webp','أذكى إنسان في العالم','wyr19_smart.webp',[42,58]),
+ (2,'تسجل هدف في مرماك','gm27_owngoal.webp','الأستاذ يقرأ رسالتك قدام الفصل','gm26_noteread.webp',[63,37]),
+ (3,'تتابعني','follow_fixed.png','المطر يطيح عليك لحالك كل يوم','gm108_raincloud.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تنام معه في بيت مهجور','wyr2_h1b.png','تعلق معه في مصعد','wyr12_lift_a.webp',[39,61]),
+ (5,'ما تحتاج تنام أبد','gm57_nosleep.webp','ترجع أصغر بـ 10 سنين','wyr19_younger.webp',[36,64])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

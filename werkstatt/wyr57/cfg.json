@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تقرأ أفكار الناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_mind.webp"
+   },
+   "b": {
+    "label": "تفهم لغة الحيوانات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_animals.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr57/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.359,
+   "or": 1.68
+  },
+  {
+   "a": {
+    "label": "يرن جوالك أغنية أطفال قدام المدير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_babyring.webp"
+   },
+   "b": {
+    "label": "تروح الدوام بالشبشب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm15_flipflops.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr57/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 3.84
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تضيع سيارتك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm107_lostparking.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr57/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.32
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يروح الدوام على جمل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm03_camel.webp"
+   },
+   "b": {
+    "label": "يروح بسيارة أطفال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm35_toycar.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr57/assets/v4.mp3",
+   "start": 0.0,
+   "end": 5.878,
+   "or": 4.16
+  },
+  {
+   "a": {
+    "label": "خمس دقايق مع شخص فقدته",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e4a.png"
+   },
+   "b": {
+    "label": "تقابل نفسك بعد 30 سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm47_oldself.webp"
+   },
+   "pct": [
+    68,
+    32
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr57/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.471,
+   "or": 3.84
+  }
+ ]
+}

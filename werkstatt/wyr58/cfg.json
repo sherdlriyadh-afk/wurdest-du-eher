@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.95,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أشهر إنسان في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_famous.webp"
+   },
+   "b": {
+    "label": "أذكى إنسان في العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_smart.webp"
+   },
+   "pct": [
+    42,
+    58
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr58/assets/v1.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 1.76
+  },
+  {
+   "a": {
+    "label": "تسجل هدف في مرماك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm27_owngoal.webp"
+   },
+   "b": {
+    "label": "الأستاذ يقرأ رسالتك قدام الفصل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm26_noteread.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr58/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.642,
+   "or": 3.04
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "المطر يطيح عليك لحالك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm108_raincloud.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr58/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.788,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تنام معه في بيت مهجور",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_h1b.png"
+   },
+   "b": {
+    "label": "تعلق معه في مصعد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_lift_a.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr58/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.766,
+   "or": 4.56
+  },
+  {
+   "a": {
+    "label": "ما تحتاج تنام أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm57_nosleep.webp"
+   },
+   "b": {
+    "label": "ترجع أصغر بـ 10 سنين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_younger.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr58/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.609,
+   "or": 3.12
+  }
+ ]
+}

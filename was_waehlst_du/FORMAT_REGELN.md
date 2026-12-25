@@ -307,3 +307,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Stuhl bricht bei jeder Einladung · ثالث شخص: بدلة دجاجة/صوت بطة · القطب مع البطاريق/جزيرة لحالك
 - „نعامة“ direkt nach [laughs] war unklar: solche Wörter in die zweite Hälfte setzen.
 - Noch frei: gm92, gm107, gm108 (alles Folgen-Strafen). Neue Prompts: 109–120.
+
+## 25.12.: G55 und G56 (ältere Bilder, neu kombiniert, neue Folgen-Strafen)
+- G55 (0,9/0,85 → 41,8 s): أفكار الناس/لغة الحيوانات, Spruch „لا تطلع! أنا أقرأ أفكارك!“ · أغنية أطفال قدام المدير/شبشب ·
+  Strafe: jeden Tag das Auto verlieren · ثالث شخص: الدوام على جمل/سيارة أطفال · خمس دقايق مع شخص فقدته/نفسك بعد 30 سنة
+- G56 (1,0/0,95 → 41,6 s): أشهر/أذكى إنسان في العالم, Spruch „الذكي بس يكمل للآخر!“ · هدف في مرماك/الأستاذ يقرأ رسالتك ·
+  Strafe: Regen nur über dir · ثالث شخص: بيت مهجور/مصعد · ما تحتاج تنام/أصغر بـ 10 سنين
+- Unklar gesprochen: „مواقف“ am Satzende, „مع الحيوانات“ (besser „لغة الحيوانات“), „الأستاذ“ direkt nach [laughs].
+- Noch frei: nur gm92. Prompts 109–120 sind verschickt, Bilder fehlen noch.
