@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.95,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تصير مخفي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr9_invisible.webp"
+   },
+   "b": {
+    "label": "تركض بسرعة البرق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_speed.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr59/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 1.32
+  },
+  {
+   "a": {
+    "label": "تنام في اجتماع مهم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm29_meetingsleep.webp"
+   },
+   "b": {
+    "label": "تنسى اسمك قدام المدير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr31_forgotname.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr59/assets/v2.mp3",
+   "start": 0.0,
+   "end": 4.754,
+   "or": 2.6
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "الآيس كريم يطيح منك كل مرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm92_icecreamfall.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr59/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تعزمه على كبسة بدون لحم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm09_kabsanomeat.webp"
+   },
+   "b": {
+    "label": "على بيتزا بالأناناس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm32_pineapple.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr59/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 5
+  },
+  {
+   "a": {
+    "label": "صديق وفي طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm48_onefriend.webp"
+   },
+   "b": {
+    "label": "مليون ريال الحين",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm55_winmillion.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr59/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 3.52
+  }
+ ]
+}

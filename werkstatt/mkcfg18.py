@@ -197,6 +197,16 @@ SPEC['wyr58']=[(1,'أشهر إنسان في العالم','wyr19_famous.webp','�
  (3,'تتابعني','follow_fixed.png','المطر يطيح عليك لحالك كل يوم','gm108_raincloud.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة تنام معه في بيت مهجور','wyr2_h1b.png','تعلق معه في مصعد','wyr12_lift_a.webp',[39,61]),
  (5,'ما تحتاج تنام أبد','gm57_nosleep.webp','ترجع أصغر بـ 10 سنين','wyr19_younger.webp',[36,64])]
+SPEC['wyr59']=[(1,'تصير مخفي','wyr9_invisible.webp','تركض بسرعة البرق','wyr20_speed.webp',[61,39]),
+ (2,'تنام في اجتماع مهم','gm29_meetingsleep.webp','تنسى اسمك قدام المدير','wyr31_forgotname.webp',[43,57]),
+ (3,'تتابعني','follow_fixed.png','الآيس كريم يطيح منك كل مرة','gm92_icecreamfall.webp',[94,6]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تعزمه على كبسة بدون لحم','gm09_kabsanomeat.webp','على بيتزا بالأناناس','gm32_pineapple.webp',[56,44]),
+ (5,'صديق وفي طول عمرك','gm48_onefriend.webp','مليون ريال الحين','gm55_winmillion.webp',[53,47])]
+SPEC['wyr60']=[(1,'توقف الوقت','wyr19_stoptime.webp','تنسخ نفسك','wyr20_clone.webp',[59,41]),
+ (2,'تجلس في الطيارة بين اثنين يشخرون','gm24_planesnore.webp','الإنترنت يعلق في كل لعبة','gm06_gamelag.webp',[54,46]),
+ (3,'تتابعني','follow_fixed.png','تدفع حساب المطعم كل مرة','gm39_paybill.webp',[96,4]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يصير غني وينساك','wyr17_billionaire.webp','يضحك بصوت عالي في عرسك','gm01_wedlaugh.webp',[36,64]),
+ (5,'بيت أحلامك','gm62_dreamhouse.webp','وظيفة أحلامك','gm44_lovejob.webp',[51,49])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

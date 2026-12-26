@@ -315,3 +315,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Regen nur über dir · ثالث شخص: بيت مهجور/مصعد · ما تحتاج تنام/أصغر بـ 10 سنين
 - Unklar gesprochen: „مواقف“ am Satzende, „مع الحيوانات“ (besser „لغة الحيوانات“), „الأستاذ“ direkt nach [laughs].
 - Noch frei: nur gm92. Prompts 109–120 sind verschickt, Bilder fehlen noch.
+
+## 26.12.: G57 und G58 (ältere Bilder, neu kombiniert)
+- G57 (1,0/0,95 → 41,4 s): مخفي/سرعة البرق, Spruch „لا تطلع! أنا شايفك!“ · تنام في اجتماع/تنسى اسمك قدام المدير ·
+  Strafe: Eis fällt jedes Mal runter · ثالث شخص: كبسة بدون لحم/بيتزا بالأناناس · صديق وفي/مليون ريال
+- G58 (1,0/0,95 → 40,9 s): توقف الوقت/تنسخ نفسك, Spruch „وقفت الوقت! محد يطلع قبل آخر سؤال!“ · بين اثنين يشخرون/الإنترنت يعلق ·
+  Strafe: jedes Mal die Restaurantrechnung zahlen · ثالث شخص: يصير غني وينساك/يضحك في عرسك · بيت/وظيفة أحلامك
+- Unklar gesprochen: „النت“ nach „ولّا“ (besser „الإنترنت“).
+- Kein neues Bild mehr frei. Offen: Prompts 109–124 (121–124 sind Folgen-Strafen).

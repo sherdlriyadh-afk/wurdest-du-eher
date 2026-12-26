@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.95,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "توقف الوقت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_stoptime.webp"
+   },
+   "b": {
+    "label": "تنسخ نفسك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_clone.webp"
+   },
+   "pct": [
+    59,
+    41
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr60/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "تجلس في الطيارة بين اثنين يشخرون",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm24_planesnore.webp"
+   },
+   "b": {
+    "label": "الإنترنت يعلق في كل لعبة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm06_gamelag.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr60/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 3.32
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تدفع حساب المطعم كل مرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm39_paybill.webp"
+   },
+   "pct": [
+    96,
+    4
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr60/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يصير غني وينساك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_billionaire.webp"
+   },
+   "b": {
+    "label": "يضحك بصوت عالي في عرسك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm01_wedlaugh.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr60/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.766,
+   "or": 4.56
+  },
+  {
+   "a": {
+    "label": "بيت أحلامك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm62_dreamhouse.webp"
+   },
+   "b": {
+    "label": "وظيفة أحلامك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm44_lovejob.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr60/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.878,
+   "or": 2.68
+  }
+ ]
+}
