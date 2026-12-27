@@ -323,3 +323,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: jedes Mal die Restaurantrechnung zahlen · ثالث شخص: يصير غني وينساك/يضحك في عرسك · بيت/وظيفة أحلامك
 - Unklar gesprochen: „النت“ nach „ولّا“ (besser „الإنترنت“).
 - Kein neues Bild mehr frei. Offen: Prompts 109–124 (121–124 sind Folgen-Strafen).
+
+## 27.12.: G59 und G60 (ältere Bilder, neu kombiniert)
+- G59 (0,9/0,85): كنز في الصحراء/كاس العالم, Spruch „اللي يطلع الحين، يضيع عليه الكنز!“ · قطوتك تفضحك/ديك يصحيك ·
+  Strafe: jeden Tag eine Ziege im Haus · ثالث شخص: سيارة وردية/حصان · تتقاعد الحين/تداوم 4 أيام
+- G60 (1,0/0,95 → 42,0 s): تشفي أي مرض/تنتقل لأي مكان, Spruch „لا تنتقل لفيديو ثاني! كمل للآخر!“ · ثوبك مقلوب/فويس في قروب العايلة ·
+  Strafe: Blasen aus dem Mund beim Reden · ثالث شخص: يطيح وهو يحتفل/إذاعة المدرسة · ترجع طفل/تشوف مستقبلك
+- Unklar gesprochen: „ماعز“ direkt nach „ولّا“ (besser „الماعز“ in der Satzmitte).
+- Offen: Bilder zu Prompts 109–124.

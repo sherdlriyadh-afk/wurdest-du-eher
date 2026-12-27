@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تلقى كنز في الصحراء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm81_treasure.webp"
+   },
+   "b": {
+    "label": "تفوز بكاس العالم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm54_worldcup.webp"
+   },
+   "pct": [
+    55,
+    45
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr61/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.079,
+   "or": 1.84
+  },
+  {
+   "a": {
+    "label": "قطوتك تتكلم وتفضحك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_talkcat.webp"
+   },
+   "b": {
+    "label": "ديك يصحيك كل يوم الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm59_chickenalarm.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr61/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.564,
+   "or": 3.16
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "كل يوم تلقى الماعز داخل بيتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm58_goathouse.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr61/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.788,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يوصلك كل يوم بسيارة وردية",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm36_pinkcar.webp"
+   },
+   "b": {
+    "label": "يوصلك على حصان",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm04_horse.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr61/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 5.24
+  },
+  {
+   "a": {
+    "label": "تتقاعد الحين براتب بسيط",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm51_earlyretire.webp"
+   },
+   "b": {
+    "label": "تداوم 4 أيام براتب كبير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm50_fourdays.webp"
+   },
+   "pct": [
+    34,
+    66
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr61/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.393,
+   "or": 3.52
+  }
+ ]
+}

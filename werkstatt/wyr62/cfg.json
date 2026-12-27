@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 1.0,
+ "hold": 0.95,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تشفي أي مرض بلمسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_heal.webp"
+   },
+   "b": {
+    "label": "تنتقل لأي مكان بلحظة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_teleport.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr62/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.967,
+   "or": 2.12
+  },
+  {
+   "a": {
+    "label": "تداوم وثوبك مقلوب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm16_thobeinside.webp"
+   },
+   "b": {
+    "label": "ترسل فويس بالغلط في قروب العايلة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_familyvoice.webp"
+   },
+   "pct": [
+    69,
+    31
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr62/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.564,
+   "or": 2.72
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تطلع فقاعات من فمك كل ما تتكلم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm33_bubbles.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr62/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.866,
+   "or": 1.16
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يطيح وهو يحتفل بالهدف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm28_goalfall.webp"
+   },
+   "b": {
+    "label": "يغلط في إذاعة المدرسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm14_micvoice.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr62/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.922,
+   "or": 4.84
+  },
+  {
+   "a": {
+    "label": "ترجع طفل يوم واحد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm46_kidday.webp"
+   },
+   "b": {
+    "label": "تشوف مستقبلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2b.png"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr62/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 3.12
+  }
+ ]
+}

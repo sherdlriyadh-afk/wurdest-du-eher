@@ -44,7 +44,7 @@ wyr12_space.webp	يوم في الفضاء	18.12. G21
 wyr2_e1a.png	تعرف متى تموت	17.12. G20
 wyr2_e1b.png	تعرف كيف تموت	17.12. G20
 wyr2_e2a.png	ترجع للماضي وتغيّر غلطة واحدة	15.12. G16; 25.12. G51
-wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18; 22.12. G42
+wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18; 22.12. G42; 27.12. G60
 wyr2_e3a.png	سنة كاملة بدون جوال	
 wyr2_e3b.png	تكتب اسم أغلى شخص عندك في التعليقات	
 wyr2_e4a.png	خمس دقائق مع شخص فقدته	22.12. G41; 25.12. G55
@@ -171,7 +171,7 @@ wyr16_nofriends.webp	سنة بدون أصحاب	18.12. G22
 wyr16_stain.webp	يطيح أكلك على ثوبك	19.12. G24; 21.12. G32
 wyr16_read_a.webp	تقرأ آخر رسالة في جوال ثالث شخص	
 wyr16_read_b.webp	هو يقرأ آخر رسالة في جوالك	19.12. G25
-wyr17_teleport.webp	تنتقل لأي مكان بلحظة	17.12. G18; 24.12. G48
+wyr17_teleport.webp	تنتقل لأي مكان بلحظة	17.12. G18; 24.12. G48; 27.12. G60
 wyr17_billionaire.webp	تصير ملياردير	17.12. G18; 22.12. G39; 23.12. G46; 26.12. G58
 wyr17_fly.webp	تطير	17.12. G18; 22.12. G42
 wyr17_ringing.webp	يرن جوالك كل ما تنام	19.12. G24; 21.12. G34
@@ -193,7 +193,7 @@ wyr20_hearing.webp	تسمع أي صوت من بعيد	17.12. G18
 wyr20_fire.webp	تتحكم بالنار	17.12. G18
 wyr20_ice.webp	تتحكم بالثلج	17.12. G18
 wyr20_speed.webp	تركض بسرعة البرق	17.12. G18; 26.12. G57
-wyr20_heal.webp	تشفي أي مرض بلمسة	17.12. G18
+wyr20_heal.webp	تشفي أي مرض بلمسة	17.12. G18; 27.12. G60
 wyr20_old200.webp	تعيش 200 سنة	17.12. G18; 24.12. G48
 wyr20_lucky.webp	محظوظ في كل شي	17.12. G18
 wyr20_liedetect.webp	تعرف إذا أحد يكذب عليك	17.12. G18
@@ -221,9 +221,9 @@ wyr31_forgotname.webp	تنسى اسمك قدام المدير	20.12. G29; 20.12.
 wyr31_hugboss.webp	تحضن المدير وتقول له يا خالي	20.12. G29; 20.12. G31; 21.12. G34
 wyr31_babyring.webp	نغمة جوالك أغنية أطفال	20.12. G29; 20.12. G30; 25.12. G55
 wyr31_grandpapic.webp	صورتك في البروفايل صورة جدك	20.12. G29
-wyr38_familyvoice.webp	ترسل فويس بالغلط في قروب العايلة	21.12. G36; 24.12. G48
+wyr38_familyvoice.webp	ترسل فويس بالغلط في قروب العايلة	21.12. G36; 24.12. G48; 27.12. G60
 wyr38_classsnore.webp	تنام في الفصل وتشخر	21.12. G36
-wyr38_talkcat.webp	قطوة تتكلم	21.12. G36; 23.12. G45
+wyr38_talkcat.webp	قطوة تتكلم	21.12. G36; 23.12. G45; 27.12. G59
 wyr38_homeworkdog.webp	كلب يحل واجباتك	21.12. G36; 23.12. G45
 wyr38_crazydriver.webp	ثالث شخص يسوق فيك سنة	21.12. G36
 wyr38_chauffeur.webp	أنت تصير سواقه سنة	21.12. G36
@@ -232,7 +232,7 @@ wyr38_bread.webp	سنة تاكل بس خبز	21.12. G36
 gm01_wedlaugh.webp	تضحك بصوت عالي في عرس	22.12. G38; 26.12. G58
 gm02_kabsafall.webp	تطيح بوجهك في صحن الكبسة	22.12. G38; 25.12. G51
 gm03_camel.webp	تروح الدوام على جمل	22.12. G37; 23.12. G46; 25.12. G55
-gm04_horse.webp	تروح المدرسة على حصان	22.12. G37; 24.12. G47
+gm04_horse.webp	تروح المدرسة على حصان	22.12. G37; 24.12. G47; 27.12. G59
 gm05_earbuds.webp	سماعاتك تضيع كل يوم	22.12. G37
 gm06_gamelag.webp	النت يعلق في كل قيم	22.12. G38; 26.12. G58
 gm08_groceries.webp	تجيب مقاضي البيت كل يوم	22.12. G41
@@ -241,9 +241,9 @@ gm10_burgernosauce.webp	برجر بدون صوص	22.12. G38
 gm11_grandpacar.webp	جدك يختار سيارتك	22.12. G37
 gm12_chickencostume.webp	عمك يختار وظيفتك	22.12. G37; 23.12. G46; 25.12. G54
 gm13_schooldance.webp	ترقص قدام كل المدرسة	22.12. G38; 25.12. G51
-gm14_micvoice.webp	صوتك يطلع غلط في الإذاعة المدرسية	22.12. G38
+gm14_micvoice.webp	صوتك يطلع غلط في الإذاعة المدرسية	22.12. G38; 27.12. G60
 gm15_flipflops.webp	تروح الدوام بالشبشب	22.12. G38; 25.12. G55
-gm16_thobeinside.webp	تروح الدوام وثوبك مقلوب	22.12. G38
+gm16_thobeinside.webp	تروح الدوام وثوبك مقلوب	22.12. G38; 27.12. G60
 gm17_lion.webp	أسد في البيت	22.12. G37; 24.12. G48
 gm18_crocodile.webp	تمساح في المسبح	22.12. G37
 gm19_foul.webp	فول كل يوم فطور	22.12. G37
@@ -255,30 +255,30 @@ gm24_planesnore.webp	تجلس في الطيارة بين اثنين يشخرون
 gm25_mathexam.webp	امتحان رياضيات مفاجئ	22.12. G40
 gm26_noteread.webp	الأستاذ يقرأ رسالتك قدام الفصل	22.12. G40; 25.12. G56
 gm27_owngoal.webp	تسجل هدف في مرماك	22.12. G40; 25.12. G56
-gm28_goalfall.webp	تطيح وأنت تحتفل بالهدف	22.12. G40
+gm28_goalfall.webp	تطيح وأنت تحتفل بالهدف	22.12. G40; 27.12. G60
 gm29_meetingsleep.webp	تنام في اجتماع مهم	22.12. G40; 26.12. G57
 gm30_bossps.webp	المدير يشوفك تلعب بلايستيشن في الدوام	22.12. G40
 gm31_shawarmanogarlic.webp	شاورما بدون ثوم	22.12. G39
 gm32_pineapple.webp	بيتزا بالأناناس	22.12. G39; 26.12. G57
-gm33_bubbles.webp	كل ما تتكلم تطلع فقاعات من فمك	22.12. G41
+gm33_bubbles.webp	كل ما تتكلم تطلع فقاعات من فمك	22.12. G41; 27.12. G60
 gm34_squeakyshoes.webp	جزمتك تصفّر مع كل خطوة	22.12. G41; 25.12. G54
 gm35_toycar.webp	تروح الدوام بسيارة أطفال	22.12. G39; 24.12. G47; 25.12. G55
-gm36_pinkcar.webp	سيارتك وردية فيها ورود	22.12. G39; 24.12. G47
+gm36_pinkcar.webp	سيارتك وردية فيها ورود	22.12. G39; 24.12. G47; 27.12. G59
 gm37_fridge3am.webp	تصحى كل يوم 3 الفجر جوعان	22.12. G42
 gm38_stomach.webp	بطنك يطلع أصوات في اجتماع هادي	22.12. G39; 25.12. G54
 gm39_paybill.webp	تدفع الحساب كل مرة مع أصحابك	22.12. G39; 23.12. G46; 26.12. G58
 gm40_nowallet.webp	أصحابك ينسون محافظهم دايم	22.12. G39
 gm49_fakefriends.webp	ألف صديق مجاملة	24.12. G47
-gm50_fourdays.webp	تشتغل 4 أيام في الأسبوع	23.12. G46
-gm51_earlyretire.webp	تطلع تقاعد من الحين براتب بسيط	23.12. G45
+gm50_fourdays.webp	تشتغل 4 أيام في الأسبوع	23.12. G46; 27.12. G59
+gm51_earlyretire.webp	تطلع تقاعد من الحين براتب بسيط	23.12. G45; 27.12. G59
 gm52_bighousealone.webp	بيت كبير بعيد عن أهلك	23.12. G46
 gm53_smallhousefamily.webp	بيت صغير جنب أهلك	23.12. G46
-gm54_worldcup.webp	تفوز بكاس العالم كلاعب	23.12. G46
+gm54_worldcup.webp	تفوز بكاس العالم كلاعب	23.12. G46; 27.12. G59
 gm55_winmillion.webp	تفوز بمليون ريال	23.12. G44; 26.12. G57
 gm56_sleep12h.webp	تنام 12 ساعة كل يوم	23.12. G43
 gm57_nosleep.webp	ما تحتاج تنام أبد	23.12. G43; 25.12. G56
-gm58_goathouse.webp	ماعز يدخل بيتك كل يوم	23.12. G43; 24.12. G48
-gm59_chickenalarm.webp	دجاجة تصحيك كل يوم	23.12. G43
+gm58_goathouse.webp	ماعز يدخل بيتك كل يوم	23.12. G43; 24.12. G48; 27.12. G59
+gm59_chickenalarm.webp	دجاجة تصحيك كل يوم	23.12. G43; 27.12. G59
 gm60_freemarket.webp	سوبرماركت كامل لك ببلاش سنة	23.12. G44; 25.12. G52
 gm61_dreamcar.webp	سيارة أحلامك	23.12. G44; 25.12. G51
 gm62_dreamhouse.webp	بيت أحلامك	23.12. G44; 26.12. G58
@@ -293,7 +293,7 @@ gm42_quietvillage.webp	تعيش في قرية هادية بدون زحمة	23.12
 gm43_citytraffic.webp	تعيش في مدينة كبيرة وكلها زحمة	23.12. G44; 23.12. G46
 gm44_lovejob.webp	وظيفة تحبها براتب قليل	23.12. G44; 26.12. G58
 gm45_hatejob.webp	وظيفة تكرهها براتب كبير	23.12. G44
-gm46_kidday.webp	ترجع طفل يوم واحد	23.12. G44
+gm46_kidday.webp	ترجع طفل يوم واحد	23.12. G44; 27.12. G60
 gm47_oldself.webp	تشوف نفسك بعد 30 سنة	23.12. G44; 25.12. G55
 gm48_onefriend.webp	صديق واحد وفي	23.12. G45; 24.12. G47; 26.12. G57
 gm69_bigwedding.webp	عرس كبير وتطلع مديون	24.12. G49
@@ -308,7 +308,7 @@ gm77_missedplane.webp	الطيارة تفوتك بدقيقة كل سفرة	25.12
 gm78_brokenlift.webp	المصعد خربان وبيتك في الدور 30	25.12. G52
 gm79_robotwork.webp	روبوت يداوم بدالك	25.12. G51
 gm80_robotclean.webp	روبوت ينظف بيتك	25.12. G51
-gm81_treasure.webp	تلقى كنز في البر	24.12. G49
+gm81_treasure.webp	تلقى كنز في البر	24.12. G49; 27.12. G59
 gm82_oilhouse.webp	تلقى بترول تحت بيتك	24.12. G49
 gm83_livejet.webp	تسكن في طيارة خاصة	24.12. G50
 gm84_liveyacht.webp	تسكن في يخت	24.12. G50

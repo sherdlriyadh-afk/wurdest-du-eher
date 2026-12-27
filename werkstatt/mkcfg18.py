@@ -207,6 +207,16 @@ SPEC['wyr60']=[(1,'توقف الوقت','wyr19_stoptime.webp','تنسخ نفسك
  (3,'تتابعني','follow_fixed.png','تدفع حساب المطعم كل مرة','gm39_paybill.webp',[96,4]),
  (4,'ثالث شخص يطلع لك عند المشاركة يصير غني وينساك','wyr17_billionaire.webp','يضحك بصوت عالي في عرسك','gm01_wedlaugh.webp',[36,64]),
  (5,'بيت أحلامك','gm62_dreamhouse.webp','وظيفة أحلامك','gm44_lovejob.webp',[51,49])]
+SPEC['wyr61']=[(1,'تلقى كنز في الصحراء','gm81_treasure.webp','تفوز بكاس العالم','gm54_worldcup.webp',[55,45]),
+ (2,'قطوتك تتكلم وتفضحك','wyr38_talkcat.webp','ديك يصحيك كل يوم الفجر','gm59_chickenalarm.webp',[38,62]),
+ (3,'تتابعني','follow_fixed.png','كل يوم تلقى الماعز داخل بيتك','gm58_goathouse.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يوصلك كل يوم بسيارة وردية','gm36_pinkcar.webp','يوصلك على حصان','gm04_horse.webp',[41,59]),
+ (5,'تتقاعد الحين براتب بسيط','gm51_earlyretire.webp','تداوم 4 أيام براتب كبير','gm50_fourdays.webp',[34,66])]
+SPEC['wyr62']=[(1,'تشفي أي مرض بلمسة','wyr20_heal.webp','تنتقل لأي مكان بلحظة','wyr17_teleport.webp',[63,37]),
+ (2,'تداوم وثوبك مقلوب','gm16_thobeinside.webp','ترسل فويس بالغلط في قروب العايلة','wyr38_familyvoice.webp',[69,31]),
+ (3,'تتابعني','follow_fixed.png','تطلع فقاعات من فمك كل ما تتكلم','gm33_bubbles.webp',[92,8]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يطيح وهو يحتفل بالهدف','gm28_goalfall.webp','يغلط في إذاعة المدرسة','gm14_micvoice.webp',[58,42]),
+ (5,'ترجع طفل يوم واحد','gm46_kidday.webp','تشوف مستقبلك','wyr2_e2b.png',[47,53])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
