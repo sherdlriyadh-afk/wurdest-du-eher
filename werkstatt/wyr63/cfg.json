@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.8,
+ "hold": 0.75,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تكشف كل واحد يكذب عليك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_liedetect.webp"
+   },
+   "b": {
+    "label": "تصير محظوظ في كل شي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_lucky.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr63/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.889,
+   "or": 2.24
+  },
+  {
+   "a": {
+    "label": "تلقى تمساح في مسبحك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm18_crocodile.webp"
+   },
+   "b": {
+    "label": "المدير يشوفك تلعب بلايستيشن في الدوام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm30_bossps.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr63/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 2.84
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "كل يوم يخلص بنزينك في نص الطريق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr14_nogas.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr63/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يسوق سيارتك سنة كاملة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr38_crazydriver.webp"
+   },
+   "b": {
+    "label": "يقرأ كل رسايل جوالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_read_b.webp"
+   },
+   "pct": [
+    67,
+    33
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr63/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 4.8
+  },
+  {
+   "a": {
+    "label": "وظيفة تكرهها براتب كبير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm45_hatejob.webp"
+   },
+   "b": {
+    "label": "تشتغل عند أبوك طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm73_fatherboss.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr63/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 3.6
+  }
+ ]
+}

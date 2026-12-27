@@ -331,3 +331,10 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Blasen aus dem Mund beim Reden · ثالث شخص: يطيح وهو يحتفل/إذاعة المدرسة · ترجع طفل/تشوف مستقبلك
 - Unklar gesprochen: „ماعز“ direkt nach „ولّا“ (besser „الماعز“ in der Satzmitte).
 - Offen: Bilder zu Prompts 109–124.
+
+## 27.12.: G61 und G62 (selten genutzte ältere Bilder, neu kombiniert)
+- G61 (0,8/0,75 → 41,9 s): تكشف الكذاب/محظوظ, Spruch „كمل للآخر! ترى أكشف اللي يطلع!“ · تمساح في مسبحك/المدير يشوفك تلعب ·
+  Strafe: jeden Tag ohne Benzin stehen bleiben · ثالث شخص: يسوق سيارتك سنة/يقرأ رسايل جوالك · وظيفة تكرهها/تشتغل عند أبوك
+- G62 (0,95/0,95 → 42,0 s): تطير/تتحول لأي شخص, Spruch „لا تطلع! يمكن أنا اللي جالس جنبك!“ · تشخر في الفصل/امتحان مفاجئ ·
+  Strafe: jeden Tag den Handycode vergessen · ثالث شخص: تعطيه 1000 ريال/ينشر من حسابك · ذكي بس فقير/مشهور والكل يكرهك
+- Offen: Bilder zu Prompts 109–124.

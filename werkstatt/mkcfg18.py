@@ -217,6 +217,16 @@ SPEC['wyr62']=[(1,'تشفي أي مرض بلمسة','wyr20_heal.webp','تنتق�
  (3,'تتابعني','follow_fixed.png','تطلع فقاعات من فمك كل ما تتكلم','gm33_bubbles.webp',[92,8]),
  (4,'ثالث شخص يطلع لك عند المشاركة يطيح وهو يحتفل بالهدف','gm28_goalfall.webp','يغلط في إذاعة المدرسة','gm14_micvoice.webp',[58,42]),
  (5,'ترجع طفل يوم واحد','gm46_kidday.webp','تشوف مستقبلك','wyr2_e2b.png',[47,53])]
+SPEC['wyr63']=[(1,'تكشف كل واحد يكذب عليك','wyr20_liedetect.webp','تصير محظوظ في كل شي','wyr20_lucky.webp',[44,56]),
+ (2,'تلقى تمساح في مسبحك','gm18_crocodile.webp','المدير يشوفك تلعب بلايستيشن في الدوام','gm30_bossps.webp',[39,61]),
+ (3,'تتابعني','follow_fixed.png','كل يوم يخلص بنزينك في نص الطريق','wyr14_nogas.webp',[94,6]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يسوق سيارتك سنة كاملة','wyr38_crazydriver.webp','يقرأ كل رسايل جوالك','wyr16_read_b.webp',[67,33]),
+ (5,'وظيفة تكرهها براتب كبير','gm45_hatejob.webp','تشتغل عند أبوك طول عمرك','gm73_fatherboss.webp',[48,52])]
+SPEC['wyr64']=[(1,'تطير في السماء','wyr17_fly.webp','تتحول لأي شخص تبيه','wyr20_shapeshift.webp',[58,42]),
+ (2,'تنام في الفصل وتشخر','wyr38_classsnore.webp','كل يوم امتحان رياضيات مفاجئ','gm25_mathexam.webp',[71,29]),
+ (3,'تتابعني','follow_fixed.png','تنسى رمز جوالك كل يوم','wyr6_passcode.webp',[93,7]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تعطيه 1000 ريال الحين','wyr9_money.webp','ينشر أي شي من حسابك','wyr9_phone.webp',[54,46]),
+ (5,'تصير ذكي بس فقير','gm63_smartpoor.webp','مشهور والكل يكرهك','gm65_famoushated.webp',[62,38])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
