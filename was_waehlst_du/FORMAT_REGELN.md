@@ -349,3 +349,10 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: jeden Tag ausgesperrt · ثالث شخص: العالم بقطار فخم/على سيكل · بيت فوق شجرة/كهف فخم
 - Unklar gesprochen: „وسط الثلج“ am Satzende (besser „في الثلج داخل خيمة“), „تلفون العالم“ (besser „تلف معه العالم“).
 - Noch frei: gm122 und gm124 (beides Folgen-Strafen). Nächste Prompt-Nummer: 125.
+
+## 28.12.: G65 und G66 (Strafen 122 und 124 neu, sonst ältere Bilder neu kombiniert)
+- G65 (0,95/0,9 → 42,0 s): بترول تحت بيتك/نادي كورة, Spruch „لا تطلع! البترول للي يكمل للآخر!“ · مديرك يسكن معك/جمل في سريرك ·
+  Strafe: Katze klaut jeden Tag dein Essen · ثالث شخص: يسكن معك سنة/تسافر معه على حسابك · أكل أمك/سفر ببلاش
+- G66 (0,95/0,85 → 42,0 s): تتحكم بالنار/تتنفس تحت الماء, Spruch „لا تطلع! آخر سؤال نار!“ · جدك يرقص في التيك توك/أستاذ يسكن معك ·
+  Strafe: jeden Morgen Kaffee auf dem Thobe · ثالث شخص: تقول له أحبك/تطبخ له شهر · قرية هادية/يخت وسط البحر
+- Kein neues Bild mehr frei. Prompts 125–140 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 141.

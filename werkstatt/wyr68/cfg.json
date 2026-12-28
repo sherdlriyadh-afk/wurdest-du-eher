@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.95,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تتحكم بالنار بيدك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_fire.webp"
+   },
+   "b": {
+    "label": "تتنفس تحت الماء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_underwater.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr68/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.236,
+   "or": 1.84
+  },
+  {
+   "a": {
+    "label": "جدك يرقص في التيك توك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm95_grandpatiktok.webp"
+   },
+   "b": {
+    "label": "يسكن معك أستاذ المدرسة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm85_teacherhome.webp"
+   },
+   "pct": [
+    73,
+    27
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr68/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.642,
+   "or": 3.6
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تنكب القهوة على ثوبك كل صباح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm124_coffeespill.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr68/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.709,
+   "or": 1.28
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تتصل عليه وتقول له أحبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr5_call.webp"
+   },
+   "b": {
+    "label": "تطبخ له كل يوم شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr11_cook_a.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr68/assets/v4.mp3",
+   "start": 0.0,
+   "end": 8.281,
+   "or": 5.44
+  },
+  {
+   "a": {
+    "label": "تعيش في قرية هادية",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm42_quietvillage.webp"
+   },
+   "b": {
+    "label": "في يخت وسط البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm84_liveyacht.webp"
+   },
+   "pct": [
+    49,
+    51
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr68/assets/v5.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 3
+  }
+ ]
+}

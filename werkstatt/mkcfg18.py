@@ -237,6 +237,16 @@ SPEC['wyr66']=[(1,'عندك أخو توأم يشبهك في كل شي','gm111_tw
  (3,'تتابعني','follow_fixed.png','كل يوم ينقفل عليك باب البيت وأنت برا','gm123_lockedout.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة تلف معه العالم بقطار فخم','gm119_luxurytrain.webp','تلف معه العالم على سيكل','gm120_worldbike.webp',[69,31]),
  (5,'تعيش طول عمرك في بيت فوق شجرة','gm109_treehouse.webp','في كهف فخم','gm110_cavehouse.webp',[48,52])]
+SPEC['wyr67']=[(1,'تلقى بترول تحت بيتك','gm82_oilhouse.webp','تملك نادي كورة','gm99_ownclub.webp',[63,37]),
+ (2,'مديرك يسكن معك في البيت','gm86_bosshome.webp','جمل ينام في سريرك','gm88_camelbed.webp',[34,66]),
+ (3,'تتابعني','follow_fixed.png','كل يوم تسرق القطوة أكلك من الصحن','gm122_catfish.webp',[93,7]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يسكن معك سنة كاملة','wyr7_roommates.webp','تسافر معه أسبوع على حسابك','wyr6_airport.webp',[45,55]),
+ (5,'أكل أمك طول عمرك','gm71_momfood.webp','سفر ببلاش طول عمرك','wyr6_maldives.webp',[52,48])]
+SPEC['wyr68']=[(1,'تتحكم بالنار بيدك','wyr20_fire.webp','تتنفس تحت الماء','wyr20_underwater.webp',[54,46]),
+ (2,'جدك يرقص في التيك توك كل يوم','gm95_grandpatiktok.webp','يسكن معك أستاذ المدرسة','gm85_teacherhome.webp',[73,27]),
+ (3,'تتابعني','follow_fixed.png','تنكب القهوة على ثوبك كل صباح','gm124_coffeespill.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تتصل عليه وتقول له أحبك','wyr5_call.webp','تطبخ له كل يوم شهر كامل','wyr11_cook_a.webp',[61,39]),
+ (5,'تعيش في قرية هادية','gm42_quietvillage.webp','في يخت وسط البحر','gm84_liveyacht.webp',[49,51])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
