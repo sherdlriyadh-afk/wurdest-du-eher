@@ -355,7 +355,7 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Katze klaut jeden Tag dein Essen · ثالث شخص: يسكن معك سنة/تسافر معه على حسابك · أكل أمك/سفر ببلاش
 - G66 (0,95/0,85 → 42,0 s): تتحكم بالنار/تتنفس تحت الماء, Spruch „لا تطلع! آخر سؤال نار!“ · جدك يرقص في التيك توك/أستاذ يسكن معك ·
   Strafe: jeden Morgen Kaffee auf dem Thobe · ثالث شخص: تقول له أحبك/تطبخ له شهر · قرية هادية/يخت وسط البحر
-- Kein neues Bild mehr frei. Prompts 125–140 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 141.
+- Bilder 125–140 sind da und noch frei. Nächste Prompt-Nummer: 141.
 
 ## 28.12.: Mehr Abwechslung (Wunsch des Nutzers: „immer ähnliche Bilder“)
 - Pro Video höchstens 3 Bilder mit „Mann im weißen Thobe schockiert, Freunde lachen“.
