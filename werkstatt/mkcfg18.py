@@ -247,6 +247,16 @@ SPEC['wyr68']=[(1,'تتحكم بالنار بيدك','wyr20_fire.webp','تتنف
  (3,'تتابعني','follow_fixed.png','تنكب القهوة على ثوبك كل صباح','gm124_coffeespill.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة تتصل عليه وتقول له أحبك','wyr5_call.webp','تطبخ له كل يوم شهر كامل','wyr11_cook_a.webp',[61,39]),
  (5,'تعيش في قرية هادية','gm42_quietvillage.webp','في يخت وسط البحر','gm84_liveyacht.webp',[49,51])]
+SPEC['wyr69']=[(1,'مليون ريال مضمونة','gm125_redbutton.webp','10 ملايين بنسبة 50%','gm126_bluebutton.webp',[56,44]),
+ (2,'تصير بحجم النملة يوم كامل','gm127_antsize.webp','تصير عملاق أكبر من الأبراج','gm128_giantcity.webp',[27,73]),
+ (3,'تتابعني','follow_fixed.png','جواربك مبلولة طول عمرك','gm137_wetsocks.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تنزل معه في غواصة لأعماق البحر','gm133_submarine.webp','تطير معه في منطاد فوق الجبال','gm134_balloon.webp',[38,62]),
+ (5,'ما تحس بالألم أبد','gm129_cactushand.webp','ما تحس بالخوف أبد','gm130_lionface.webp',[51,49])]
+SPEC['wyr70']=[(1,'10 ملايين بس ما تسافر أبد','gm135_lockedpassport.webp','تلف العالم بس ما تملك شي','gm136_aurora.webp',[59,41]),
+ (2,'بيتك كله شوكولاتة ويذوب في الصيف','gm131_chocohouse.webp','بيتك مقلوب والكنبة في السقف','gm132_upsidedown.webp',[64,36]),
+ (3,'تتابعني','follow_fixed.png','كل ليلة ذبابة في غرفتك ما تخليك تنام','gm138_fly.webp',[94,6]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يعرف كل أسرارك','wyr16_read_a.webp','تعيش معه سنة في القطب مع البطاريق','gm93_southpole.webp',[46,54]),
+ (5,'تشوف مستقبلك كله','wyr2_e2b.png','خمس دقايق مع شخص فقدته','wyr2_e4a.png',[33,67])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

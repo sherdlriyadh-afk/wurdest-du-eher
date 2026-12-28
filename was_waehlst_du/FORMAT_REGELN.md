@@ -363,3 +363,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - Die beiden Bilder einer Runde sollen sich in Ort, Farbe und Kameraabstand klar unterscheiden.
 - Fragen schlauer: mit Haken („10 ملايين بس ما تسافر أبد“), Risiko („مليون مضمونة / 10 ملايين 50%“) oder echtem Verzicht. Nicht nur zwei lustige Pannen.
 - Prompts 125–140 neu geschrieben, die alte Fassung vom selben Tag gilt nicht mehr.
+
+## 28.12.: G67 und G68 (erste Folgen mit den abwechslungsreichen Bildern 125–138)
+- G67 (0,85/0,8, Stimmen 1,04x → 42,1 s): مليون مضمونة/10 ملايين بنسبة 50%, Spruch „لا تطلع! آخر سؤال بيجننك!“ · بحجم النملة/عملاق ·
+  Strafe: für immer nasse Socken · ثالث شخص: غواصة/منطاد · ما تحس بالألم/ما تحس بالخوف
+- G68 (0,75/0,7, Stimmen 1,08x → 42,2 s): 10 ملايين بس ما تسافر/تلف العالم بس ما تملك شي, Spruch „كمل للآخر! آخر سؤال يوجع القلب!“ ·
+  بيت شوكولاتة/بيت مقلوب · Strafe: jede Nacht Fliege im Zimmer · ثالث شخص: يعرف كل أسرارك/سنة في القطب · تشوف مستقبلك/شخص فقدته
+- Texte pro Stimme kürzer halten (Summe höchstens etwa 31 s), dann ist kein Beschleunigen nötig.
+- Noch frei: 139 und 140 (Folgen-Strafen). Prompts 141–156 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 157.

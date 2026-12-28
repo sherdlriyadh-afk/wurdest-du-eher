@@ -44,10 +44,10 @@ wyr12_space.webp	يوم في الفضاء	18.12. G21
 wyr2_e1a.png	تعرف متى تموت	17.12. G20
 wyr2_e1b.png	تعرف كيف تموت	17.12. G20
 wyr2_e2a.png	ترجع للماضي وتغيّر غلطة واحدة	15.12. G16; 25.12. G51
-wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18; 22.12. G42; 27.12. G60
+wyr2_e2b.png	تشوف مستقبلك	15.12. G16; 17.12. G18; 22.12. G42; 27.12. G60; 28.12. G68
 wyr2_e3a.png	سنة كاملة بدون جوال	
 wyr2_e3b.png	تكتب اسم أغلى شخص عندك في التعليقات	
-wyr2_e4a.png	خمس دقائق مع شخص فقدته	22.12. G41; 25.12. G55
+wyr2_e4a.png	خمس دقائق مع شخص فقدته	22.12. G41; 25.12. G55; 28.12. G68
 wyr2_e4b.png	عشر سنين زيادة من عمرك	16.12. G17
 wyr2_h1a.png	تنام ليلة في مقبرة	11.12. G11
 wyr2_h1b.png	أسبوع في بيت مهجور / تنام في بيت مهجور	11.12. G12; 25.12. G56
@@ -169,7 +169,7 @@ wyr15_wallpaper_b.webp	هو يحط صورتك خلفية جواله	20.12. G31
 wyr16_nophone.webp	سنة بدون جوال	18.12. G22
 wyr16_nofriends.webp	سنة بدون أصحاب	18.12. G22
 wyr16_stain.webp	يطيح أكلك على ثوبك	19.12. G24; 21.12. G32
-wyr16_read_a.webp	تقرأ آخر رسالة في جوال ثالث شخص	
+wyr16_read_a.webp	تقرأ آخر رسالة في جوال ثالث شخص	28.12. G68
 wyr16_read_b.webp	هو يقرأ آخر رسالة في جوالك	19.12. G25; 27.12. G61
 wyr17_teleport.webp	تنتقل لأي مكان بلحظة	17.12. G18; 24.12. G48; 27.12. G60
 wyr17_billionaire.webp	تصير ملياردير	17.12. G18; 22.12. G39; 23.12. G46; 26.12. G58
@@ -320,7 +320,7 @@ gm89_funpark.webp	تنحبس ليلة في ملاهي مع ثالث شخص	24.12
 gm90_marketnight.webp	تنحبس ليلة في سوبرماركت مع ثالث شخص	24.12. G49
 gm91_coldshower.webp	الدش يطلع ماء بارد كل يوم	25.12. G51
 gm92_icecreamfall.webp	الآيس كريم يطيح منك كل مرة	26.12. G57
-gm93_southpole.webp	تعيش سنة في القطب مع البطاريق	25.12. G54
+gm93_southpole.webp	تعيش سنة في القطب مع البطاريق	25.12. G54; 28.12. G68
 gm94_lonelyisland.webp	تعيش سنة في جزيرة لحالك	25.12. G54
 gm95_grandpatiktok.webp	جدك يصير مشهور تيك توك	25.12. G53; 28.12. G66
 gm96_dadyoutuber.webp	أبوك يصير يوتيوبر	25.12. G53
@@ -352,19 +352,19 @@ gm121_lostsandals.webp	نعالك تضيع في كل عزيمة	28.12. G63
 gm122_catfish.webp	قطوة تسرق سمكتك كل يوم	28.12. G65
 gm123_lockedout.webp	الباب ينقفل عليك برا البيت كل يوم	28.12. G64
 gm124_coffeespill.webp	القهوة تنكب عليك كل صباح	28.12. G66
-gm125_redbutton.webp	مليون ريال مضمونة (roter Knopf)	
-gm126_bluebutton.webp	عشرة ملايين بس الحظ يقرر 50% (blauer Knopf)	
-gm127_antsize.webp	تصغر بحجم نملة يوم كامل	
-gm128_giantcity.webp	تصير عملاق يوم كامل	
-gm129_cactushand.webp	ما تحس بالألم أبد	
-gm130_lionface.webp	ما تحس بالخوف أبد	
-gm131_chocohouse.webp	بيتك كله شوكولاتة	
-gm132_upsidedown.webp	بيتك مقلوب، الأثاث في السقف	
-gm133_submarine.webp	تنزل مع ثالث شخص في غواصة صغيرة	
-gm134_balloon.webp	تطير مع ثالث شخص في منطاد	
-gm135_lockedpassport.webp	10 ملايين بس ما تسافر أبد	
-gm136_aurora.webp	تلف العالم بس ما تملك شي	
-gm137_wetsocks.webp	جواربك مبلولة طول عمرك (Folgen-Strafe)	
-gm138_fly.webp	ذبابة في غرفتك كل ليلة (Folgen-Strafe)	
+gm125_redbutton.webp	مليون ريال مضمونة (roter Knopf)	28.12. G67
+gm126_bluebutton.webp	عشرة ملايين بس الحظ يقرر 50% (blauer Knopf)	28.12. G67
+gm127_antsize.webp	تصغر بحجم نملة يوم كامل	28.12. G67
+gm128_giantcity.webp	تصير عملاق يوم كامل	28.12. G67
+gm129_cactushand.webp	ما تحس بالألم أبد	28.12. G67
+gm130_lionface.webp	ما تحس بالخوف أبد	28.12. G67
+gm131_chocohouse.webp	بيتك كله شوكولاتة	28.12. G68
+gm132_upsidedown.webp	بيتك مقلوب، الأثاث في السقف	28.12. G68
+gm133_submarine.webp	تنزل مع ثالث شخص في غواصة صغيرة	28.12. G67
+gm134_balloon.webp	تطير مع ثالث شخص في منطاد	28.12. G67
+gm135_lockedpassport.webp	10 ملايين بس ما تسافر أبد	28.12. G68
+gm136_aurora.webp	تلف العالم بس ما تملك شي	28.12. G68
+gm137_wetsocks.webp	جواربك مبلولة طول عمرك (Folgen-Strafe)	28.12. G67
+gm138_fly.webp	ذبابة في غرفتك كل ليلة (Folgen-Strafe)	28.12. G68
 gm139_brokencable.webp	شاحنك ما يشحن إلا بزاوية وحدة (Folgen-Strafe)	
 gm140_rockpillow.webp	مخدتك تصير حجر كل ليلة (Folgen-Strafe)	

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.75,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "10 ملايين بس ما تسافر أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm135_lockedpassport.webp"
+   },
+   "b": {
+    "label": "تلف العالم بس ما تملك شي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm136_aurora.webp"
+   },
+   "pct": [
+    59,
+    41
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr70/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.62,
+   "or": 2.519
+  },
+  {
+   "a": {
+    "label": "بيتك كله شوكولاتة ويذوب في الصيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm131_chocohouse.webp"
+   },
+   "b": {
+    "label": "بيتك مقلوب والكنبة في السقف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm132_upsidedown.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr70/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.635,
+   "or": 3.741
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "كل ليلة ذبابة في غرفتك ما تخليك تنام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm138_fly.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr70/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.971,
+   "or": 1.037
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يعرف كل أسرارك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr16_read_a.webp"
+   },
+   "b": {
+    "label": "تعيش معه سنة في القطب مع البطاريق",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm93_southpole.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr70/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.922,
+   "or": 4.296
+  },
+  {
+   "a": {
+    "label": "تشوف مستقبلك كله",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2b.png"
+   },
+   "b": {
+    "label": "خمس دقايق مع شخص فقدته",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e4a.png"
+   },
+   "pct": [
+    33,
+    67
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr70/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.635,
+   "or": 3.0
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.85,
+ "hold": 0.8,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "مليون ريال مضمونة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm125_redbutton.webp"
+   },
+   "b": {
+    "label": "10 ملايين بنسبة 50%",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm126_bluebutton.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr69/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.046,
+   "or": 1.769
+  },
+  {
+   "a": {
+    "label": "تصير بحجم النملة يوم كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm127_antsize.webp"
+   },
+   "b": {
+    "label": "تصير عملاق أكبر من الأبراج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm128_giantcity.webp"
+   },
+   "pct": [
+    27,
+    73
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr69/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.669,
+   "or": 3.308
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "جواربك مبلولة طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm137_wetsocks.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr69/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.422,
+   "or": 1.154
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تنزل معه في غواصة لأعماق البحر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm133_submarine.webp"
+   },
+   "b": {
+    "label": "تطير معه في منطاد فوق الجبال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm134_balloon.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr69/assets/v4.mp3",
+   "start": 0.0,
+   "end": 8.124,
+   "or": 5.615
+  },
+  {
+   "a": {
+    "label": "ما تحس بالألم أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm129_cactushand.webp"
+   },
+   "b": {
+    "label": "ما تحس بالخوف أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm130_lionface.webp"
+   },
+   "pct": [
+    51,
+    49
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr69/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.426,
+   "or": 3.115
+  }
+ ]
+}
