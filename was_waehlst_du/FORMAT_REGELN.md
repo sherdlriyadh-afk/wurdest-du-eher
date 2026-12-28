@@ -356,3 +356,10 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G66 (0,95/0,85 → 42,0 s): تتحكم بالنار/تتنفس تحت الماء, Spruch „لا تطلع! آخر سؤال نار!“ · جدك يرقص في التيك توك/أستاذ يسكن معك ·
   Strafe: jeden Morgen Kaffee auf dem Thobe · ثالث شخص: تقول له أحبك/تطبخ له شهر · قرية هادية/يخت وسط البحر
 - Kein neues Bild mehr frei. Prompts 125–140 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 141.
+
+## 28.12.: Mehr Abwechslung (Wunsch des Nutzers: „immer ähnliche Bilder“)
+- Pro Video höchstens 3 Bilder mit „Mann im weißen Thobe schockiert, Freunde lachen“.
+- Die übrigen Bilder mischen: Nahaufnahme von Dingen, Tier allein, Luftbild, Makro, eigene Sicht (POV), Nacht/Neon, Fantasie-Welt, Bild ohne Menschen.
+- Die beiden Bilder einer Runde sollen sich in Ort, Farbe und Kameraabstand klar unterscheiden.
+- Fragen schlauer: mit Haken („10 ملايين بس ما تسافر أبد“), Risiko („مليون مضمونة / 10 ملايين 50%“) oder echtem Verzicht. Nicht nur zwei lustige Pannen.
+- Prompts 125–140 neu geschrieben, die alte Fassung vom selben Tag gilt nicht mehr.
