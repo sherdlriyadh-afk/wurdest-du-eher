@@ -338,3 +338,6 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G62 (0,95/0,95 → 42,0 s): تطير/تتحول لأي شخص, Spruch „لا تطلع! يمكن أنا اللي جالس جنبك!“ · تشخر في الفصل/امتحان مفاجئ ·
   Strafe: jeden Tag den Handycode vergessen · ثالث شخص: تعطيه 1000 ريال/ينشر من حسابك · ذكي بس فقير/مشهور والكل يكرهك
 - Offen: Bilder zu Prompts 109–124.
+
+## 28.12.: Bilder 109–124 eingetroffen
+- Alle 16 in der Bank und frei. 121–124 sind Folgen-Strafen. Nächste freie Prompt-Nummer: 125.
