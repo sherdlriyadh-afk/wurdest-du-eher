@@ -8,7 +8,7 @@ wyr10_lego.webp	تدوس على قطعة ليقو كل يوم الصبح	12.12. 
 wyr10_mutabbaq.webp	مطبق	17.12. G19
 wyr10_notv.webp	تنحرم من الكورة سنة كاملة	19.12. G24
 wyr10_poor.webp	تعيش ١٠٠ سنة فقير	
-wyr10_rich.webp	تعيش ٤٠ سنة غني	16.12. G17; 22.12. G42; 23.12. G45
+wyr10_rich.webp	تعيش ٤٠ سنة غني	16.12. G17; 22.12. G42; 23.12. G45; 28.12. G63
 wyr10_samosa.webp	سمبوسة	11.12. G12
 wyr10_tahoe.webp	تاهو	11.12. G11
 wyr10_writing.webp	أنت تختار اسم ولده	19.12. G27
@@ -214,7 +214,7 @@ wyr30_dadoutfit.webp	أبوك يختار لبسك	20.12. G28; 20.12. G31
 wyr30_grandpacut.webp	جدك يختار قصة شعرك	20.12. G28; 20.12. G30; 21.12. G35
 wyr30_teachermom.webp	تنادي الأستاذ ماما	20.12. G28; 20.12. G30; 21.12. G33; 21.12. G34
 wyr30_schoolfall.webp	تطيح قدام كل المدرسة	20.12. G28; 20.12. G31
-wyr30_sleepfilm.webp	يصورونك وأنت نايم	20.12. G28; 20.12. G30; 21.12. G35
+wyr30_sleepfilm.webp	يصورونك وأنت نايم	20.12. G28; 20.12. G30; 21.12. G35; 28.12. G64
 wyr30_showersing.webp	تغني في الحمام	20.12. G28; 21.12. G33
 wyr31_longnose.webp	خشمك طويل زي بينوكيو	20.12. G29; 20.12. G30; 21.12. G34
 wyr31_forgotname.webp	تنسى اسمك قدام المدير	20.12. G29; 20.12. G30; 26.12. G57
@@ -267,7 +267,7 @@ gm36_pinkcar.webp	سيارتك وردية فيها ورود	22.12. G39; 24.12. G
 gm37_fridge3am.webp	تصحى كل يوم 3 الفجر جوعان	22.12. G42
 gm38_stomach.webp	بطنك يطلع أصوات في اجتماع هادي	22.12. G39; 25.12. G54
 gm39_paybill.webp	تدفع الحساب كل مرة مع أصحابك	22.12. G39; 23.12. G46; 26.12. G58
-gm40_nowallet.webp	أصحابك ينسون محافظهم دايم	22.12. G39
+gm40_nowallet.webp	أصحابك ينسون محافظهم دايم	22.12. G39; 28.12. G64
 gm49_fakefriends.webp	ألف صديق مجاملة	24.12. G47
 gm50_fourdays.webp	تشتغل 4 أيام في الأسبوع	23.12. G46; 27.12. G59
 gm51_earlyretire.webp	تطلع تقاعد من الحين براتب بسيط	23.12. G45; 27.12. G59
@@ -285,7 +285,7 @@ gm62_dreamhouse.webp	بيت أحلامك	23.12. G44; 26.12. G58
 gm63_smartpoor.webp	ذكي وفقير	23.12. G43; 27.12. G62
 gm64_dumbrich.webp	غبي وغني	23.12. G43
 gm65_famoushated.webp	مشهور والكل يكرهك	23.12. G43; 27.12. G62
-gm66_belovednobody.webp	محد يعرفك والكل يحبك	23.12. G43
+gm66_belovednobody.webp	محد يعرفك والكل يحبك	23.12. G43; 28.12. G63
 gm67_past100.webp	تعيش قبل 100 سنة	23.12. G43
 gm68_future100.webp	تعيش بعد 100 سنة	23.12. G43
 gm41_fullhealth.webp	صحة كاملة طول عمرك	24.12. G48
@@ -336,19 +336,19 @@ gm105_chairbreak.webp	الكرسي ينكسر فيك في كل عزيمة	25.12.
 gm106_pigeonthobe.webp	الحمام يوسخ ثوبك كل يوم	25.12. G53
 gm107_lostparking.webp	تضيع سيارتك في كل مواقف	25.12. G55
 gm108_raincloud.webp	المطر يطيح عليك لحالك كل يوم	25.12. G56
-gm109_treehouse.webp	تسكن في بيت فوق شجرة	
-gm110_cavehouse.webp	تسكن في كهف فخم	
-gm111_twinbrother.webp	عندك أخو توأم يشبهك في كل شي	
-gm112_tenbrothers.webp	عندك عشر إخوان في غرفة وحدة	
-gm113_dinosaur.webp	ديناصور حيوانك الأليف	
-gm114_panda.webp	باندا حيوانك الأليف	
-gm115_poolfall.webp	تطيح في المسبح بثوبك قدام الناس	
-gm116_tornthobe.webp	يتشقق ثوبك في العرس	
-gm117_marathon.webp	تركض ماراثون مع ثالث شخص	
-gm118_snowtent.webp	تنام في خيمة وسط الثلج مع ثالث شخص	
-gm119_luxurytrain.webp	تلف العالم بقطار فخم	
-gm120_worldbike.webp	تلف العالم بسيكل	
-gm121_lostsandals.webp	نعالك تضيع في كل عزيمة	
+gm109_treehouse.webp	تسكن في بيت فوق شجرة	28.12. G64
+gm110_cavehouse.webp	تسكن في كهف فخم	28.12. G64
+gm111_twinbrother.webp	عندك أخو توأم يشبهك في كل شي	28.12. G64
+gm112_tenbrothers.webp	عندك عشر إخوان في غرفة وحدة	28.12. G64
+gm113_dinosaur.webp	ديناصور حيوانك الأليف	28.12. G63
+gm114_panda.webp	باندا حيوانك الأليف	28.12. G63
+gm115_poolfall.webp	تطيح في المسبح بثوبك قدام الناس	28.12. G63
+gm116_tornthobe.webp	يتشقق ثوبك في العرس	28.12. G63
+gm117_marathon.webp	تركض ماراثون مع ثالث شخص	28.12. G63
+gm118_snowtent.webp	تنام في خيمة وسط الثلج مع ثالث شخص	28.12. G63
+gm119_luxurytrain.webp	تلف العالم بقطار فخم	28.12. G64
+gm120_worldbike.webp	تلف العالم بسيكل	28.12. G64
+gm121_lostsandals.webp	نعالك تضيع في كل عزيمة	28.12. G63
 gm122_catfish.webp	قطوة تسرق سمكتك كل يوم	
-gm123_lockedout.webp	الباب ينقفل عليك برا البيت كل يوم	
+gm123_lockedout.webp	الباب ينقفل عليك برا البيت كل يوم	28.12. G64
 gm124_coffeespill.webp	القهوة تنكب عليك كل صباح	

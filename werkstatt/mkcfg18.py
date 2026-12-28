@@ -227,6 +227,16 @@ SPEC['wyr64']=[(1,'تطير في السماء','wyr17_fly.webp','تتحول لأ
  (3,'تتابعني','follow_fixed.png','تنسى رمز جوالك كل يوم','wyr6_passcode.webp',[93,7]),
  (4,'ثالث شخص يطلع لك عند المشاركة تعطيه 1000 ريال الحين','wyr9_money.webp','ينشر أي شي من حسابك','wyr9_phone.webp',[54,46]),
  (5,'تصير ذكي بس فقير','gm63_smartpoor.webp','مشهور والكل يكرهك','gm65_famoushated.webp',[62,38])]
+SPEC['wyr65']=[(1,'تربي ديناصور في بيتك','gm113_dinosaur.webp','باندا على كنبتك','gm114_panda.webp',[43,57]),
+ (2,'تطيح في المسبح بثوبك','gm115_poolfall.webp','ينشق ثوبك في نص العرس','gm116_tornthobe.webp',[72,28]),
+ (3,'تتابعني','follow_fixed.png','تضيع نعالك في كل عزيمة','gm121_lostsandals.webp',[94,6]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تركض معه ماراثون كامل','gm117_marathon.webp','تنام معه في الثلج داخل خيمة','gm118_snowtent.webp',[36,64]),
+ (5,'تصير غني ومحد يحبك','wyr10_rich.webp','محد يعرفك والكل يحبك','gm66_belovednobody.webp',[46,54])]
+SPEC['wyr66']=[(1,'عندك أخو توأم يشبهك في كل شي','gm111_twinbrother.webp','عشر إخوان في غرفة وحدة','gm112_tenbrothers.webp',[56,44]),
+ (2,'أصحابك ينسون محافظهم كل مرة','gm40_nowallet.webp','يصورونك وأنت نايم','wyr30_sleepfilm.webp',[41,59]),
+ (3,'تتابعني','follow_fixed.png','كل يوم ينقفل عليك باب البيت وأنت برا','gm123_lockedout.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تلف معه العالم بقطار فخم','gm119_luxurytrain.webp','تلف معه العالم على سيكل','gm120_worldbike.webp',[69,31]),
+ (5,'تعيش طول عمرك في بيت فوق شجرة','gm109_treehouse.webp','في كهف فخم','gm110_cavehouse.webp',[48,52])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

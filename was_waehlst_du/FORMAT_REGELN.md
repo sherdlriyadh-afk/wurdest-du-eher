@@ -341,3 +341,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 
 ## 28.12.: Bilder 109–124 eingetroffen
 - Alle 16 in der Bank und frei. 121–124 sind Folgen-Strafen. Nächste freie Prompt-Nummer: 125.
+
+## 28.12.: G63 und G64 (neue Bilder 109–121, 123)
+- G63 (0,9/0,8 → 42,0 s): ديناصور في بيتك/باندا على كنبتك, Spruch „اللي يطلع الحين، يلحقه الديناصور!“ · تطيح في المسبح/ينشق ثوبك ·
+  Strafe: Sandalen bei jeder Einladung weg · ثالث شخص: ماراثون/خيمة في الثلج · غني ومحد يحبك/محد يعرفك والكل يحبك
+- G64 (0,75/0,7 → 42,2 s): أخو توأم/عشر إخوان, Spruch „لا تطلع! ترى توأمك كمل للآخر!“ · أصحابك ينسون محافظهم/يصورونك وأنت نايم ·
+  Strafe: jeden Tag ausgesperrt · ثالث شخص: العالم بقطار فخم/على سيكل · بيت فوق شجرة/كهف فخم
+- Unklar gesprochen: „وسط الثلج“ am Satzende (besser „في الثلج داخل خيمة“), „تلفون العالم“ (besser „تلف معه العالم“).
+- Noch frei: gm122 und gm124 (beides Folgen-Strafen). Nächste Prompt-Nummer: 125.

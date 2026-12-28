@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.75,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "عندك أخو توأم يشبهك في كل شي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm111_twinbrother.webp"
+   },
+   "b": {
+    "label": "عشر إخوان في غرفة وحدة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm112_tenbrothers.webp"
+   },
+   "pct": [
+    56,
+    44
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr66/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.438,
+   "or": 2.72
+  },
+  {
+   "a": {
+    "label": "أصحابك ينسون محافظهم كل مرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm40_nowallet.webp"
+   },
+   "b": {
+    "label": "يصورونك وأنت نايم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_sleepfilm.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr66/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.407,
+   "or": 3.68
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "كل يوم ينقفل عليك باب البيت وأنت برا",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm123_lockedout.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr66/assets/v3.mp3",
+   "start": 0.0,
+   "end": 4.049,
+   "or": 1.2
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تلف معه العالم بقطار فخم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm119_luxurytrain.webp"
+   },
+   "b": {
+    "label": "تلف معه العالم على سيكل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm120_worldbike.webp"
+   },
+   "pct": [
+    69,
+    31
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr66/assets/v4.mp3",
+   "start": 0.0,
+   "end": 8.046,
+   "or": 5.32
+  },
+  {
+   "a": {
+    "label": "تعيش طول عمرك في بيت فوق شجرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm109_treehouse.webp"
+   },
+   "b": {
+    "label": "في كهف فخم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm110_cavehouse.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr66/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 3.92
+  }
+ ]
+}

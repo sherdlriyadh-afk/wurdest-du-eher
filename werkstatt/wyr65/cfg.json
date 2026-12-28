@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.9,
+ "hold": 0.8,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تربي ديناصور في بيتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm113_dinosaur.webp"
+   },
+   "b": {
+    "label": "باندا على كنبتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm114_panda.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr65/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.393,
+   "or": 1.96
+  },
+  {
+   "a": {
+    "label": "تطيح في المسبح بثوبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm115_poolfall.webp"
+   },
+   "b": {
+    "label": "ينشق ثوبك في نص العرس",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm116_tornthobe.webp"
+   },
+   "pct": [
+    72,
+    28
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr65/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.146,
+   "or": 3
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "تضيع نعالك في كل عزيمة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm121_lostsandals.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr65/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.396,
+   "or": 1.24
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تركض معه ماراثون كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm117_marathon.webp"
+   },
+   "b": {
+    "label": "تنام معه في الثلج داخل خيمة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm118_snowtent.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr65/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.471,
+   "or": 4.88
+  },
+  {
+   "a": {
+    "label": "تصير غني ومحد يحبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr10_rich.webp"
+   },
+   "b": {
+    "label": "محد يعرفك والكل يحبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm66_belovednobody.webp"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr65/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.889,
+   "or": 3.72
+  }
+ ]
+}
