@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.75,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "راتب 100 ألف بس لحالك تحت الأرض",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm159_cavejob.webp"
+   },
+   "b": {
+    "label": "راتب 5 آلاف وتداوم من المسبح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm160_pooljob.webp"
+   },
+   "pct": [
+    58,
+    42
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr73/assets/v1.mp3",
+   "start": 0.0,
+   "end": 8.49,
+   "or": 2.971
+  },
+  {
+   "a": {
+    "label": "ثلاجتك تعصب كل ما تفتحها",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm161_angryfridge.webp"
+   },
+   "b": {
+    "label": "جزمتك تهرب منك كل صباح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm162_runningshoes.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr73/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.139,
+   "or": 3.467
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "كل كيس شيبس تفتحه يطلع فاضي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm174_emptychips.webp"
+   },
+   "pct": [
+    94,
+    6
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr73/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.067
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تركب معه أخطر قطار ملاهي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm165_rollercoaster.webp"
+   },
+   "b": {
+    "label": "تسبح معه وسط القروش",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm166_sharkcircle.webp"
+   },
+   "pct": [
+    74,
+    26
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr73/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.288,
+   "or": 5.219
+  },
+  {
+   "a": {
+    "label": "رسالة من نفسك بعد 20 سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm169_futureletter.webp"
+   },
+   "b": {
+    "label": "مكالمة مع نفسك وأنت طفل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm170_childphone.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr73/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.367,
+   "or": 3.657
+  }
+ ]
+}

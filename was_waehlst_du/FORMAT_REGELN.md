@@ -377,4 +377,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G70 (0,85/0,8 → 42,1 s): أكلك ببلاش/بنزينك ببلاش, Spruch „كمل للآخر! الجاي أقوى!“ · كل شي تلمسه ذهب/ثلج ·
   Strafe: Kissen wird jede Nacht zu Stein · ثالث شخص: ديناصور في المتحف/متاهة · جواب كل سؤال/بدون ولا هم
 - „في الدنيا“ wird als „الدمية“ gehört: weglassen.
-- Kein neues Bild mehr frei. Prompts 157–174 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 175.
+
+## 29.12.: G71 und G72 (Bilder 157–174, kein altes Bild)
+- G71 (0,75/0,7, Stimmen 1,05x → 42,2 s): راتب 100 ألف تحت الأرض/5 آلاف من المسبح, Spruch „لا تطلع! انتظر آخر سؤال!“ · ثلاجتك تعصب/جزمتك تهرب ·
+  Strafe: jede Chipstüte ist leer · ثالث شخص: قطار ملاهي/قروش · رسالة من نفسك/مكالمة مع نفسك وأنت طفل
+- G72 (0,95/0,85 → 41,8 s): بدون ليل/بدون نهار, Spruch „كمل للآخر! آخر سؤال يفرق بين الأصحاب!“ · تمطر برجر/آيس كريم ·
+  Strafe: Stein im Schuh · ثالث شخص: تلفريك/غابة بالليل · كل الناس تسمع كلامك/محد يقدر يأمرك
+- Bild 162 zugeschnitten, Bild 168 aufgehellt (Originale unverändert in bilder_original). Dunkle Bilder wirken als kleine Karte schwach: im Prompt helleres Licht verlangen.
+- Kein neues Bild mehr frei. Prompts 175–192 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 193.

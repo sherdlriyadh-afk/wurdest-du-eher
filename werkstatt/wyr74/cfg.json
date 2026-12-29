@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.95,
+ "hold": 0.85,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "تعيش بدون ليل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm157_nonight.webp"
+   },
+   "b": {
+    "label": "تعيش بدون نهار",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm158_nodaylight.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr74/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.314,
+   "or": 1.44
+  },
+  {
+   "a": {
+    "label": "تمطر عليك برجر كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm163_burgerrain.webp"
+   },
+   "b": {
+    "label": "تمطر عليك آيس كريم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm164_icecreamrain.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr74/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.799,
+   "or": 3.56
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "حصاة في جزمتك طول اليوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm173_shoestone.webp"
+   },
+   "pct": [
+    93,
+    7
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr74/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تعلق معه في تلفريك فوق الجبال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm167_cablecar.webp"
+   },
+   "b": {
+    "label": "تضيع معه في غابة بالليل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm168_junglenight.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr74/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.393,
+   "or": 5.24
+  },
+  {
+   "a": {
+    "label": "كل الناس تسمع كلامك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm171_goldmegaphone.webp"
+   },
+   "b": {
+    "label": "محد يقدر يأمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm172_brokenchains.webp"
+   },
+   "pct": [
+    31,
+    69
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr74/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.609,
+   "or": 3.36
+  }
+ ]
+}

@@ -267,6 +267,16 @@ SPEC['wyr72']=[(1,'أكلك ببلاش طول عمرك','gm143_freefood.webp','�
  (3,'تتابعني','follow_fixed.png','مخدتك تصير حجر كل ليلة','gm140_rockpillow.webp',[95,5]),
  (4,'ثالث شخص يطلع لك عند المشاركة يلحقكم ديناصور في المتحف','gm149_museumrex.webp','تضيعون في متاهة كبيرة','gm150_maze.webp',[35,65]),
  (5,'تعرف جواب كل سؤال','gm153_library.webp','تعيش بدون ولا هم','gm154_hammock.webp',[41,59])]
+SPEC['wyr73']=[(1,'راتب 100 ألف بس لحالك تحت الأرض','gm159_cavejob.webp','راتب 5 آلاف وتداوم من المسبح','gm160_pooljob.webp',[58,42]),
+ (2,'ثلاجتك تعصب كل ما تفتحها','gm161_angryfridge.webp','جزمتك تهرب منك كل صباح','gm162_runningshoes.webp',[63,37]),
+ (3,'تتابعني','follow_fixed.png','كل كيس شيبس تفتحه يطلع فاضي','gm174_emptychips.webp',[94,6]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تركب معه أخطر قطار ملاهي','gm165_rollercoaster.webp','تسبح معه وسط القروش','gm166_sharkcircle.webp',[74,26]),
+ (5,'رسالة من نفسك بعد 20 سنة','gm169_futureletter.webp','مكالمة مع نفسك وأنت طفل','gm170_childphone.webp',[53,47])]
+SPEC['wyr74']=[(1,'تعيش بدون ليل','gm157_nonight.webp','تعيش بدون نهار','gm158_nodaylight.webp',[44,56]),
+ (2,'تمطر عليك برجر كل يوم','gm163_burgerrain.webp','تمطر عليك آيس كريم','gm164_icecreamrain.webp',[61,39]),
+ (3,'تتابعني','follow_fixed.png','حصاة في جزمتك طول اليوم','gm173_shoestone.webp',[93,7]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تعلق معه في تلفريك فوق الجبال','gm167_cablecar.webp','تضيع معه في غابة بالليل','gm168_junglenight.webp',[66,34]),
+ (5,'كل الناس تسمع كلامك','gm171_goldmegaphone.webp','محد يقدر يأمرك','gm172_brokenchains.webp',[31,69])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
