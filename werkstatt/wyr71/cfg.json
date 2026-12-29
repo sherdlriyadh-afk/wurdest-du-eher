@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.85,
+ "hold": 0.8,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "قصر فخم بدون نت أبد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm141_nonetvilla.webp"
+   },
+   "b": {
+    "label": "غرفة صغيرة مع أسرع نت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm142_neonroom.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr71/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.811,
+   "or": 2.32
+  },
+  {
+   "a": {
+    "label": "ظلك يتكلم ويفضحك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm147_talkingshadow.webp"
+   },
+   "b": {
+    "label": "مرايتك تضحك عليك كل صباح",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm148_laughingmirror.webp"
+   },
+   "pct": [
+    29,
+    71
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr71/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.068,
+   "or": 2.8
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "شاحنك ما يشحن إلا بزاوية وحدة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm139_brokencable.webp"
+   },
+   "pct": [
+    92,
+    8
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr71/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.631,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تمشي معه على جسر زجاج مكسور",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm151_glassbridge.webp"
+   },
+   "b": {
+    "label": "تنام معه في خيمة معلقة على الجبل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm152_clifftent.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr71/assets/v4.mp3",
+   "start": 0.0,
+   "end": 8.124,
+   "or": 5.28
+  },
+  {
+   "a": {
+    "label": "ترجع لأجمل يوم في حياتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm155_photoalbum.webp"
+   },
+   "b": {
+    "label": "تنسى أسوأ يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm156_burningcalendar.webp"
+   },
+   "pct": [
+    52,
+    48
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr71/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 3.76
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.85,
+ "hold": 0.8,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أكلك ببلاش طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm143_freefood.webp"
+   },
+   "b": {
+    "label": "بنزينك ببلاش طول عمرك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm144_goldfuel.webp"
+   },
+   "pct": [
+    63,
+    37
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr72/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.706,
+   "or": 2.16
+  },
+  {
+   "a": {
+    "label": "كل شي تلمسه يصير ذهب حتى أكلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm145_goldtouch.webp"
+   },
+   "b": {
+    "label": "كل شي تلمسه يصير ثلج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm146_icetouch.webp"
+   },
+   "pct": [
+    69,
+    31
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr72/assets/v2.mp3",
+   "start": 0.0,
+   "end": 7.079,
+   "or": 4.28
+  },
+  {
+   "a": {
+    "label": "تتابعني",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/koeder/follow_fixed.png"
+   },
+   "b": {
+    "label": "مخدتك تصير حجر كل ليلة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm140_rockpillow.webp"
+   },
+   "pct": [
+    95,
+    5
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr72/assets/v3.mp3",
+   "start": 0.0,
+   "end": 3.474,
+   "or": 1.12
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يلحقكم ديناصور في المتحف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm149_museumrex.webp"
+   },
+   "b": {
+    "label": "تضيعون في متاهة كبيرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm150_maze.webp"
+   },
+   "pct": [
+    35,
+    65
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr72/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.844,
+   "or": 4.76
+  },
+  {
+   "a": {
+    "label": "تعرف جواب كل سؤال",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm153_library.webp"
+   },
+   "b": {
+    "label": "تعيش بدون ولا هم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm154_hammock.webp"
+   },
+   "pct": [
+    41,
+    59
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr72/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 3.2
+  }
+ ]
+}

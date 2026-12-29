@@ -370,4 +370,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G68 (0,75/0,7, Stimmen 1,08x → 42,2 s): 10 ملايين بس ما تسافر/تلف العالم بس ما تملك شي, Spruch „كمل للآخر! آخر سؤال يوجع القلب!“ ·
   بيت شوكولاتة/بيت مقلوب · Strafe: jede Nacht Fliege im Zimmer · ثالث شخص: يعرف كل أسرارك/سنة في القطب · تشوف مستقبلك/شخص فقدته
 - Texte pro Stimme kürzer halten (Summe höchstens etwa 31 s), dann ist kein Beschleunigen nötig.
-- Noch frei: 139 und 140 (Folgen-Strafen). Prompts 141–156 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 157.
+
+## 29.12.: G69 und G70 (Bilder 139–156, kein altes Bild)
+- G69 (0,85/0,8 → 42,1 s): قصر بدون نت/غرفة صغيرة مع أسرع نت, Spruch „لا تطلع! آخر سؤال أصعب!“ · ظلك يفضحك/مرايتك تضحك عليك ·
+  Strafe: Ladekabel geht nur in einem Winkel · ثالث شخص: جسر زجاج مكسور/خيمة معلقة · أجمل يوم/تنسى أسوأ يوم
+- G70 (0,85/0,8 → 42,1 s): أكلك ببلاش/بنزينك ببلاش, Spruch „كمل للآخر! الجاي أقوى!“ · كل شي تلمسه ذهب/ثلج ·
+  Strafe: Kissen wird jede Nacht zu Stein · ثالث شخص: ديناصور في المتحف/متاهة · جواب كل سؤال/بدون ولا هم
+- „في الدنيا“ wird als „الدمية“ gehört: weglassen.
+- Kein neues Bild mehr frei. Prompts 157–174 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 175.

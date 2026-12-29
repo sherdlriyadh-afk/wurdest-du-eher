@@ -257,6 +257,16 @@ SPEC['wyr70']=[(1,'10 ملايين بس ما تسافر أبد','gm135_lockedpas
  (3,'تتابعني','follow_fixed.png','كل ليلة ذبابة في غرفتك ما تخليك تنام','gm138_fly.webp',[94,6]),
  (4,'ثالث شخص يطلع لك عند المشاركة يعرف كل أسرارك','wyr16_read_a.webp','تعيش معه سنة في القطب مع البطاريق','gm93_southpole.webp',[46,54]),
  (5,'تشوف مستقبلك كله','wyr2_e2b.png','خمس دقايق مع شخص فقدته','wyr2_e4a.png',[33,67])]
+SPEC['wyr71']=[(1,'قصر فخم بدون نت أبد','gm141_nonetvilla.webp','غرفة صغيرة مع أسرع نت','gm142_neonroom.webp',[54,46]),
+ (2,'ظلك يتكلم ويفضحك','gm147_talkingshadow.webp','مرايتك تضحك عليك كل صباح','gm148_laughingmirror.webp',[29,71]),
+ (3,'تتابعني','follow_fixed.png','شاحنك ما يشحن إلا بزاوية وحدة','gm139_brokencable.webp',[92,8]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تمشي معه على جسر زجاج مكسور','gm151_glassbridge.webp','تنام معه في خيمة معلقة على الجبل','gm152_clifftent.webp',[43,57]),
+ (5,'ترجع لأجمل يوم في حياتك','gm155_photoalbum.webp','تنسى أسوأ يوم','gm156_burningcalendar.webp',[52,48])]
+SPEC['wyr72']=[(1,'أكلك ببلاش طول عمرك','gm143_freefood.webp','بنزينك ببلاش طول عمرك','gm144_goldfuel.webp',[63,37]),
+ (2,'كل شي تلمسه يصير ذهب حتى أكلك','gm145_goldtouch.webp','كل شي تلمسه يصير ثلج','gm146_icetouch.webp',[69,31]),
+ (3,'تتابعني','follow_fixed.png','مخدتك تصير حجر كل ليلة','gm140_rockpillow.webp',[95,5]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يلحقكم ديناصور في المتحف','gm149_museumrex.webp','تضيعون في متاهة كبيرة','gm150_maze.webp',[35,65]),
+ (5,'تعرف جواب كل سؤال','gm153_library.webp','تعيش بدون ولا هم','gm154_hammock.webp',[41,59])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
