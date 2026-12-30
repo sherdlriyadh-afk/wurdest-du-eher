@@ -292,6 +292,11 @@ SPEC['wyr77']=[(1,'سنة بدون طبخ أمك','gm71_momfood.webp','سنة ب
  (3,'قروش تسبح في مسبحك','gm166_sharkcircle.webp','أسد ياخذ كنبتك','gm17_lion.webp',[61,39]),
  (4,'ثالث شخص يطلع لك عند المشاركة ينشر صورتك وأنت نايم','wyr30_sleepfilm.webp','يرسل لمديرك من جوالك كلمة أحبك','wyr9_phone.webp',[67,33]),
  (5,'تسمع كل شي ينقال عنك','wyr28_hearall.webp','كلام الناس ما يهمك أبد','gm172_brokenchains.webp',[32,68])]
+SPEC['wyr78']=[(1,'مليون ريال بس أبوك يختار لبسك','wyr30_dadoutfit.webp','ربع مليون وتلبس على كيفك','wyr8_cash.webp',[66,34]),
+ (2,'كل كيس شيبس يطلع فاضي','gm174_emptychips.webp','كل آيس كريم يطيح منك','gm92_icecreamfall.webp',[48,52]),
+ (3,'في الاجتماع صوتك صوت بطة','wyr28_duckvoice.webp','تطلع فقاعات من فمك','gm33_bubbles.webp',[39,61]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يوديك العرس بسيارة وردية','gm36_pinkcar.webp','يدفك في المسبح بثوبك','gm115_poolfall.webp',[57,43]),
+ (5,'تاكل كل شي وما تسمن','gm143_freefood.webp','تنام على كيفك كل يوم','gm56_sleep12h.webp',[69,31])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

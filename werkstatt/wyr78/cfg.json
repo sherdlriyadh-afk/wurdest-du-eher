@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.7,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "مليون ريال بس أبوك يختار لبسك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr30_dadoutfit.webp"
+   },
+   "b": {
+    "label": "ربع مليون وتلبس على كيفك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr8_cash.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr78/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.21,
+   "or": 2.59
+  },
+  {
+   "a": {
+    "label": "كل كيس شيبس يطلع فاضي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm174_emptychips.webp"
+   },
+   "b": {
+    "label": "كل آيس كريم يطيح منك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm92_icecreamfall.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr78/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.904,
+   "or": 2.095
+  },
+  {
+   "a": {
+    "label": "في الاجتماع صوتك صوت بطة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr28_duckvoice.webp"
+   },
+   "b": {
+    "label": "تطلع فقاعات من فمك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm33_bubbles.webp"
+   },
+   "pct": [
+    39,
+    61
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr78/assets/v3.mp3",
+   "start": 0.0,
+   "end": 6.661,
+   "or": 2.59
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يوديك العرس بسيارة وردية",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm36_pinkcar.webp"
+   },
+   "b": {
+    "label": "يدفك في المسبح بثوبك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm115_poolfall.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr78/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.818,
+   "or": 4.762
+  },
+  {
+   "a": {
+    "label": "تاكل كل شي وما تسمن",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm143_freefood.webp"
+   },
+   "b": {
+    "label": "تنام على كيفك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm56_sleep12h.webp"
+   },
+   "pct": [
+    69,
+    31
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr78/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.217,
+   "or": 3.314
+  }
+ ]
+}
