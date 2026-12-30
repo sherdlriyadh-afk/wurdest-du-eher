@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.6,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "سيارة تطير بس بدون مكيف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm101_flyingcar.webp"
+   },
+   "b": {
+    "label": "كامري ذهب بس تمشي 20",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_goldcamry.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr76/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.732,
+   "or": 2.206
+  },
+  {
+   "a": {
+    "label": "في كل عزيمة تضيع نعالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm121_lostsandals.webp"
+   },
+   "b": {
+    "label": "ينكسر فيك الكرسي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm105_chairbreak.webp"
+   },
+   "pct": [
+    73,
+    27
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr76/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.721,
+   "or": 2.243
+  },
+  {
+   "a": {
+    "label": "قرد يطبخ لك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm98_monkeykitchen.webp"
+   },
+   "b": {
+    "label": "جمل يوصل لك الطلبات",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm03_camel.webp"
+   },
+   "pct": [
+    34,
+    66
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr76/assets/v3.mp3",
+   "start": 0.0,
+   "end": 5.486,
+   "or": 1.794
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة تعيش معه شهر وأكلكم بس بيض",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm20_eggs.webp"
+   },
+   "b": {
+    "label": "بس فلفل حار",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr3_chili.webp"
+   },
+   "pct": [
+    78,
+    22
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr76/assets/v4.mp3",
+   "start": 0.0,
+   "end": 7.131,
+   "or": 5.234
+  },
+  {
+   "a": {
+    "label": "راتبك دبل بس بدون إجازة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm159_cavejob.webp"
+   },
+   "b": {
+    "label": "إجازة طول السنة بنص راتب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm154_hammock.webp"
+   },
+   "pct": [
+    47,
+    53
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr76/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.602,
+   "or": 3.925
+  }
+ ]
+}

@@ -399,3 +399,13 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   Strafe: Stein im Schuh · ثالث شخص: تلفريك/غابة بالليل · كل الناس تسمع كلامك/محد يقدر يأمرك
 - Bild 162 zugeschnitten, Bild 168 aufgehellt (Originale unverändert in bilder_original). Dunkle Bilder wirken als kleine Karte schwach: im Prompt helleres Licht verlangen.
 - Kein neues Bild mehr frei. Prompts 175–196 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 197.
+
+## 30.12.: G73, G74 und G75 (erste Videos ohne Folgen-Runde, Bank-Bilder neu kombiniert, Stimmen 1,07x)
+- G73 (0,55/0,65 → 42,1 s): زر 1000 ريال بس تاكل كف/زر يسكّت أي شخص, Spruch „لا تطلع! الجاي يضحك!“ · ذبابة/مخدة حجر („تصبح على خير!“) ·
+  ديناصور للدوام/نعامة تلحقك („المهم ما تتأخر!“) · ثالث شخص: لبس دجاجة/بطريق في المول · تضحك على نكتك/تنسى فضايحك
+- G74 (0,6/0,7 → 42,4 s): سيارة تطير بدون مكيف/كامري ذهب تمشي 20, Spruch „كمل للآخر! آخر سؤال عن راتبك!“ · نعالك تضيع/الكرسي ينكسر („يا فضيحة!“) ·
+  قرد يطبخ/جمل يوصل الطلبات („بالعافية عليك!“) · ثالث شخص: شهر بس بيض/بس فلفل حار · راتب دبل بدون إجازة/إجازة بنص راتب
+- G75 (0,6/0,7 → 42,3 s): سنة بدون طبخ أمك/بدون جوالك, Spruch „لا تكذب! وكمل للآخر!“ · جوارب مبلولة/حصاة („حتى وأنت نايم!“) ·
+  قروش في مسبحك/أسد ياخذ كنبتك („قل له يقوم!“) · ثالث شخص: صورتك وأنت نايم/أحبك لمديرك · تسمع كل شي ينقال عنك/ما يهمك كلام الناس
+- „أكل أمك“ wird als „عكل“ gehört: „طبخ أمك“ nehmen. „نعامة“ ans Satzende stellen, nicht vor „كل يوم“.
+- Bilder 175–196 fehlen weiter.

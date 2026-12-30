@@ -277,6 +277,21 @@ SPEC['wyr74']=[(1,'تعيش بدون ليل','gm157_nonight.webp','تعيش بد
  (3,'تتابعني','follow_fixed.png','حصاة في جزمتك طول اليوم','gm173_shoestone.webp',[93,7]),
  (4,'ثالث شخص يطلع لك عند المشاركة تعلق معه في تلفريك فوق الجبال','gm167_cablecar.webp','تضيع معه في غابة بالليل','gm168_junglenight.webp',[66,34]),
  (5,'كل الناس تسمع كلامك','gm171_goldmegaphone.webp','محد يقدر يأمرك','gm172_brokenchains.webp',[31,69])]
+SPEC['wyr75']=[(1,'زر يعطيك 1000 ريال بس تاكل كف','gm125_redbutton.webp','زر يسكّت أي شخص يزعجك','gm126_bluebutton.webp',[58,42]),
+ (2,'ذبابة في غرفتك كل ليلة','gm138_fly.webp','مخدتك حجر','gm140_rockpillow.webp',[62,38]),
+ (3,'تركب ديناصور للدوام','gm113_dinosaur.webp','كل يوم تلحقك نعامة','gm97_ostrichchase.webp',[71,29]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تلبس معه لبس دجاجة','gm12_chickencostume.webp','تمشي معه زي البطريق في المول','wyr28_penguin.webp',[37,63]),
+ (5,'كل الناس تضحك على نكتك','gm171_goldmegaphone.webp','كل الناس تنسى فضايحك','gm156_burningcalendar.webp',[45,55])]
+SPEC['wyr76']=[(1,'سيارة تطير بس بدون مكيف','gm101_flyingcar.webp','كامري ذهب بس تمشي 20','wyr12_goldcamry.webp',[64,36]),
+ (2,'في كل عزيمة تضيع نعالك','gm121_lostsandals.webp','ينكسر فيك الكرسي','gm105_chairbreak.webp',[73,27]),
+ (3,'قرد يطبخ لك كل يوم','gm98_monkeykitchen.webp','جمل يوصل لك الطلبات','gm03_camel.webp',[34,66]),
+ (4,'ثالث شخص يطلع لك عند المشاركة تعيش معه شهر وأكلكم بس بيض','gm20_eggs.webp','بس فلفل حار','wyr3_chili.webp',[78,22]),
+ (5,'راتبك دبل بس بدون إجازة','gm159_cavejob.webp','إجازة طول السنة بنص راتب','gm154_hammock.webp',[47,53])]
+SPEC['wyr77']=[(1,'سنة بدون طبخ أمك','gm71_momfood.webp','سنة بدون جوالك','wyr16_nophone.webp',[49,51]),
+ (2,'شهر كامل جواربك مبلولة','gm137_wetsocks.webp','شهر كامل حصاة في جزمتك','gm173_shoestone.webp',[56,44]),
+ (3,'قروش تسبح في مسبحك','gm166_sharkcircle.webp','أسد ياخذ كنبتك','gm17_lion.webp',[61,39]),
+ (4,'ثالث شخص يطلع لك عند المشاركة ينشر صورتك وأنت نايم','wyr30_sleepfilm.webp','يرسل لمديرك من جوالك كلمة أحبك','wyr9_phone.webp',[67,33]),
+ (5,'تسمع كل شي ينقال عنك','wyr28_hearall.webp','كلام الناس ما يهمك أبد','gm172_brokenchains.webp',[32,68])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))
