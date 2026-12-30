@@ -2,6 +2,20 @@
 
 Stand: 07.12.2026 – Format bestätigt durch gute Zahlen (TikTok + YouTube Shorts).
 
+## GILT JETZT (ab 30.12., vor allen älteren Regeln weiter unten): Aufrufe und Humor
+Wunsch des Nutzers: mehr Aufrufe, **nichts mehr mit Folgen**, lustiger.
+- **Keine Folgen-Runde** („تتابعني… ولّا …“) und kein Folgen-Aufruf in Titel, Beschreibung oder Kommentar.
+- Aufbau (5 Runden, 40–42 s):
+  1. Streitfrage, laut oder lachend, sofort los, mit Spruch zum Bis-Ende-Schauen
+  2. lustig, mit kurzem Nachsatz
+  3. **die verrückteste Runde des Videos** (ersetzt die Folgen-Runde)
+  4. Teilen-Runde „ثالث شخص يطلع لك عند المشاركة“, peinlich oder lustig statt nur gefährlich
+  5. Streitfrage „آخر سؤال… اكتب جوابك!“
+- Humor in die Stimme: in Runde 2 und 3 ein kurzer Witz nach der Frage (höchstens 4 Wörter), mit [laughs] oder [mischievously].
+- Mindestens eine Runde mit Alltags-Qual wie bei G22 (500k Aufrufe: „صيف بدون مكيف ولّا شهر بدون رز“).
+- Stimmen zusammen höchstens etwa 31 s.
+- Bilder 191 und 192 sind jetzt ein normales Paar (مظلتك تنقلب / الريموت يضيع), keine Strafen mehr.
+
 ## Was gleich bleibt
 - Look: oben Pink (255,20,140), unten Blau (0,84,255), schwarze Linie, schwarzer Kreis mit „أو“, Countdown-Ring
 - Echte Fotos (ElevenLabs, bytedance-seedream-5-lite, 16:9), Karte 960×540, weiße Schrift (Tajawal ExtraBold) mit schwarzer Kontur
@@ -384,4 +398,4 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
 - G72 (0,95/0,85 → 41,8 s): بدون ليل/بدون نهار, Spruch „كمل للآخر! آخر سؤال يفرق بين الأصحاب!“ · تمطر برجر/آيس كريم ·
   Strafe: Stein im Schuh · ثالث شخص: تلفريك/غابة بالليل · كل الناس تسمع كلامك/محد يقدر يأمرك
 - Bild 162 zugeschnitten, Bild 168 aufgehellt (Originale unverändert in bilder_original). Dunkle Bilder wirken als kleine Karte schwach: im Prompt helleres Licht verlangen.
-- Kein neues Bild mehr frei. Prompts 175–192 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 193.
+- Kein neues Bild mehr frei. Prompts 175–196 verschickt, Bilder fehlen noch. Nächste Prompt-Nummer: 197.

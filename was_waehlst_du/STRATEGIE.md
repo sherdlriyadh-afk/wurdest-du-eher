@@ -1,5 +1,7 @@
 # Strategie „Sherdl Clips“ – Stand 10.12.2026
 
+> **Seit 30.12.:** Ziel sind nur noch Aufrufe. Keine Folgen-Köder mehr, dafür mehr Humor. Regeln oben in `FORMAT_REGELN.md`.
+
 Diese Datei ist der Masterplan. Format-Details stehen in `FORMAT_REGELN.md`.
 
 ## 1. Kanal-Stand (Screenshots vom 10.12., 22:21 Uhr)
