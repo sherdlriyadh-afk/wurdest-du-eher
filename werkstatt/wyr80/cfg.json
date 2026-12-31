@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.7,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "جوال جديد بس يشحن بزاوية وحدة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm139_brokencable.webp"
+   },
+   "b": {
+    "label": "تلفون جدك اللي ما يخرب",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm170_childphone.webp"
+   },
+   "pct": [
+    53,
+    47
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr80/assets/v1.mp3",
+   "start": 0.0,
+   "end": 6.687,
+   "or": 2.64
+  },
+  {
+   "a": {
+    "label": "المصعد خربان كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm78_brokenlift.webp"
+   },
+   "b": {
+    "label": "تضيع سيارتك كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm107_lostparking.webp"
+   },
+   "pct": [
+    44,
+    56
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr80/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 2.36
+  },
+  {
+   "a": {
+    "label": "ظلك يتهاوش معك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm147_talkingshadow.webp"
+   },
+   "b": {
+    "label": "ثلاجتك تزعل منك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm161_angryfridge.webp"
+   },
+   "pct": [
+    67,
+    33
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr80/assets/v3.mp3",
+   "start": 0.0,
+   "end": 5.956,
+   "or": 1.8
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يقرأ رسايلك بالمايك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm14_micvoice.webp"
+   },
+   "b": {
+    "label": "يضحك بصوت عالي في عرسك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm01_wedlaugh.webp"
+   },
+   "pct": [
+    23,
+    77
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr80/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.922,
+   "or": 4.48
+  },
+  {
+   "a": {
+    "label": "توقف الوقت متى ما تبي",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_stoptime.webp"
+   },
+   "b": {
+    "label": "ترجع خمس دقايق كل ما تغلط",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr2_e2a.png"
+   },
+   "pct": [
+    46,
+    54
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr80/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.001,
+   "or": 3.36
+  }
+ ]
+}

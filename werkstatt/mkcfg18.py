@@ -297,6 +297,16 @@ SPEC['wyr78']=[(1,'مليون ريال بس أبوك يختار لبسك','wyr30
  (3,'في الاجتماع صوتك صوت بطة','wyr28_duckvoice.webp','تطلع فقاعات من فمك','gm33_bubbles.webp',[39,61]),
  (4,'ثالث شخص يطلع لك عند المشاركة يوديك العرس بسيارة وردية','gm36_pinkcar.webp','يدفك في المسبح بثوبك','gm115_poolfall.webp',[57,43]),
  (5,'تاكل كل شي وما تسمن','gm143_freefood.webp','تنام على كيفك كل يوم','gm56_sleep12h.webp',[69,31])]
+SPEC['wyr79']=[(1,'سيارة أحلامك بس يسوقها قرد','gm87_monkeydriver.webp','تروح كل مكان على سيكل','gm120_worldbike.webp',[57,43]),
+ (2,'دش بارد كل يوم في الشتاء','gm91_coldshower.webp','كل قيم يعلق عليك النت','gm06_gamelag.webp',[38,62]),
+ (3,'المطر ينزل عليك لحالك','gm108_raincloud.webp','جزمتك تهرب منك','gm162_runningshoes.webp',[54,46]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يدخل الاختبار بدالك','gm25_mathexam.webp','يختار لك زوجتك','gm70_smallwedding.webp',[81,19]),
+ (5,'تعيش طفولتك مرة ثانية','gm46_kidday.webp','تتقاعد من بكرة','gm51_earlyretire.webp',[64,36])]
+SPEC['wyr80']=[(1,'جوال جديد بس يشحن بزاوية وحدة','gm139_brokencable.webp','تلفون جدك اللي ما يخرب','gm170_childphone.webp',[53,47]),
+ (2,'المصعد خربان كل يوم','gm78_brokenlift.webp','تضيع سيارتك كل يوم','gm107_lostparking.webp',[44,56]),
+ (3,'ظلك يتهاوش معك','gm147_talkingshadow.webp','ثلاجتك تزعل منك','gm161_angryfridge.webp',[67,33]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يقرأ رسايلك بالمايك','gm14_micvoice.webp','يضحك بصوت عالي في عرسك','gm01_wedlaugh.webp',[23,77]),
+ (5,'توقف الوقت متى ما تبي','wyr19_stoptime.webp','ترجع خمس دقايق كل ما تغلط','wyr2_e2a.png',[46,54])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

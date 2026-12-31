@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.7,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "سيارة أحلامك بس يسوقها قرد",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm87_monkeydriver.webp"
+   },
+   "b": {
+    "label": "تروح كل مكان على سيكل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm120_worldbike.webp"
+   },
+   "pct": [
+    57,
+    43
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr79/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.34,
+   "or": 2.485
+  },
+  {
+   "a": {
+    "label": "دش بارد كل يوم في الشتاء",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm91_coldshower.webp"
+   },
+   "b": {
+    "label": "كل قيم يعلق عليك النت",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm06_gamelag.webp"
+   },
+   "pct": [
+    38,
+    62
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr79/assets/v2.mp3",
+   "start": 0.0,
+   "end": 6.87,
+   "or": 2.408
+  },
+  {
+   "a": {
+    "label": "المطر ينزل عليك لحالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm108_raincloud.webp"
+   },
+   "b": {
+    "label": "جزمتك تهرب منك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm162_runningshoes.webp"
+   },
+   "pct": [
+    54,
+    46
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr79/assets/v3.mp3",
+   "start": 0.0,
+   "end": 6.4,
+   "or": 2.291
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يدخل الاختبار بدالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm25_mathexam.webp"
+   },
+   "b": {
+    "label": "يختار لك زوجتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm70_smallwedding.webp"
+   },
+   "pct": [
+    81,
+    19
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr79/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.322,
+   "or": 4.194
+  },
+  {
+   "a": {
+    "label": "تعيش طفولتك مرة ثانية",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm46_kidday.webp"
+   },
+   "b": {
+    "label": "تتقاعد من بكرة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm51_earlyretire.webp"
+   },
+   "pct": [
+    64,
+    36
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr79/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.243,
+   "or": 3.301
+  }
+ ]
+}
