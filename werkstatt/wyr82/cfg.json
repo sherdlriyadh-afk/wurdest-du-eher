@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.65,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "أقوى واحد في العالم بس تخاف من الدجاج",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_strong.webp"
+   },
+   "b": {
+    "label": "تطير بس على ارتفاع متر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_fly.webp"
+   },
+   "pct": [
+    61,
+    39
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr82/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.889,
+   "or": 2.943
+  },
+  {
+   "a": {
+    "label": "غداك تسرقه القطوة كل يوم",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm122_catfish.webp"
+   },
+   "b": {
+    "label": "يسرقه الطير",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm76_seagull.webp"
+   },
+   "pct": [
+    66,
+    34
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr82/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.695,
+   "or": 2.377
+  },
+  {
+   "a": {
+    "label": "تمطر برجر وتكسر سيارتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm163_burgerrain.webp"
+   },
+   "b": {
+    "label": "بيتك مقلوب وتنام في السقف",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm132_upsidedown.webp"
+   },
+   "pct": [
+    43,
+    57
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr82/assets/v3.mp3",
+   "start": 0.0,
+   "end": 7.21,
+   "or": 2.528
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يصير مديرك سنة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm74_meanboss.webp"
+   },
+   "b": {
+    "label": "يسكن في غرفتك هو وإخوانه",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm112_tenbrothers.webp"
+   },
+   "pct": [
+    72,
+    28
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr82/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.165,
+   "or": 3.774
+  },
+  {
+   "a": {
+    "label": "تبقى شاب للأبد بس لحالك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_younger.webp"
+   },
+   "b": {
+    "label": "تكبر بين أهلك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr20_old200.webp"
+   },
+   "pct": [
+    21,
+    79
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr82/assets/v5.mp3",
+   "start": 0.0,
+   "end": 6.531,
+   "or": 3.925
+  }
+ ]
+}

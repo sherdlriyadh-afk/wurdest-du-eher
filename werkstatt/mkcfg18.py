@@ -307,6 +307,16 @@ SPEC['wyr80']=[(1,'جوال جديد بس يشحن بزاوية وحدة','gm139
  (3,'ظلك يتهاوش معك','gm147_talkingshadow.webp','ثلاجتك تزعل منك','gm161_angryfridge.webp',[67,33]),
  (4,'ثالث شخص يطلع لك عند المشاركة يقرأ رسايلك بالمايك','gm14_micvoice.webp','يضحك بصوت عالي في عرسك','gm01_wedlaugh.webp',[23,77]),
  (5,'توقف الوقت متى ما تبي','wyr19_stoptime.webp','ترجع خمس دقايق كل ما تغلط','wyr2_e2a.png',[46,54])]
+SPEC['wyr81']=[(1,'قصر فخم بس بدون حمام','wyr12_palace.webp','خيمة بس فيها حمام','wyr6_desert_tent_close.webp',[42,58]),
+ (2,'تجلس بين اثنين يشخرون','gm24_planesnore.webp','تفوتك الطيارة بدقيقة','gm77_missedplane.webp',[74,26]),
+ (3,'ديناصور يركض وراك','gm149_museumrex.webp','أخطبوط عملاق يغمز لك','gm133_submarine.webp',[36,64]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يشخر جنبك شهر كامل','wyr12_snore.webp','يتصل عليك كل يوم الفجر','wyr17_ringing.webp',[45,55]),
+ (5,'10 ملايين بس تنسى كل ذكرياتك','wyr19_money.webp','تبقى مع ذكرياتك','gm155_photoalbum.webp',[48,52])]
+SPEC['wyr82']=[(1,'أقوى واحد في العالم بس تخاف من الدجاج','wyr19_strong.webp','تطير بس على ارتفاع متر','wyr17_fly.webp',[61,39]),
+ (2,'غداك تسرقه القطوة كل يوم','gm122_catfish.webp','يسرقه الطير','gm76_seagull.webp',[66,34]),
+ (3,'تمطر برجر وتكسر سيارتك','gm163_burgerrain.webp','بيتك مقلوب وتنام في السقف','gm132_upsidedown.webp',[43,57]),
+ (4,'ثالث شخص يطلع لك عند المشاركة يصير مديرك سنة','gm74_meanboss.webp','يسكن في غرفتك هو وإخوانه','gm112_tenbrothers.webp',[72,28]),
+ (5,'تبقى شاب للأبد بس لحالك','wyr19_younger.webp','تكبر بين أهلك','wyr20_old200.webp',[21,79])]
 KD=BK.replace('bilderbank/','koeder/')
 def P(x): return next((d+x for d in (BK,KD) if os.path.exists(d+x)),A+x)
 T=json.load(open(A+'timing.json')); base=json.load(open(S+'/wyr7/cfg.json'))

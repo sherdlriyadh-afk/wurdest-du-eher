@@ -421,3 +421,11 @@ Kurz (2–4 Wörter pro Seite), ausgeglichen (ca. 45–55 %), jeder kann mitrede
   ظلك يتهاوش/ثلاجتك تزعل („مين بقى لك؟!“) · ثالث شخص: يقرأ رسايلك بالمايك/يضحك في عرسك · توقف الوقت/ترجع خمس دقايق
 - Unklar in der Stimme: „غيمة“ am Satzanfang, „ولّا كل يوم تضيع“. „كل يوم“ lieber ans Ende stellen.
 - Bilder 175–196 fehlen weiter.
+
+## 01.01.2027: G79 und G80 (Bank-Bilder neu kombiniert, ohne Folgen-Runde, je 42,4 s)
+- G79 (0,7/0,7, Stimmen 1,05x): قصر بدون حمام/خيمة فيها حمام, Spruch „فكّر زين! وكمل للآخر!“ · بين اثنين يشخرون/تفوتك الطيارة („رحلة سعيدة!“) ·
+  ديناصور وراك/أخطبوط يغمز لك („لا ترد عليه!“) · ثالث شخص: يشخر جنبك شهر/يتصل كل يوم الفجر · 10 ملايين وتنسى ذكرياتك/تبقى مع ذكرياتك
+- G80 (0,65/0,7, Stimmen 1,06x): أقوى واحد بس تخاف من الدجاج/تطير على ارتفاع متر, Spruch „لا تطلع! آخر سؤال يبكي!“ · غداك تسرقه القطوة/الطير („بالعافية عليهم!“) ·
+  تمطر برجر وتكسر سيارتك/بيتك مقلوب („انتبه لراسك!“) · ثالث شخص: مديرك سنة/يسكن في غرفتك هو وإخوانه · شاب للأبد لحالك/تكبر بين أهلك
+- **Stimmen kosten seit 01.01. etwa doppelt so viel** (ca. 760 statt 380 Credits für 2 Videos), der Rabatt von ElevenLabs ist weg. Neuaufnahmen möglichst vermeiden.
+- Bilder 175–196 fehlen weiter.

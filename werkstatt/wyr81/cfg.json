@@ -1,0 +1,110 @@
+{
+ "fonts": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/fonts",
+ "top_color": [
+  255,
+  20,
+  140
+ ],
+ "bottom_color": [
+  0,
+  84,
+  255
+ ],
+ "or_word": "أو",
+ "music": "upbeat",
+ "reveal_delay": 0.7,
+ "hold": 0.7,
+ "digits": "en",
+ "rounds": [
+  {
+   "a": {
+    "label": "قصر فخم بس بدون حمام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_palace.webp"
+   },
+   "b": {
+    "label": "خيمة بس فيها حمام",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr6_desert_tent_close.webp"
+   },
+   "pct": [
+    42,
+    58
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr81/assets/v1.mp3",
+   "start": 0.0,
+   "end": 7.131,
+   "or": 2.248
+  },
+  {
+   "a": {
+    "label": "تجلس بين اثنين يشخرون",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm24_planesnore.webp"
+   },
+   "b": {
+    "label": "تفوتك الطيارة بدقيقة",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm77_missedplane.webp"
+   },
+   "pct": [
+    74,
+    26
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr81/assets/v2.mp3",
+   "start": 0.0,
+   "end": 5.747,
+   "or": 2.095
+  },
+  {
+   "a": {
+    "label": "ديناصور يركض وراك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm149_museumrex.webp"
+   },
+   "b": {
+    "label": "أخطبوط عملاق يغمز لك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm133_submarine.webp"
+   },
+   "pct": [
+    36,
+    64
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr81/assets/v3.mp3",
+   "start": 0.0,
+   "end": 6.06,
+   "or": 1.905
+  },
+  {
+   "a": {
+    "label": "ثالث شخص يطلع لك عند المشاركة يشخر جنبك شهر كامل",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr12_snore.webp"
+   },
+   "b": {
+    "label": "يتصل عليك كل يوم الفجر",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr17_ringing.webp"
+   },
+   "pct": [
+    45,
+    55
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr81/assets/v4.mp3",
+   "start": 0.0,
+   "end": 6.74,
+   "or": 4.571
+  },
+  {
+   "a": {
+    "label": "10 ملايين بس تنسى كل ذكرياتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/wyr19_money.webp"
+   },
+   "b": {
+    "label": "تبقى مع ذكرياتك",
+    "img": "/home/user/wurdest-du-eher/was_waehlst_du/_werkzeug/bilderbank/gm155_photoalbum.webp"
+   },
+   "pct": [
+    48,
+    52
+   ],
+   "voice": "/home/user/wurdest-du-eher/werkstatt/wyr81/assets/v5.mp3",
+   "start": 0.0,
+   "end": 7.576,
+   "or": 4.648
+  }
+ ]
+}
